@@ -20,7 +20,29 @@ Team:
 import argparse, contextlib, importlib.util, io, json, os, pathlib, re, sys, time, warnings
 warnings.filterwarnings("ignore")
 os.environ.setdefault("YOLO_VERBOSE", "False")
-sys.path.insert(0, str(pathlib.Path(__file__).parent))
+ROOT = pathlib.Path(__file__).resolve().parent
+sys.path.insert(0, str(ROOT))
+
+def ensure_ready():
+    """Kompletter Ablauf in einem Befehl: fehlt etwas, wird es automatisch eingerichtet."""
+    import shutil, subprocess
+    missing = [m for m in ("yt_dlp", "faster_whisper", "cv2", "ultralytics", "PIL")
+               if importlib.util.find_spec(m) is None]
+    if missing:
+        print(f"⚙️  Erste Einrichtung (fehlt: {', '.join(missing)}) …")
+        subprocess.run([sys.executable, str(ROOT / "setup_team.py")], cwd=ROOT)
+    if not shutil.which("ffmpeg"):
+        sys.exit("FFmpeg fehlt. Windows: winget install Gyan.FFmpeg")
+    ollama = shutil.which("ollama")
+    if ollama:  # Ollama im Hintergrund starten, falls installiert, aber nicht aktiv
+        import urllib.request
+        try:
+            urllib.request.urlopen("http://localhost:11434/api/tags", timeout=2)
+        except Exception:
+            subprocess.Popen([ollama, "serve"], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+            time.sleep(3)
+
+ensure_ready()
 from team import scout, listener, editor, cutter, checker, judge, watcher, thumbnail
 
 def process(source, a):
@@ -105,7 +127,12 @@ def main():
     a = ap.parse_args()
 
     if a.llm == "auto":
-        a.llm = "qwen3:8b" if judge.available() else None
+        a.llm = None
+        if judge.available():
+            import urllib.request
+            have = [m["name"] for m in json.loads(urllib.request.urlopen(judge.HOST + "/api/tags").read())["models"]]
+            pref = [m for m in ("qwen3:8b", "qwen3:4b") if m in have] or have
+            a.llm = pref[0] if pref else None
     elif a.llm == "off":
         a.llm = None
     print(f"Einstellungen: Layout={a.layout}  KI-Judge={'aus (Ollama läuft nicht)' if not a.llm else a.llm}")
