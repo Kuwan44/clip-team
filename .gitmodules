@@ -1,0 +1,88 @@
+[submodule "github/AI-Youtube-Shorts-Generator"]
+	path = github/AI-Youtube-Shorts-Generator
+	url = https://github.com/SamurAIGPT/AI-Youtube-Shorts-Generator
+	shallow = true
+[submodule "github/ComfyUI"]
+	path = github/ComfyUI
+	url = https://github.com/comfyanonymous/ComfyUI
+	shallow = true
+[submodule "github/MoneyPrinterTurbo"]
+	path = github/MoneyPrinterTurbo
+	url = https://github.com/harry0703/MoneyPrinterTurbo
+	shallow = true
+[submodule "github/PySceneDetect"]
+	path = github/PySceneDetect
+	url = https://github.com/Breakthrough/PySceneDetect
+	shallow = true
+[submodule "github/browser-use"]
+	path = github/browser-use
+	url = https://github.com/browser-use/browser-use
+	shallow = true
+[submodule "github/faster-whisper"]
+	path = github/faster-whisper
+	url = https://github.com/SYSTRAN/faster-whisper
+	shallow = true
+[submodule "github/higgsfield-client"]
+	path = github/higgsfield-client
+	url = https://github.com/higgsfield-ai/higgsfield-client
+	shallow = true
+[submodule "github/lossless-cut"]
+	path = github/lossless-cut
+	url = https://github.com/mifi/lossless-cut
+	shallow = true
+[submodule "github/manim"]
+	path = github/manim
+	url = https://github.com/ManimCommunity/manim
+	shallow = true
+[submodule "github/mediapipe"]
+	path = github/mediapipe
+	url = https://github.com/google-ai-edge/mediapipe
+	shallow = true
+[submodule "github/n8n"]
+	path = github/n8n
+	url = https://github.com/n8n-io/n8n
+	shallow = true
+[submodule "github/obs-studio"]
+	path = github/obs-studio
+	url = https://github.com/obsproject/obs-studio
+	shallow = true
+[submodule "github/ollama"]
+	path = github/ollama
+	url = https://github.com/ollama/ollama
+	shallow = true
+[submodule "github/openshorts"]
+	path = github/openshorts
+	url = https://github.com/mutonby/openshorts
+	shallow = true
+[submodule "github/remotion"]
+	path = github/remotion
+	url = https://github.com/remotion-dev/remotion
+	shallow = true
+[submodule "github/skills"]
+	path = github/skills
+	url = https://github.com/anthropics/skills
+	shallow = true
+[submodule "github/supoclip"]
+	path = github/supoclip
+	url = https://github.com/FujiwaraChoki/supoclip
+	shallow = true
+[submodule "github/tiktok-uploader"]
+	path = github/tiktok-uploader
+	url = https://github.com/wkaisertexas/tiktok-uploader
+	shallow = true
+[submodule "github/ultralytics"]
+	path = github/ultralytics
+	url = https://github.com/ultralytics/ultralytics
+	shallow = true
+[submodule "github/whisper"]
+	path = github/whisper
+	url = https://github.com/openai/whisper
+	shallow = true
+[submodule "github/whisperX"]
+	path = github/whisperX
+	url = https://github.com/m-bain/whisperX
+	shallow = true
+[submodule "github/yt-dlp"]
+	path = github/yt-dlp
+	url = https://github.com/yt-dlp/yt-dlp
+	shallow = true

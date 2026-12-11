@@ -1,5 +1,4 @@
 output/
-github/
 .venv/
 models/
 __pycache__/

@@ -57,5 +57,30 @@ Ergebnis in `output/<video>/`:
 
 Vor dem Hochladen jeden Clip kurz ansehen. TJR nie negativ darstellen, die Kampagnenregeln beachten (mind. 50 % Publikum aus US/CA/UK/AU/NZ).
 
-## Weitere Werkzeuge in `github/` (heruntergeladen, noch nicht eingebaut)
-LosslessCut, Remotion, MoneyPrinterTurbo, ComfyUI, n8n, browser-use, OBS Studio, MediaPipe, whisperX, anthropics/skills, Higgsfield-Client, Manim
+## GitHub-Werkzeuge in `github/`
+Alle Projekte sind als Verweise (Git-Submodule) gespeichert, mit genau dem Stand, den ich getestet habe.
+Die Inhalte sind zusammen etwa 2,8 GB groß und werden nur bei Bedarf geladen:
+
+    git submodule update --init --depth 1                 # alle
+    git submodule update --init --depth 1 github/n8n      # nur eins
+
+| Ordner | Wofür |
+|---|---|
+| yt-dlp | Videos laden (nutzt das Clip-Team) |
+| faster-whisper, whisper, whisperX | Sprache → Text |
+| ultralytics | Personen-/Gesichtserkennung (nutzt das Clip-Team) |
+| mediapipe | Gesichter und Körper verfolgen |
+| PySceneDetect | Szenenwechsel finden |
+| remotion | Videos per Code schneiden/animieren |
+| lossless-cut | Videos schnell ohne Qualitätsverlust schneiden (Desktop-App) |
+| MoneyPrinterTurbo | Kurzvideos automatisch aus einem Thema erzeugen |
+| openshorts, supoclip, AI-Youtube-Shorts-Generator | fertige KI-Clipper zum Vergleich |
+| ComfyUI | KI-Bilder/-Videos lokal (braucht Grafikkarte) |
+| ollama | lokale KI-Sprachmodelle (nutzt das Clip-Team als Judge) |
+| n8n | Abläufe automatisieren |
+| browser-use | KI bedient den Browser (für den späteren Auto-Upload) |
+| tiktok-uploader | TikTok-Upload (für später) |
+| obs-studio | Aufnehmen und Streamen |
+| higgsfield-client | KI-Videos über die Higgsfield-Cloud (Konto + API-Schlüssel nötig) |
+| manim | animierte Grafiken |
+| skills | offizielle Claude-Skills von Anthropic |
