@@ -33,6 +33,7 @@ Wichtige Optionen:
 - `--model medium`: genaueres Mitschreiben, aber langsamer. Ohne Grafikkarte reicht `small`.
 - `--llm qwen3:8b`: welches Ollama-Modell bewertet. Mit `off` schaltest du die KI-Bewertung aus.
 - `--thumb 3d`: Thumbnail mit Blender in 3D (Standard). `2d` ist schneller, `off` schaltet es ab.
+- `--cookies chrome`: nutzt deinen YouTube-Login aus Chrome, falls YouTube „Sign in to confirm you're not a bot“ meldet (nur am eigenen PC)
 - `--min 15 --max 55`: Clip-Länge in Sekunden
 
 Ergebnis in `output/<video>/`:

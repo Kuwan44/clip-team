@@ -49,7 +49,7 @@ def process(source, a):
     out = pathlib.Path(a.out)
     src = pathlib.Path(source)
     if not src.exists():
-        print("🕵️  Scout: lade Video …"); src = scout.download(source, out / "downloads")
+        print("🕵️  Scout: lade Video …"); src = scout.download(source, out / "downloads", a.cookies)
     name = re.sub(r"[^\w-]", "_", src.stem)[:40]
     work = out / name; work.mkdir(parents=True, exist_ok=True)
 
@@ -123,6 +123,7 @@ def main():
     ap.add_argument("--transcript", help="vorhandenes Wort-Transkript (JSON) statt Whisper")
     ap.add_argument("--out", default="output")
     ap.add_argument("--min-score", type=float, default=10, help="schwache Momente überspringen")
+    ap.add_argument("--cookies", help="Browser für den YouTube-Login (chrome, firefox, edge), falls YouTube 'not a bot' verlangt")
     ap.add_argument("--quiet", action="store_true", help="nur eine kurze Zusammenfassung ausgeben (spart Tokens)")
     a = ap.parse_args()
 
