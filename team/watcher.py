@@ -14,10 +14,10 @@ def latest(channel_url, n=5):
     return out
 
 def new_videos(channel_url, state_file: pathlib.Path, n=5):
-    seen = set(json.loads(state_file.read_text())) if state_file.exists() else set()
+    seen = set(json.loads(state_file.read_text(encoding="utf-8"))) if state_file.exists() else set()
     vids = [v for v in latest(channel_url, n) if v["id"] not in seen]
     return vids, seen
 
 def mark_done(state_file: pathlib.Path, seen: set, vid: str):
     seen.add(vid)
-    state_file.write_text(json.dumps(sorted(seen)))
+    state_file.write_text(json.dumps(sorted(seen)), encoding="utf-8")

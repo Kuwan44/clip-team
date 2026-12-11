@@ -7,7 +7,7 @@ VOCAB = ("TJR, day trading, futures, NQ, ES, Nasdaq, S&P, funded account, prop f
 
 def transcribe(video: pathlib.Path, cache: pathlib.Path, model_size="small", language=None) -> list[dict]:
     if cache.exists():
-        return json.loads(cache.read_text())
+        return json.loads(cache.read_text(encoding="utf-8"))
     from faster_whisper import WhisperModel
     model = WhisperModel(model_size, device="auto", compute_type="auto")
     segments, _ = model.transcribe(str(video), word_timestamps=True, vad_filter=True, language=language,
@@ -17,7 +17,7 @@ def transcribe(video: pathlib.Path, cache: pathlib.Path, model_size="small", lan
         for w in seg.words or []:
             words.append({"start": round(w.start, 2), "end": round(w.end, 2), "text": w.word.strip()})
         print(f"  … {seg.end/60:5.1f} min transkribiert", end="\r")
-    cache.write_text(json.dumps(words))
+    cache.write_text(json.dumps(words), encoding="utf-8")
     return words
 
 def loudness(video: pathlib.Path) -> list[float]:

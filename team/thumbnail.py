@@ -208,8 +208,8 @@ def render_3d(bg_path, text, highlight, out_path, samples=24, zone="top"):
                                 if hl else (l.split() if i == len(lines) - 1 else [])}
                      for i, l in enumerate(lines)]}
     script = pathlib.Path(out_path).with_suffix(".blender.py")
-    script.write_text(BLENDER_SCRIPT)
-    code = f"import sys,bpy;sys.argv=['x','--',{json.dumps(json.dumps(cfg))}];exec(open({json.dumps(str(script))}).read())"
+    script.write_text(BLENDER_SCRIPT, encoding="utf-8")
+    code = f"import sys,bpy;sys.argv=['x','--',{json.dumps(json.dumps(cfg))}];exec(open({json.dumps(str(script))},encoding='utf-8').read())"
     r = subprocess.run([sys.executable, "-c", code], capture_output=True, text=True, timeout=900)
     script.unlink(missing_ok=True)
     if r.returncode != 0 or not pathlib.Path(out_path).exists():

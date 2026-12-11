@@ -54,7 +54,7 @@ def process(source, a):
     work = out / name; work.mkdir(parents=True, exist_ok=True)
 
     print("👂 Listener: Transkript + Lautstärke …")
-    words = json.loads(pathlib.Path(a.transcript).read_text()) if a.transcript else \
+    words = json.loads(pathlib.Path(a.transcript).read_text(encoding="utf-8")) if a.transcript else \
         listener.transcribe(src, work / "transcript.json", a.model, a.lang)
     loud = listener.loudness(src)
 
@@ -84,8 +84,8 @@ def process(source, a):
         report.append({"folder": str(work.resolve()), "clip": clip.name, "start": m["start"], "end": m["end"], "score": m["score"],
                        "tags": m["tags"], "hook": m["hook"], "title": title, "llm": m.get("llm"),
                        "thumbnail": thumb.name if thumb else None, **res})
-        (work / f"clip_{i:02d}_caption.txt").write_text(res["caption"] + "\n")
-    (work / "report.json").write_text(json.dumps(report, indent=2, ensure_ascii=False))
+        (work / f"clip_{i:02d}_caption.txt").write_text(res["caption"] + "\n", encoding="utf-8")
+    (work / "report.json").write_text(json.dumps(report, indent=2, ensure_ascii=False), encoding="utf-8")
     print(f"\n✅ Fertig: {len(report)} Clips in {work}/  (Details: report.json)")
     for r in report:
         print(f"  {r['clip']}  {r['duration']}s  {'OK' if r['ok'] else '⚠ ' + '; '.join(r['issues'])}\n     {r['caption']}")
@@ -140,7 +140,7 @@ def main():
 
     sources = list(a.sources)
     if a.list:
-        sources += [l.strip() for l in pathlib.Path(a.list).read_text().splitlines() if l.strip() and not l.startswith("#")]
+        sources += [l.strip() for l in pathlib.Path(a.list).read_text(encoding="utf-8-sig").splitlines() if l.strip() and not l.startswith("#")]
     for s in sources:
         try:
             if a.quiet:

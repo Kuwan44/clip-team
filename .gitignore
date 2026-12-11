@@ -3,3 +3,5 @@ output/
 models/
 __pycache__/
 *.pyc
+
+*.pt
