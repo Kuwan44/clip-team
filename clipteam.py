@@ -17,7 +17,9 @@ Team:
   Checker  -> prüft Länge/Format, schreibt Caption mit #TJR
   Watcher  -> schaut regelmäßig nach neuen Videos auf einem Kanal
 """
-import argparse, importlib.util, json, pathlib, re, sys, time
+import argparse, contextlib, importlib.util, io, json, os, pathlib, re, sys, time, warnings
+warnings.filterwarnings("ignore")
+os.environ.setdefault("YOLO_VERBOSE", "False")
 sys.path.insert(0, str(pathlib.Path(__file__).parent))
 from team import scout, listener, editor, cutter, checker, judge, watcher, thumbnail
 
@@ -57,7 +59,7 @@ def process(source, a):
             thumb = thumbnail.make(src, m["start"], m["end"], m.get("thumb_text") or title,
                                    work / f"clip_{i:02d}_thumbnail.jpg", m.get("highlight", ""), a.thumb)
         res = checker.check(clip, m)
-        report.append({"clip": clip.name, "start": m["start"], "end": m["end"], "score": m["score"],
+        report.append({"folder": str(work.resolve()), "clip": clip.name, "start": m["start"], "end": m["end"], "score": m["score"],
                        "tags": m["tags"], "hook": m["hook"], "title": title, "llm": m.get("llm"),
                        "thumbnail": thumb.name if thumb else None, **res})
         (work / f"clip_{i:02d}_caption.txt").write_text(res["caption"] + "\n")
@@ -66,6 +68,16 @@ def process(source, a):
     for r in report:
         print(f"  {r['clip']}  {r['duration']}s  {'OK' if r['ok'] else '⚠ ' + '; '.join(r['issues'])}\n     {r['caption']}")
     return report
+
+def summary(report, out):
+    """Kompakte Ausgabe: eine Zeile pro Clip."""
+    if not report:
+        print("Keine guten Momente gefunden."); return
+    for r in report:
+        folder = (out / r["clip"]).parent
+        print(f"{r['clip']} | {r['duration']}s | Score {r['score']} | {'OK' if r['ok'] else '; '.join(r['issues'])} | "
+              f"Titel: {r['title']} | Thumb: {r.get('thumbnail')}")
+    print("Ordner:", report[0].get("folder", ""))
 
 def main():
     ap = argparse.ArgumentParser()
@@ -89,6 +101,7 @@ def main():
     ap.add_argument("--transcript", help="vorhandenes Wort-Transkript (JSON) statt Whisper")
     ap.add_argument("--out", default="output")
     ap.add_argument("--min-score", type=float, default=10, help="schwache Momente überspringen")
+    ap.add_argument("--quiet", action="store_true", help="nur eine kurze Zusammenfassung ausgeben (spart Tokens)")
     a = ap.parse_args()
 
     if a.llm == "auto":
@@ -102,9 +115,15 @@ def main():
         sources += [l.strip() for l in pathlib.Path(a.list).read_text().splitlines() if l.strip() and not l.startswith("#")]
     for s in sources:
         try:
-            process(s, a)
+            if a.quiet:
+                buf = io.StringIO()
+                with contextlib.redirect_stdout(buf), contextlib.redirect_stderr(io.StringIO()):
+                    rep = process(s, a)
+                summary(rep, pathlib.Path(a.out))
+            else:
+                process(s, a)
         except Exception as e:
-            print(f"❌ {s}: {e}")
+            print(f"❌ {s}: {str(e)[-300:]}")
 
     if a.watch:
         state = pathlib.Path(a.out) / "watch_state.json"; state.parent.mkdir(parents=True, exist_ok=True)
