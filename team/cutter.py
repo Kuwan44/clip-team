@@ -2,6 +2,8 @@
 import subprocess, pathlib
 
 W, H = 1080, 1920
+FONTS = pathlib.Path(__file__).resolve().parent.parent / "fonts"
+YELLOW = "&H00E6FF&"   # ASS-Farben sind BGR -> Gelb #FFE600
 
 def ffpath(p):
     """Pfad für ffmpeg-Filter (Windows: C\\:/…)."""
@@ -14,7 +16,25 @@ def _ts(t):
 def _esc(s):
     return s.replace("\\", "").replace("{", "(").replace("}", ")")
 
-def make_ass(words, clip_start, clip_end, hook_title, path: pathlib.Path, font="Inter", per_line=3, max_chars=16):
+def _hook_lines(title, highlight=""):
+    """Hook-Titel: GROSS, max. 2 ausgewogene Zeilen, Schlüsselwort gelb."""
+    ws = _esc(title).upper().split()
+    hl = {h.upper().strip(".,!?") for h in highlight.split()} if highlight else set()
+    if not hl:  # Zahlen/Geld automatisch hervorheben
+        hl = {w.strip(".,!?") for w in ws if any(c.isdigit() for c in w) or "$" in w}
+    best, cut = 10**9, len(ws)
+    if len(" ".join(ws)) > 18:
+        for k in range(1, len(ws)):
+            d = abs(len(" ".join(ws[:k])) - len(" ".join(ws[k:])))
+            if d < best: best, cut = d, k
+    out = []
+    for i, w in enumerate(ws):
+        if i == cut: out.append("\\N")
+        out.append(f"{{\\c{YELLOW}}}{w}{{\\c&HFFFFFF&}}" if w.strip(".,!?") in hl else w)
+    return " ".join(out).replace(" \\N ", "\\N")
+
+def make_ass(words, clip_start, clip_end, hook_title, path: pathlib.Path, font="Anton", per_line=3, max_chars=16,
+             highlight=""):
     head = f"""[Script Info]
 ScriptType: v4.00+
 PlayResX: {W}
@@ -23,8 +43,8 @@ WrapStyle: 0
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
-Style: Cap,{font},92,&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,-1,0,0,0,100,100,0,0,1,7,3,2,60,60,560,1
-Style: Hook,{font},70,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,3,18,0,8,60,60,220,1
+Style: Cap,{font},104,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,0,0,0,0,100,100,1,0,1,7,4,2,70,70,560,1
+Style: Hook,{font},158,&H00FFFFFF,&H00FFFFFF,&H00000000,&H96000000,0,0,0,0,100,100,1,0,1,11,8,8,60,60,230,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
@@ -46,17 +66,18 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
                            else _esc(x["text"]).upper() for x in grp)
             lines.append(f"Dialogue: 0,{_ts(s)},{_ts(e)},Cap,,0,0,0,,{txt}")
     if hook_title:
-        lines.append(f"Dialogue: 1,{_ts(0)},{_ts(3.5)},Hook,,0,0,0,,{{\\fad(0,250)\\1c&H000000&\\3c&HFFFFFF&}}{_esc(hook_title)}")
+        pop = "{\\fad(0,300)\\frz2\\fscx0\\fscy0\\t(0,160,\\fscx118\\fscy118)\\t(160,300,\\fscx100\\fscy100)}"
+        lines.append(f"Dialogue: 1,{_ts(0)},{_ts(3.5)},Hook,,0,0,0,,{pop}{_hook_lines(hook_title, highlight)}")
     path.write_text(head + "\n".join(lines) + "\n", encoding="utf-8")
 
-def render(video, start, end, words, out: pathlib.Path, hook_title="", layout="fit", crop_x=0.5):
+def render(video, start, end, words, out: pathlib.Path, hook_title="", layout="fit", crop_x=0.5, highlight=""):
     out.parent.mkdir(parents=True, exist_ok=True)
     ass = out.with_suffix(".ass")
-    make_ass(words, start, end, hook_title, ass)
-    sub = f"subtitles='{ffpath(ass)}'"
+    make_ass(words, start, end, hook_title, ass, highlight=highlight)
+    sub = f"subtitles='{ffpath(ass)}':fontsdir='{ffpath(FONTS)}'"
     if layout == "track":  # Kamera folgt der Person (YOLO)
         from . import tracker
-        tracker.render_tracked(video, start, end, ass, out)
+        tracker.render_tracked(video, start, end, ass, out, fontsdir=FONTS)
         return out
     if layout == "crop":   # Vollbild-Ausschnitt, z. B. wenn nur die Facecam wichtig ist
         vf = (f"scale=-2:{H},crop={W}:{H}:(iw-{W})*{crop_x}:0,{sub}")

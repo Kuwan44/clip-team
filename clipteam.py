@@ -12,13 +12,14 @@ Team:
   Editor   -> bewertet Momente nach viralen Mustern (Geld, Emotion, Story, Frage, Hot Take)
   Judge    -> lokale KI (Ollama) bewertet die besten Kandidaten, schreibt Hook-Titel, filtert Negatives
   Tracker  -> Kamera folgt der Person (YOLO) beim 9:16-Zuschnitt
-  Cutter   -> schneidet, Wort-für-Wort-Untertitel, Hook-Titel, Lautheit normalisiert
+  Cutter   -> schneidet, Wort-für-Wort-Untertitel, animierter Hook-Titel, Lautheit normalisiert
+  Designer -> passendes Thumbnail pro Clip (bestes Standbild + großer Text, 3D mit Blender oder 2D)
   Checker  -> prüft Länge/Format, schreibt Caption mit #TJR
   Watcher  -> schaut regelmäßig nach neuen Videos auf einem Kanal
 """
 import argparse, importlib.util, json, pathlib, re, sys, time
 sys.path.insert(0, str(pathlib.Path(__file__).parent))
-from team import scout, listener, editor, cutter, checker, judge, watcher
+from team import scout, listener, editor, cutter, checker, judge, watcher, thumbnail
 
 def process(source, a):
     out = pathlib.Path(a.out)
@@ -45,13 +46,20 @@ def process(source, a):
 
     report = []
     for i, m in enumerate(moments, 1):
-        title = m.get("title") or (m["hook"] if len(m["hook"]) <= 60 else m["hook"][:57] + "…")
+        hw = m["hook"].split()
+        title = m.get("title") or " ".join(hw[:6]) + ("…" if len(hw) > 6 else "")
         clip = work / f"clip_{i:02d}.mp4"
         print(f"✂️  Cutter ({a.layout}): Clip {i}  {m['start']:.0f}s–{m['end']:.0f}s  Score {m['score']}  {m['tags']}")
-        cutter.render(src, m["start"], m["end"], m["words"], clip, title, a.layout, a.crop_x)
+        cutter.render(src, m["start"], m["end"], m["words"], clip, title, a.layout, a.crop_x, m.get("highlight", ""))
+        thumb = None
+        if a.thumb != "off":
+            print(f"🎨 Thumbnail ({a.thumb}) …")
+            thumb = thumbnail.make(src, m["start"], m["end"], m.get("thumb_text") or title,
+                                   work / f"clip_{i:02d}_thumbnail.jpg", m.get("highlight", ""), a.thumb)
         res = checker.check(clip, m)
         report.append({"clip": clip.name, "start": m["start"], "end": m["end"], "score": m["score"],
-                       "tags": m["tags"], "hook": m["hook"], "title": title, "llm": m.get("llm"), **res})
+                       "tags": m["tags"], "hook": m["hook"], "title": title, "llm": m.get("llm"),
+                       "thumbnail": thumb.name if thumb else None, **res})
         (work / f"clip_{i:02d}_caption.txt").write_text(res["caption"] + "\n")
     (work / "report.json").write_text(json.dumps(report, indent=2, ensure_ascii=False))
     print(f"\n✅ Fertig: {len(report)} Clips in {work}/  (Details: report.json)")
@@ -71,6 +79,9 @@ def main():
     has_yolo = importlib.util.find_spec("ultralytics") is not None
     ap.add_argument("--layout", choices=["track", "fit", "crop"], default="track" if has_yolo else "fit",
                     help="track = Kamera folgt der Person, fit = ganzes Bild + Blur, crop = fester Ausschnitt")
+    has_bpy = importlib.util.find_spec("bpy") is not None
+    ap.add_argument("--thumb", choices=["3d", "2d", "off"], default="3d" if has_bpy else "2d",
+                    help="Thumbnail pro Clip: 3d (Blender), 2d (schnell) oder off")
     ap.add_argument("--crop-x", type=float, default=0.5, help="0=links, 0.5=Mitte, 1=rechts (nur --layout crop)")
     ap.add_argument("--model", default="small", help="Whisper-Modell: tiny/base/small/medium/large-v3")
     ap.add_argument("--lang", default="en")

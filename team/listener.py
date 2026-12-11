@@ -1,12 +1,17 @@
 """Listener: Transkript mit Wort-Zeitstempeln (faster-whisper) + Lautstärke pro Sekunde (ffmpeg)."""
 import json, re, subprocess, pathlib
 
+# Fachbegriffe, damit das Mitschreiben sie richtig erkennt
+VOCAB = ("TJR, day trading, futures, NQ, ES, Nasdaq, S&P, funded account, prop firm, payout, "
+         "liquidity, fair value gap, FVG, order block, ICT, stop loss, take profit, T-break.")
+
 def transcribe(video: pathlib.Path, cache: pathlib.Path, model_size="small", language=None) -> list[dict]:
     if cache.exists():
         return json.loads(cache.read_text())
     from faster_whisper import WhisperModel
     model = WhisperModel(model_size, device="auto", compute_type="auto")
-    segments, _ = model.transcribe(str(video), word_timestamps=True, vad_filter=True, language=language)
+    segments, _ = model.transcribe(str(video), word_timestamps=True, vad_filter=True, language=language,
+                                      initial_prompt=VOCAB)
     words = []
     for seg in segments:
         for w in seg.words or []:

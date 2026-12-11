@@ -2,7 +2,8 @@
 
 Du gibst einen Video-Link (YouTube, Kick, Twitch) oder eine lokale Datei rein. Raus kommen fertige 9:16-Clips:
 - große Untertitel, bei denen das gesprochene Wort gelb aufleuchtet
-- ein Hook-Titel oben in den ersten 3,5 Sekunden
+- ein animierter Hook-Titel oben in den ersten 3,5 Sekunden (ploppt auf, Schlüsselwort gelb)
+- ein passendes Thumbnail pro Clip (bestes Standbild mit Gesicht + großer 3D-Text)
 - ein Bildausschnitt, der der Person folgt
 - angeglichene Lautstärke
 - eine Caption mit #TJR
@@ -11,6 +12,7 @@ Du gibst einen Video-Link (YouTube, Kick, Twitch) oder eine lokale Datei rein. R
 1. Python 3.10 oder neuer installieren: https://www.python.org (beim Installieren „Add to PATH“ anhaken)
 2. FFmpeg installieren: `winget install Gyan.FFmpeg`
 3. Im Ordner `clip-team`: `pip install -r requirements.txt`
+   Für 3D-Thumbnails zusätzlich: `pip install bpy` (braucht Python 3.13). Ohne das werden 2D-Thumbnails gemacht.
 4. Optional, aber empfohlen: Ollama installieren (https://ollama.com), dann `ollama pull qwen3:8b`.
    Dann bewertet zusätzlich eine KI jeden Clip und schreibt bessere Hook-Titel.
 
@@ -30,10 +32,12 @@ Wichtige Optionen:
 - `--layout crop --crop-x 0.8`: fester Ausschnitt, 0 = links, 1 = rechts
 - `--model medium`: genaueres Mitschreiben, aber langsamer. Ohne Grafikkarte reicht `small`.
 - `--llm qwen3:8b`: welches Ollama-Modell bewertet. Mit `off` schaltest du die KI-Bewertung aus.
+- `--thumb 3d`: Thumbnail mit Blender in 3D (Standard). `2d` ist schneller, `off` schaltet es ab.
 - `--min 15 --max 55`: Clip-Länge in Sekunden
 
 Ergebnis in `output/<video>/`:
 - `clip_01.mp4`
+- `clip_01_thumbnail.jpg`
 - `clip_01_caption.txt`
 - `report.json` mit Score, Gründen und dem Urteil der KI
 
@@ -46,7 +50,8 @@ Ergebnis in `output/<video>/`:
 | Editor   | eigene Logik          | bewertet Momente: Geldbetrag im Hook, Emotion/Lautstärke-Spitze, Story-Wendepunkt, Frage, Hot Take, Sprechdichte |
 | Judge    | Ollama (lokale KI)    | bewertet die Kandidaten, schreibt Hook-Titel, wirft Clips raus, die TJR negativ zeigen |
 | Tracker  | Ultralytics YOLO      | der 9:16-Ausschnitt folgt der Person, ohne zu wackeln |
-| Cutter   | ffmpeg                | Schnitt, Untertitel, Hook-Titel, Lautheit -14 LUFS |
+| Cutter   | ffmpeg                | Schnitt, Untertitel, animierter Hook-Titel, Lautheit -14 LUFS |
+| Designer | Blender, YOLO-Pose, Pillow | sucht das beste Standbild (scharf, Gesicht frontal), Text nie übers Gesicht, 3D-Schrift |
 | Checker  | ffprobe               | prüft Länge und Format, schreibt Caption und Hashtags |
 
 Vor dem Hochladen jeden Clip kurz ansehen. TJR nie negativ darstellen, die Kampagnenregeln beachten (mind. 50 % Publikum aus US/CA/UK/AU/NZ).

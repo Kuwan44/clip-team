@@ -48,7 +48,7 @@ def camera_path(ts, xs, n_frames, fps, dead_zone=0.06, speed=0.6):
         cam[i] = c
     return cam
 
-def render_tracked(video, start, end, ass_path, out, W=1080, H=1920):
+def render_tracked(video, start, end, ass_path, out, W=1080, H=1920, fontsdir=None):
     """Schneidet mit mitlaufendem 9:16-Ausschnitt und brennt die Untertitel ein."""
     import cv2
     cap = cv2.VideoCapture(str(video))
@@ -61,7 +61,7 @@ def render_tracked(video, start, end, ass_path, out, W=1080, H=1920):
     cmd = ["ffmpeg", "-y", "-hide_banner", "-loglevel", "error",
            "-f", "rawvideo", "-pix_fmt", "bgr24", "-s", f"{W}x{H}", "-r", f"{fps}", "-i", "-",
            "-ss", f"{start:.2f}", "-to", f"{end:.2f}", "-i", str(video),
-           "-filter_complex", f"[0:v]subtitles='{ffpath(ass_path)}'[v]",
+           "-filter_complex", f"[0:v]subtitles='{ffpath(ass_path)}'" + (f":fontsdir='{ffpath(fontsdir)}'" if fontsdir else "") + "[v]",
            "-map", "[v]", "-map", "1:a?", "-c:v", "libx264", "-preset", "medium", "-crf", "20", "-r", "30",
            "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "160k", "-af", "loudnorm=I=-14:TP=-1.5:LRA=11",
            "-shortest", "-movflags", "+faststart", str(out)]
