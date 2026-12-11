@@ -1,0 +1,6 @@
+yt-dlp>=2026.12.6
+faster-whisper>=1.2.1
+numpy
+opencv-python-headless
+ultralytics
+av<16

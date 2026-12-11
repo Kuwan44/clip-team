@@ -1,0 +1,118 @@
+#!/usr/bin/env python3
+"""Clip-Team: Video-Link rein -> fertige 9:16-Clips mit Untertiteln + Captions raus.
+
+  python clipteam.py "https://www.youtube.com/watch?v=..."            # ein Video
+  python clipteam.py link1 link2 datei.mp4                             # mehrere
+  python clipteam.py --list links.txt                                  # Links aus Datei
+  python clipteam.py --watch "https://www.youtube.com/@TJRTrades/streams" --every 30   # automatisch
+
+Team:
+  Scout    -> lädt das Video (yt-dlp)
+  Listener -> Transkript mit Wort-Zeitstempeln (faster-whisper) + Lautstärke (ffmpeg)
+  Editor   -> bewertet Momente nach viralen Mustern (Geld, Emotion, Story, Frage, Hot Take)
+  Judge    -> lokale KI (Ollama) bewertet die besten Kandidaten, schreibt Hook-Titel, filtert Negatives
+  Tracker  -> Kamera folgt der Person (YOLO) beim 9:16-Zuschnitt
+  Cutter   -> schneidet, Wort-für-Wort-Untertitel, Hook-Titel, Lautheit normalisiert
+  Checker  -> prüft Länge/Format, schreibt Caption mit #TJR
+  Watcher  -> schaut regelmäßig nach neuen Videos auf einem Kanal
+"""
+import argparse, importlib.util, json, pathlib, re, sys, time
+sys.path.insert(0, str(pathlib.Path(__file__).parent))
+from team import scout, listener, editor, cutter, checker, judge, watcher
+
+def process(source, a):
+    out = pathlib.Path(a.out)
+    src = pathlib.Path(source)
+    if not src.exists():
+        print("🕵️  Scout: lade Video …"); src = scout.download(source, out / "downloads")
+    name = re.sub(r"[^\w-]", "_", src.stem)[:40]
+    work = out / name; work.mkdir(parents=True, exist_ok=True)
+
+    print("👂 Listener: Transkript + Lautstärke …")
+    words = json.loads(pathlib.Path(a.transcript).read_text()) if a.transcript else \
+        listener.transcribe(src, work / "transcript.json", a.model, a.lang)
+    loud = listener.loudness(src)
+
+    print("🧠 Editor: suche die besten Momente …")
+    pool = a.top * 3 if a.llm else a.top
+    moments = [m for m in editor.find_moments(words, loud, a.min, a.max, pool) if m["score"] >= a.min_score]
+    if a.llm and moments:
+        print(f"⚖️  Judge: KI ({a.llm}) bewertet {len(moments)} Kandidaten …")
+        moments = judge.rerank(moments, a.llm, a.top)
+    moments = moments[:a.top]
+    if not moments:
+        print("Keine guten Momente gefunden."); return []
+
+    report = []
+    for i, m in enumerate(moments, 1):
+        title = m.get("title") or (m["hook"] if len(m["hook"]) <= 60 else m["hook"][:57] + "…")
+        clip = work / f"clip_{i:02d}.mp4"
+        print(f"✂️  Cutter ({a.layout}): Clip {i}  {m['start']:.0f}s–{m['end']:.0f}s  Score {m['score']}  {m['tags']}")
+        cutter.render(src, m["start"], m["end"], m["words"], clip, title, a.layout, a.crop_x)
+        res = checker.check(clip, m)
+        report.append({"clip": clip.name, "start": m["start"], "end": m["end"], "score": m["score"],
+                       "tags": m["tags"], "hook": m["hook"], "title": title, "llm": m.get("llm"), **res})
+        (work / f"clip_{i:02d}_caption.txt").write_text(res["caption"] + "\n")
+    (work / "report.json").write_text(json.dumps(report, indent=2, ensure_ascii=False))
+    print(f"\n✅ Fertig: {len(report)} Clips in {work}/  (Details: report.json)")
+    for r in report:
+        print(f"  {r['clip']}  {r['duration']}s  {'OK' if r['ok'] else '⚠ ' + '; '.join(r['issues'])}\n     {r['caption']}")
+    return report
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("sources", nargs="*", help="Video-URLs oder lokale Dateien")
+    ap.add_argument("--list", help="Textdatei mit einem Link pro Zeile")
+    ap.add_argument("--watch", help="Kanal-/Playlist-URL, die regelmäßig geprüft wird")
+    ap.add_argument("--every", type=float, default=30, help="Minuten zwischen zwei Prüfungen (--watch)")
+    ap.add_argument("--top", type=int, default=5)
+    ap.add_argument("--min", type=float, default=15)
+    ap.add_argument("--max", type=float, default=55)
+    has_yolo = importlib.util.find_spec("ultralytics") is not None
+    ap.add_argument("--layout", choices=["track", "fit", "crop"], default="track" if has_yolo else "fit",
+                    help="track = Kamera folgt der Person, fit = ganzes Bild + Blur, crop = fester Ausschnitt")
+    ap.add_argument("--crop-x", type=float, default=0.5, help="0=links, 0.5=Mitte, 1=rechts (nur --layout crop)")
+    ap.add_argument("--model", default="small", help="Whisper-Modell: tiny/base/small/medium/large-v3")
+    ap.add_argument("--lang", default="en")
+    ap.add_argument("--llm", default="auto", help="Ollama-Modell (z. B. qwen3:8b), 'auto' oder 'off'")
+    ap.add_argument("--transcript", help="vorhandenes Wort-Transkript (JSON) statt Whisper")
+    ap.add_argument("--out", default="output")
+    ap.add_argument("--min-score", type=float, default=10, help="schwache Momente überspringen")
+    a = ap.parse_args()
+
+    if a.llm == "auto":
+        a.llm = "qwen3:8b" if judge.available() else None
+    elif a.llm == "off":
+        a.llm = None
+    print(f"Einstellungen: Layout={a.layout}  KI-Judge={'aus (Ollama läuft nicht)' if not a.llm else a.llm}")
+
+    sources = list(a.sources)
+    if a.list:
+        sources += [l.strip() for l in pathlib.Path(a.list).read_text().splitlines() if l.strip() and not l.startswith("#")]
+    for s in sources:
+        try:
+            process(s, a)
+        except Exception as e:
+            print(f"❌ {s}: {e}")
+
+    if a.watch:
+        state = pathlib.Path(a.out) / "watch_state.json"; state.parent.mkdir(parents=True, exist_ok=True)
+        if not state.exists():  # beim ersten Start nur merken, nicht die ganze Historie schneiden
+            vids, seen = watcher.new_videos(a.watch, state)
+            for v in vids[1:]: watcher.mark_done(state, seen, v["id"])
+        while True:
+            try:
+                vids, seen = watcher.new_videos(a.watch, state)
+                for v in vids:
+                    print(f"\n🔔 Neu: {v['title']}")
+                    process(v["url"], a)
+                    watcher.mark_done(state, seen, v["id"])
+            except Exception as e:
+                print(f"❌ Watch-Fehler: {e}")
+            print(f"⏳ Nächste Prüfung in {a.every:.0f} min …"); time.sleep(a.every * 60)
+
+    if not sources and not a.watch:
+        ap.print_help()
+
+if __name__ == "__main__":
+    main()
