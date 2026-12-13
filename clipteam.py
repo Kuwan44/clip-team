@@ -48,8 +48,12 @@ from team import scout, listener, editor, cutter, checker, judge, watcher, thumb
 def process(source, a):
     out = pathlib.Path(a.out)
     src = pathlib.Path(source)
+    thumb_src = None
     if not src.exists():
         print("🕵️  Scout: lade Video …"); src = scout.download(source, out / "downloads", a.cookies)
+        if a.thumb != "off":
+            print("🕵️  Scout: lade 4K-Quelle für Thumbnails …")
+            thumb_src = scout.download_thumb_source(source, out / "downloads", a.cookies)
     name = re.sub(r"[^\w-]", "_", src.stem)[:40]
     work = out / name; work.mkdir(parents=True, exist_ok=True)
 
@@ -78,7 +82,7 @@ def process(source, a):
         thumb = None
         if a.thumb != "off":
             print(f"🎨 Thumbnail ({a.thumb}) …")
-            thumb = thumbnail.make(src, m["start"], m["end"], m.get("thumb_text") or title,
+            thumb = thumbnail.make(thumb_src or src, m["start"], m["end"], m.get("thumb_text") or title,
                                    work / f"clip_{i:02d}_thumbnail.jpg", m.get("highlight", ""), a.thumb,
                                    variant=(i - 1 + int(time.time() // 86400)) % 5)
         res = checker.check(clip, m)
