@@ -1,0 +1,113 @@
+[
+  {
+    "folder": "/home/user/clip-team/output/stbarths",
+    "clip": "clip_01.mp4",
+    "start": 148.82000000000002,
+    "end": 165.67999999999998,
+    "score": 8.8,
+    "tags": [
+      "emotion",
+      "money",
+      "money_number"
+    ],
+    "hook": "we're going crazy right now, $72 ,000 in profit,",
+    "title": "Vacation Profit $72k",
+    "llm": {
+      "score": 8,
+      "negative_for_tjr": false,
+      "hook_title": "Vacation Profit $72k",
+      "thumbnail_text": "Vacation Profit $72k",
+      "highlight_word": "Profit",
+      "reason": "Clear money figure early, positive emotion, vacation context makes it relatable and shareable."
+    },
+    "thumbnail": "clip_01_thumbnail.jpg",
+    "ok": true,
+    "issues": [],
+    "duration": 16.8,
+    "caption": "we're going crazy right now, $72 ,000 in profit, #TJR #tjrtrades #daytrading #trading #fyp",
+    "reminder": "Regeln (CAMPAIGN_RULES.md): nur TikTok/Reels/Shorts, #TJR, TJR nie negativ, kein Hate-Farming, keine Logos/fremden Wasserzeichen, keine Bots/Reposts/Collabs, Publikum >=50% US/CA/UK/AU/NZ, passende Nische, Auszahlung ab 5.000 Aufrufen."
+  },
+  {
+    "folder": "/home/user/clip-team/output/stbarths",
+    "clip": "clip_02.mp4",
+    "start": 186.48999999999998,
+    "end": 202.3,
+    "score": 7.19,
+    "tags": [
+      "money",
+      "money_number"
+    ],
+    "hook": "So we pretty much made back the entire loss that we took today,",
+    "title": "So we pretty much made back…",
+    "llm": {
+      "score": 8,
+      "negative_for_tjr": false,
+      "hook_title": "",
+      "thumbnail_text": "",
+      "highlight_word": "20k",
+      "reason": "Clear money figure early, positive emotion, strong hook without context issues"
+    },
+    "thumbnail": "clip_02_thumbnail.jpg",
+    "ok": true,
+    "issues": [],
+    "duration": 15.8,
+    "caption": "So we pretty much made back the entire loss that we took today, #TJR #tjrtrades #daytrading #trading #fyp",
+    "reminder": "Regeln (CAMPAIGN_RULES.md): nur TikTok/Reels/Shorts, #TJR, TJR nie negativ, kein Hate-Farming, keine Logos/fremden Wasserzeichen, keine Bots/Reposts/Collabs, Publikum >=50% US/CA/UK/AU/NZ, passende Nische, Auszahlung ab 5.000 Aufrufen."
+  },
+  {
+    "folder": "/home/user/clip-team/output/stbarths",
+    "clip": "clip_03.mp4",
+    "start": 40.29,
+    "end": 78.44,
+    "score": 7.15,
+    "tags": [
+      "emotion",
+      "hot_take",
+      "money",
+      "money_number"
+    ],
+    "hook": "I only lost $30 ,000 today, which isn't too bad,",
+    "title": "Price Not Moving? $30k Lost",
+    "llm": {
+      "score": 8,
+      "negative_for_tjr": false,
+      "hook_title": "Price Not Moving? $30k Lost",
+      "thumbnail_text": "Price Stopped",
+      "highlight_word": "Price",
+      "reason": "Clear money figure early, strong reaction to slow price, no negativity"
+    },
+    "thumbnail": "clip_03_thumbnail.jpg",
+    "ok": true,
+    "issues": [],
+    "duration": 38.1,
+    "caption": "I only lost $30 ,000 today, which isn't too bad, #TJR #tjrtrades #daytrading #trading #fyp",
+    "reminder": "Regeln (CAMPAIGN_RULES.md): nur TikTok/Reels/Shorts, #TJR, TJR nie negativ, kein Hate-Farming, keine Logos/fremden Wasserzeichen, keine Bots/Reposts/Collabs, Publikum >=50% US/CA/UK/AU/NZ, passende Nische, Auszahlung ab 5.000 Aufrufen."
+  },
+  {
+    "folder": "/home/user/clip-team/output/stbarths",
+    "clip": "clip_04.mp4",
+    "start": 111.28999999999999,
+    "end": 130.79999999999998,
+    "score": 6.44,
+    "tags": [
+      "money",
+      "money_number"
+    ],
+    "hook": "Okay boys, we are at lunch, and we are now officially $70 ,000 in profit on this meme coin trade.",
+    "title": "Lunch Break: $70k Profit!",
+    "llm": {
+      "score": 8,
+      "negative_for_tjr": false,
+      "hook_title": "Lunch Break: $70k Profit!",
+      "thumbnail_text": "LUNCH $70k PROFIT",
+      "highlight_word": "LUNCH",
+      "reason": "Clear profit figure early, fun context, positive emotion, no negative framing"
+    },
+    "thumbnail": "clip_04_thumbnail.jpg",
+    "ok": true,
+    "issues": [],
+    "duration": 19.5,
+    "caption": "Okay boys, we are at lunch, and we are now officially $70 ,000 in profit on this meme coin… #TJR #tjrtrades #daytrading #trading #fyp",
+    "reminder": "Regeln (CAMPAIGN_RULES.md): nur TikTok/Reels/Shorts, #TJR, TJR nie negativ, kein Hate-Farming, keine Logos/fremden Wasserzeichen, keine Bots/Reposts/Collabs, Publikum >=50% US/CA/UK/AU/NZ, passende Nische, Auszahlung ab 5.000 Aufrufen."
+  }
+]
