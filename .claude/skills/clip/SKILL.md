@@ -18,3 +18,7 @@ Nichts neu bauen und keinen Code lesen: Das fertige Skript im Repository-Wurzelo
 
 Hochgeladene Dateien liegen unter `/root/.claude/uploads/...` – den Pfad direkt übergeben.
 YouTube-Links gehen auf Cloud-Servern meist nicht (Bot-Sperre) – dann um die Datei bitten.
+
+## Danach
+Ablauf aus `CLAUDE.md` („Ablauf nach jedem Video“): Ergebnisse auf Branch `claude/clips-<video-name>` pushen
+und den Branch per send_message an die Regelcheck-Sitzung melden.

@@ -4,3 +4,11 @@
 - Kampagnenregeln stehen in `CAMPAIGN_RULES.md` und gelten für jeden Clip, jede Caption und jedes Thumbnail.
   Vor dem Ausliefern kurz dagegen prüfen und den Nutzer auf Verstöße hinweisen.
 - Antworten an den Nutzer auf Deutsch, kurz.
+
+## Ablauf nach jedem Video (vom Nutzer festgelegt, 13.12.2026)
+1. Clips machen (siehe oben).
+2. Ergebnisse auf einen eigenen Branch pushen, nie auf main: `claude/clips-<video-name>`.
+   Nur `output/<video>/clip_XX.mp4`, `clip_XX_thumbnail.jpg`, `clip_XX_caption.txt`, `report.json` (mit `git add -f`).
+3. Branch-Namen und Dateiliste per send_message an die Regelcheck-Sitzung „Team chat im Repo“
+   (session_01KNhCveawJGWUn4Vaz2x6FK) schicken. Die prüft gegen CAMPAIGN_RULES.md; gepostet wird von
+   „Team chat review und posting“.
