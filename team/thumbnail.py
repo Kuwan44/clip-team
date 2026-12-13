@@ -62,7 +62,7 @@ def best_frame(video, start, end, n=16):
 
 def text_zone(head_y):
     """Text dorthin, wo kein Gesicht ist: Kopf oben -> Text unten, sonst oben."""
-    return "bottom" if head_y < 0.42 else "top"
+    return "bottom" if head_y < 0.55 else "top"
 
 def background(frame_bgr, x_center, zone="top"):
     """9:16-Ausschnitt um die Person, Farb-Grading, Vignette, dunkler Verlauf oben für den Text."""
