@@ -7,14 +7,16 @@ import json, os, re, urllib.request
 
 HOST = os.environ.get("OLLAMA_HOST", "http://localhost:11434")
 
-PROMPT = """You are the editor of a viral short-form clip channel for the day trader TJR (TJR Trades).
-Rate this stream transcript excerpt as a standalone TikTok / Reels / Shorts clip.
+PROMPT = """You are the editor of a short-form clip channel for the day trader TJR (TJR Trades),
+posting to TikTok, Instagram Reels and YouTube Shorts for an official clipping campaign.
+Rate this transcript excerpt as a standalone clip.
 
-What goes viral for TJR: a concrete money figure in the first seconds, big emotion (outburst, hype,
-laughter), a story turning point, a clear question + answer, a bold hot take, a funny moment.
-What fails: needs context to understand, slow start, rambling, pure chart talk.
-Campaign rule: the clip must NEVER portray TJR negatively (mocking, embarrassing, controversial in a bad way).
-
+The campaign wants: FUNNY moments, MEMORABLE QUOTES, and strong REACTIONS / memorable moments from TJR.
+Also strong: a concrete money figure early, big emotion, a story turning point, a bold but positive take.
+Fails: needs context to understand, slow start, rambling, pure chart talk.
+Hard rules (set "negative_for_tjr": true if broken): never portray TJR negatively, no mocking or
+embarrassing him, no negative or false narrative ("hate farming"), nothing drug/scandal-centred that
+makes him look bad.
 Never invent numbers, money amounts or facts that are not in the excerpt.
 
 Excerpt ({dur:.0f} s):

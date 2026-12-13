@@ -79,7 +79,8 @@ def process(source, a):
         if a.thumb != "off":
             print(f"🎨 Thumbnail ({a.thumb}) …")
             thumb = thumbnail.make(src, m["start"], m["end"], m.get("thumb_text") or title,
-                                   work / f"clip_{i:02d}_thumbnail.jpg", m.get("highlight", ""), a.thumb)
+                                   work / f"clip_{i:02d}_thumbnail.jpg", m.get("highlight", ""), a.thumb,
+                                   variant=(i - 1 + int(time.time() // 86400)) % 5)
         res = checker.check(clip, m)
         report.append({"folder": str(work.resolve()), "clip": clip.name, "start": m["start"], "end": m["end"], "score": m["score"],
                        "tags": m["tags"], "hook": m["hook"], "title": title, "llm": m.get("llm"),

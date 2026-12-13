@@ -55,7 +55,7 @@ Ergebnis in `output/<video>/`:
 | Designer | Blender, YOLO-Pose, Pillow | sucht das beste Standbild (scharf, Gesicht frontal), Text nie übers Gesicht, 3D-Schrift |
 | Checker  | ffprobe               | prüft Länge und Format, schreibt Caption und Hashtags |
 
-Vor dem Hochladen jeden Clip kurz ansehen. TJR nie negativ darstellen, die Kampagnenregeln beachten (mind. 50 % Publikum aus US/CA/UK/AU/NZ).
+Vor dem Hochladen jeden Clip kurz ansehen und gegen die Kampagnenregeln in `CAMPAIGN_RULES.md` prüfen.
 
 ## GitHub-Werkzeuge in `github/`
 Alle Projekte sind als Verweise (Git-Submodule) gespeichert, mit genau dem Stand, den ich getestet habe.

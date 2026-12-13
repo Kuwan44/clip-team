@@ -15,6 +15,8 @@ KEYWORDS = {
     "emotion": (2.0, r"\b(oh my god|no way|let's go|lets go|come on|what the|holy|insane|crazy|bro|dude|wow|stop|shut up|are you serious|i can't|unbelievable|dumb|stupid)\b"),
     "story": (2.0, r"\b(told me|my parents|my dad|teachers?|never going to make|you're never|people said|everybody said|i moved|i quit|the moment|that's when|turned|first time|when i was|i quit|i almost|changed my life|never again|the reason|the truth|secret|nobody tells you)\b"),
     "question": (1.5, r"\b(why|how do you|how did you|what would you|should i|is it worth)\b"),
+    "funny": (2.5, r"\b(haha|hahaha|lol|i'm dead|bro what|that's hilarious|funny|joke|i'm joking|i'm kidding|laughing)\b"),
+    "quote": (2.0, r"\b(remember this|listen to me|here's the thing|the truth is|you have to|you need to|if you want|discipline|consistency|patience|the market doesn't care)\b"),
     "hot_take": (1.5, r"\b(never|always|worst|best|scam|everyone|nobody|honestly|real talk|biggest mistake)\b"),
 }
 KW = {k: (w, re.compile(p, re.I)) for k, (w, p) in KEYWORDS.items()}
