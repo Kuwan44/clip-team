@@ -4,6 +4,8 @@
 - Kampagnenregeln stehen in `CAMPAIGN_RULES.md` und gelten für jeden Clip, jede Caption und jedes Thumbnail.
   Vor dem Ausliefern kurz dagegen prüfen und den Nutzer auf Verstöße hinweisen.
 - Antworten an den Nutzer auf Deutsch, kurz.
+- Nie fragen, ob ein Video TJR zeigt: Der Nutzer prüft das immer, bevor er Video oder Link schickt.
+- Schritte 1–3 unten ohne Rückfrage ausführen (Generalfreigabe des Nutzers, 13.12.2026).
 
 ## Ablauf nach jedem Video (vom Nutzer festgelegt, 13.12.2026)
 1. Clips machen (siehe oben).
