@@ -2,5 +2,6 @@ yt-dlp[default]>=2026.12.6
 faster-whisper>=1.2.1
 numpy
 opencv-python-headless
+onnxruntime
 ultralytics
 av<16

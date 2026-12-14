@@ -221,13 +221,24 @@ def render_3d(bg_path, text, highlight, out_path, samples=24, zone="top", varian
     if r.returncode != 0 or not pathlib.Path(out_path).exists():
         raise RuntimeError(r.stderr[-800:])
 
+def face_zone(top, bottom):
+    """Textzone, die den Kopf (oben..unten, 0..1) nicht verdeckt: dort, wo mehr Platz ist."""
+    return "top" if top > 1 - bottom else "bottom"
+
 def make(video, start, end, text, out_path, highlight="", style="2d", variant=0):
-    frame, x, head = best_frame(video, start, end)
-    if frame is None:
-        return None
-    zone = text_zone(head)
+    # Zuerst: schärfstes frontales Gesicht + GFPGAN-Schärfung; sonst altes Verfahren
+    from . import face_restore
+    ff = face_restore.make_face_frame(video, start, end)
+    if ff is not None:
+        frame, x, top, bottom = ff
+        zone = face_zone(top, bottom)
+    else:
+        frame, x, head = best_frame(video, start, end)
+        if frame is None:
+            return None
+        zone = text_zone(head)
     bg = background(frame, x, zone)
-    out_path = pathlib.Path(out_path)
+    out_path = pathlib.Path(out_path).resolve()   # Blender läuft in anderem Ordner
     if style == "3d":
         try:
             bgp = out_path.with_name(out_path.stem + "_bg.png"); bg.save(bgp)
