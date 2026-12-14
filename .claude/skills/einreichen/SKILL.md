@@ -23,7 +23,8 @@ Danach ist er für die Kampagne verloren. Also direkt nach dem Posten einreichen
 
 ## Ablauf je Post (TikTok, Reel und Short einzeln einreichen)
 1. Kampagnen-URL oben im eingebauten Browser öffnen.
-2. Button **"Submit clip"** klicken.
+2. Button **"Submit clip"** klicken. Kommt ein Popup "Join Reach's Discord": "Not now" → "Skip for now", dann erneut "Submit clip".
+   Tipp: Neue Posts samt Links liefert auch `fetch('/api/submission/submissions/candidate-videos?campaignId=a2730f07-3202-4e24-8b92-9d7a34e29383')` im Seitenkontext (Feld `submitBy` = Frist).
 3. Oben unter "New clips" zeigt der Dialog neue Videos der verknüpften Konten (letzte 30 Min).
    Das passende Video anklicken. Wird keins angezeigt: den öffentlichen Post-Link in **"Paste a link"** einfügen.
 4. Warten, bis die drei Prüfungen grün sind: "Posted from one of your linked accounts",
