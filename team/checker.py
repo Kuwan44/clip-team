@@ -19,4 +19,6 @@ def check(clip_path, moment, required_tags=("#TJR",)):
     caption = (hook[:90] + ("…" if len(hook) > 90 else "")) + " " + " ".join(
         list(required_tags) + ["#tjrtrades", "#daytrading", "#trading", "#fyp"])
     return {"ok": not issues, "issues": issues, "duration": round(d, 1), "caption": caption,
-            "reminder": "TJR nie negativ darstellen; Publikum >=50% US/CA/UK/AU/NZ; keine Bots/KI-Fakes."}
+            "reminder": ("Regeln (CAMPAIGN_RULES.md): nur TikTok/Reels/Shorts, #TJR, TJR nie negativ, kein Hate-Farming, "
+                         "keine Logos/fremden Wasserzeichen, keine Bots/Reposts/Collabs, Publikum >=50% US/CA/UK/AU/NZ, "
+                         "passende Nische, Auszahlung ab 5.000 Aufrufen.")}

@@ -15,6 +15,11 @@ Nichts neu bauen und keinen Code lesen: Das fertige Skript im Repository-Wurzelo
 3. Die Ausgabe ist eine Zeile pro Clip plus der Ordner. Die Dateien `clip_XX.mp4` und `clip_XX_thumbnail.jpg`
    aus diesem Ordner dem Nutzer schicken, mit einer kurzen Tabelle (Clip, Länge, Titel).
 4. Den Nutzer kurz erinnern: Clips vor dem Hochladen ansehen, TJR nie negativ darstellen.
+   Nicht fragen, ob das Video TJR zeigt (prüft der Nutzer vorab).
 
 Hochgeladene Dateien liegen unter `/root/.claude/uploads/...` – den Pfad direkt übergeben.
 YouTube-Links gehen auf Cloud-Servern meist nicht (Bot-Sperre) – dann um die Datei bitten.
+
+## Danach
+Ablauf aus `CLAUDE.md` („Ablauf nach jedem Video“): Ergebnisse auf Branch `claude/clips-<video-name>` pushen
+und den Branch per send_message an die Regelcheck-Sitzung melden. Ohne Rückfrage.

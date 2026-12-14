@@ -10,6 +10,8 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 FONT = ROOT / "fonts" / "Anton-Regular.ttf"
 W, H = 1080, 1920
 YELLOW = (255, 230, 0)
+# Wechselnde Akzentfarben/Neigung, damit Thumbnails sich nicht wiederholen (Kampagnenregel)
+PALETTE = [(255, 230, 0), (0, 230, 118), (0, 200, 255), (255, 90, 60), (255, 120, 230)]
 
 _pose = None
 
@@ -60,7 +62,7 @@ def best_frame(video, start, end, n=16):
 
 def text_zone(head_y):
     """Text dorthin, wo kein Gesicht ist: Kopf oben -> Text unten, sonst oben."""
-    return "bottom" if head_y < 0.42 else "top"
+    return "bottom" if head_y < 0.55 else "top"
 
 def background(frame_bgr, x_center, zone="top"):
     """9:16-Ausschnitt um die Person, Farb-Grading, Vignette, dunkler Verlauf oben für den Text."""
@@ -98,7 +100,9 @@ def _lines(text, max_chars=11):
     if cur: lines.append(cur)
     return lines[:3]
 
-def draw_text_2d(img, text, highlight="", zone="top"):
+def draw_text_2d(img, text, highlight="", zone="top", variant=0):
+    accent = PALETTE[variant % len(PALETTE)]
+    tilt = [3, -3, 2, -2, 0][variant % 5]
     from PIL import Image, ImageDraw, ImageFont, ImageFilter
     hl = _highlights(text, highlight)
     lines = _lines(text)
@@ -114,7 +118,7 @@ def draw_text_2d(img, text, highlight="", zone="top"):
         widths = [d.textlength(w + " ", font=font) for w in words]
         x = (W - (sum(widths) - d.textlength(" ", font=font))) / 2
         for w, wd in zip(words, widths):
-            col = YELLOW if (w.strip(".,!?") in hl or (not hl and i == len(lines) - 1)) else (255, 255, 255)
+            col = accent if (w.strip(".,!?") in hl or (not hl and i == len(lines) - 1)) else (255, 255, 255)
             d.text((x, y), w, font=font, fill=col, stroke_width=14, stroke_fill=(0, 0, 0))
             x += wd
         y += int(size * 1.02)
@@ -122,8 +126,8 @@ def draw_text_2d(img, text, highlight="", zone="top"):
     shadow.paste((0, 0, 0, 200), (0, 0), layer.split()[3])
     shadow = shadow.filter(ImageFilter.GaussianBlur(18))
     cy = y - block / 2
-    layer = layer.rotate(3, resample=Image.BICUBIC, center=(W / 2, cy))
-    shadow = shadow.rotate(3, resample=Image.BICUBIC, center=(W / 2, cy))
+    layer = layer.rotate(tilt, resample=Image.BICUBIC, center=(W / 2, cy))
+    shadow = shadow.rotate(tilt, resample=Image.BICUBIC, center=(W / 2, cy))
     out = img.convert("RGBA")
     out.alpha_composite(shadow, (12, 18)); out.alpha_composite(layer)
     return out.convert("RGB")
@@ -155,10 +159,10 @@ def mat(name, rgb, emit):
     p.inputs["Metallic"].default_value = 0.3
     p.inputs["Emission Color"].default_value = (*rgb, 1); p.inputs["Emission Strength"].default_value = emit
     return m
-white, yellow = mat("w", (1, 1, 1), 0.6), mat("y", (1, 0.82, 0.0), 0.7)
+white, yellow = mat("w", (1, 1, 1), 0.6), mat("y", tuple(cfg["accent"]), 0.7)
 black = mat("k", (0.0, 0.0, 0.0), 0.0)
 side = mat("s", (0.12, 0.09, 0.02), 0.0)
-rot = (math.radians(8), math.radians(-10), math.radians(3))
+rot = (math.radians(8), math.radians(cfg["tilt_y"]), math.radians(cfg["tilt"]))
 size = cfg["size"]
 n = len(cfg["lines"])
 step = size * 0.86
@@ -198,11 +202,13 @@ sc.render.filepath = cfg["out"]
 bpy.ops.render.render(write_still=True)
 '''
 
-def render_3d(bg_path, text, highlight, out_path, samples=24, zone="top"):
+def render_3d(bg_path, text, highlight, out_path, samples=24, zone="top", variant=0):
     hl = _highlights(text, highlight)
     lines = _lines(text)
     longest = max(len(l) for l in lines)
     cfg = {"bg": str(bg_path), "font": str(FONT), "out": str(out_path), "samples": samples,
+           "accent": [c / 255 for c in PALETTE[variant % len(PALETTE)]],
+           "tilt": [3, -3, 2, -2, 0][variant % 5], "tilt_y": [-10, 10, -8, 8, -6][variant % 5],
            "size": 3.6 if longest <= 8 else min(3.0, 28.0 / longest), "zone": zone,
            "lines": [{"text": l, "hl": sorted({w.strip(".,!?") for w in l.split()} & hl)
                                 if hl else (l.split() if i == len(lines) - 1 else [])}
@@ -215,7 +221,7 @@ def render_3d(bg_path, text, highlight, out_path, samples=24, zone="top"):
     if r.returncode != 0 or not pathlib.Path(out_path).exists():
         raise RuntimeError(r.stderr[-800:])
 
-def make(video, start, end, text, out_path, highlight="", style="2d"):
+def make(video, start, end, text, out_path, highlight="", style="2d", variant=0):
     frame, x, head = best_frame(video, start, end)
     if frame is None:
         return None
@@ -225,10 +231,10 @@ def make(video, start, end, text, out_path, highlight="", style="2d"):
     if style == "3d":
         try:
             bgp = out_path.with_name(out_path.stem + "_bg.png"); bg.save(bgp)
-            render_3d(bgp, text, highlight, out_path, zone=zone)
+            render_3d(bgp, text, highlight, out_path, zone=zone, variant=variant)
             bgp.unlink(missing_ok=True)
             return out_path
         except Exception as e:
             print(f"   Thumbnail 3D fehlgeschlagen ({str(e)[-200:]}), nehme 2D")
-    draw_text_2d(bg, text, highlight, zone).save(out_path, quality=92)
+    draw_text_2d(bg, text, highlight, zone, variant).save(out_path, quality=92)
     return out_path
