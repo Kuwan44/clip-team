@@ -14,3 +14,6 @@
 3. Branch-Namen und Dateiliste per send_message an die Regelcheck-Sitzung „Team chat im Repo“
    (session_01KNhCveawJGWUn4Vaz2x6FK) schicken. Die prüft gegen CAMPAIGN_RULES.md; gepostet wird von
    „Team chat review und posting“.
+
+## Nach dem Posten (14.12.2026)
+- Jeden live gegangenen Post innerhalb von 30 Minuten bei Content Rewards einreichen: siehe `.claude/skills/einreichen/SKILL.md`.
