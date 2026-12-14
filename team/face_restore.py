@@ -162,7 +162,8 @@ def make_face_frame(video, start, end):
         frame, face = best_face_frame(video, start, end)
         if frame is None:
             return None
-        frame = restore(frame, face)
+        # GFPGAN-Schärfung aus: wirkt plastisch (Kuwan, 14.12.2026). Nur noch das schärfste echte Bild.
+        # frame = restore(frame, face)
         h, w = frame.shape[:2]
         x, y, fw, fh = face[:4]
         # Kopfbereich großzügig (Stirn/Haare/Kinn) für die Text-Platzierung
