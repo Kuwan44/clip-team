@@ -5,6 +5,10 @@
   Vor dem Ausliefern kurz dagegen prüfen und den Nutzer auf Verstöße hinweisen.
 - Antworten an den Nutzer auf Deutsch, kurz.
 - Nie fragen, ob ein Video TJR zeigt: Der Nutzer prüft das immer, bevor er Video oder Link schickt.
+- Hook: In der ersten Sekunde ein großer, neugierig machender Fragetext (z. B. „Would you sell at $72K?“), zusätzlich zu den Untertiteln.
+- Captions mit Nischen-Tags: #TJR #tjrtrades #daytrading #futurestrading #tradingtips (kein #fyp/#reels/#shorts).
+- Flüche im Ton piepen und im Untertitel zensieren (TikTok sperrt sonst den Für-dich-Feed).
+- Thumbnails: echtes, scharfes Standbild aus der Quelle (ohne eingebrannte Untertitel), ohne Freistellen und ohne Gesichts-KI, mit flachem Text.
 - Schritte 1–3 unten ohne Rückfrage ausführen (Generalfreigabe des Nutzers, 13.12.2026).
 
 ## Ablauf nach jedem Video (vom Nutzer festgelegt, 13.12.2026)

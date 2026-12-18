@@ -24,7 +24,7 @@ Excerpt ({dur:.0f} s):
 
 Answer ONLY with JSON:
 {{"score": <0-10 virality>, "negative_for_tjr": <true/false>,
-  "hook_title": "<max 7 words, English, punchy on-screen title that makes people stay>",
+  "hook_title": "<max 7 words, English, a curiosity question to the viewer shown big in the first second, e.g. \"Would you sell at $72K?\">",
   "thumbnail_text": "<2-4 words, English, huge thumbnail text>",
   "highlight_word": "<the single most important word of the hook_title>",
   "reason": "<one short sentence>"}}"""

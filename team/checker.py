@@ -17,7 +17,7 @@ def check(clip_path, moment, required_tags=("#TJR",)):
     if (s["width"], s["height"]) != (1080, 1920): issues.append(f"Format {s['width']}x{s['height']} statt 1080x1920")
     hook = moment["hook"].strip()
     caption = (hook[:90] + ("…" if len(hook) > 90 else "")) + " " + " ".join(
-        list(required_tags) + ["#tjrtrades", "#daytrading", "#trading", "#fyp"])
+        list(required_tags) + ["#tjrtrades", "#daytrading", "#futurestrading", "#tradingtips"])
     return {"ok": not issues, "issues": issues, "duration": round(d, 1), "caption": caption,
             "reminder": ("Regeln (CAMPAIGN_RULES.md): nur TikTok/Reels/Shorts, #TJR, TJR nie negativ, kein Hate-Farming, "
                          "keine Logos/fremden Wasserzeichen, keine Bots/Reposts/Collabs, Publikum >=50% US/CA/UK/AU/NZ, "
