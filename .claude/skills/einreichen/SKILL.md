@@ -38,6 +38,10 @@ Danach ist er für die Kampagne verloren. Also direkt nach dem Posten einreichen
 6. Kontrolle: https://contentrewards.com/c/submissions muss den Clip als "Pending" zeigen.
 7. Ins Protokoll `/mnt/project-files/einreichungen/LOG.md` schreiben: Datum/Uhrzeit, Clip, Plattform, Link, Ergebnis.
 
+## Freecash-Besonderheiten (19.12.2026)
+- Pro Clip nur **eine** Plattform einreichen ("no submitting the same clip on multiple platforms"), Standard: TikTok.
+- Ein "Before you submit"-Hinweis mit "Hold to confirm" kann vor dem Dialog kommen, wenn der Brief neu ist. Den darf Claude nicht halten: sofort Kuwan bitten, ihn zu bestätigen (gilt danach fürs Konto).
+
 ## Vorher kurz prüfen
 - Freecash: Regeln in `CAMPAIGN_RULES_FREECASH.md` ("Freecash" in Caption/Text/Ton, keine Verdienst-Claims, keine Musik mit Rechten, nicht bei anderer Kampagne eingereicht).
 - TJR (falls wieder aktiv): `CAMPAIGN_RULES.md`, Caption mit #TJR, keine fremden Logos.
