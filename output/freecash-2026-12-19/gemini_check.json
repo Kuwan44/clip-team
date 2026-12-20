@@ -1,0 +1,58 @@
+{
+  "clip_01_clean.mp4": {
+    "regeln": "CAMPAIGN_RULES_FREECASH.md",
+    "urteil": "ok",
+    "hook_text": "TOILET PAPER OR MYSTERY BOX?",
+    "verstoesse": [],
+    "unsicher": [
+      "Ob das Quell-VOD von @official.freecash aus den letzten 48 Stunden stammt, ist im Clip nicht erkennbar.",
+      "Kleine entfernte Autos und Hausfronten am Straßenrand sind zu unscharf, um Kennzeichen oder Hausnummern zu 100 % auszuschließen.",
+      "Bei 0:07–0:08 gibt es einen nicht-linearen Schnitt/Neustart der Szene (erst Countdown bis 'too late', dann erneute Vorstellung von Mystery Box vs. Klopapier).",
+      "Die bedruckte Seite des Kartons bei 0:27–0:28 ist zu schräg/klein, um ein eventuelles Markenlogo sicher auszuschließen."
+    ],
+    "staerke": 7,
+    "bessere_hooks": [
+      "Would you risk this for toilet paper?",
+      "Mystery box or just toilet paper?",
+      "Three seconds: TV or toilet paper?"
+    ],
+    "begruendung": "Der Clip erfüllt die Kampagnenregeln sauber (9:16, ca. 41 s, Hook-Text, Untertitel, Freecash-Pflichtnennung, passendes Thumbnail, keine erkennbaren Flüche, Musik, Claims oder Daten).",
+    "modell": "gemini-helium-medium (Pro-Abo)"
+  },
+  "clip_02_clean.mp4": {
+    "regeln": "CAMPAIGN_RULES_FREECASH.md",
+    "urteil": "ok",
+    "hook_text": "HOW WOULD YOU ESCAPE THIS CELL?",
+    "verstoesse": [],
+    "unsicher": [
+      "Logo bzw. Schriftzug auf der Kappe des Fahrers ist im Winkel nicht eindeutig lesbar",
+      "Alter des Quell-VODs (48-Stunden-Regel) und mögliches Double-Dipping sind aus dem Clip allein nicht prüfbar"
+    ],
+    "staerke": 6,
+    "bessere_hooks": [
+      "Only one shovel to escape?",
+      "Solve this prison riddle fast",
+      "He only has two days left"
+    ],
+    "begruendung": "Der Clip erfüllt alle Format- und Inhaltsregeln inklusive Hook-Text, Untertiteln, Freecash-Nennung und passendem Thumbnail ohne erkennbare Verstöße.",
+    "modell": "gemini-helium-medium (Pro-Abo)"
+  },
+  "clip_03_clean.mp4": {
+    "regeln": "CAMPAIGN_RULES_FREECASH.md",
+    "urteil": "ok",
+    "hook_text": "WOULD YOU EAT SPICY MANGO CANDY?",
+    "verstoesse": [],
+    "unsicher": [
+      "Ob das Quellmaterial wirklich aus den letzten 48 Stunden stammt und nicht bei einer anderen Kampagne eingereicht wurde, ist aus dem Clip allein nicht prüfbar.",
+      "Kleine Sticker auf dem Laptop im Hintergrund sind zu unscharf, um fremde Logos sicher auszuschließen."
+    ],
+    "staerke": 7,
+    "bessere_hooks": [
+      "Would you survive spicy Mexican candy?",
+      "Testing spicy mango candy in RV",
+      "Too spicy for the road trip?"
+    ],
+    "begruendung": "Der Clip erfüllt alle sicht- und hörbaren Kampagnenregeln inklusive Hook, Untertiteln, Freecash-Hinweis, zensierten Flüchen und passendem Thumbnail, ist mit rund 39 Sekunden aber etwas länger als die empfohlenen 15 bis 30 Sekunden.",
+    "modell": "gemini-helium-medium (Pro-Abo)"
+  }
+}
