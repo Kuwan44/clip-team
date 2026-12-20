@@ -32,6 +32,7 @@ Wichtige Optionen:
 - `--layout crop --crop-x 0.8`: fester Ausschnitt, 0 = links, 1 = rechts
 - `--model medium`: genaueres Mitschreiben, aber langsamer. Ohne Grafikkarte reicht `small`.
 - `--llm qwen3:8b`: welches Ollama-Modell bewertet. Mit `off` schaltest du die KI-Bewertung aus.
+- `--gemini off`: schaltet die zweite Meinung von Gemini ab (Standard: an, wenn Antigravity CLI oder Gemini CLI installiert ist)
 - `--thumb 3d`: Thumbnail mit Blender in 3D (Standard). `2d` ist schneller, `off` schaltet es ab.
 - `--cookies chrome`: nutzt deinen YouTube-Login aus Chrome, falls YouTube „Sign in to confirm you're not a bot“ meldet (nur am eigenen PC)
 - `--min 15 --max 55`: Clip-Länge in Sekunden
@@ -50,12 +51,22 @@ Ergebnis in `output/<video>/`:
 | Listener | faster-whisper, ffmpeg | schreibt mit (mit Wort-Zeitstempeln), misst die Lautstärke |
 | Editor   | eigene Logik          | bewertet Momente: Geldbetrag im Hook, Emotion/Lautstärke-Spitze, Story-Wendepunkt, Frage, Hot Take, Sprechdichte |
 | Judge    | Ollama (lokale KI)    | bewertet die Kandidaten, schreibt Hook-Titel, wirft Clips raus, die TJR negativ zeigen |
+| Gemini   | Antigravity CLI (Pro-Abo) | zweite Meinung: bewertet die Kandidaten, schlägt Hooks vor, prüft fertige Clips gegen die Regeln |
 | Tracker  | Ultralytics YOLO      | der 9:16-Ausschnitt folgt der Person, ohne zu wackeln |
 | Cutter   | ffmpeg                | Schnitt, Untertitel, animierter Hook-Titel, Lautheit -14 LUFS |
 | Designer | Blender, YOLO-Pose, Pillow | sucht das beste Standbild (scharf, Gesicht frontal), Text nie übers Gesicht, 3D-Schrift |
 | Checker  | ffprobe               | prüft Länge und Format, schreibt Caption und Hashtags |
 
 Vor dem Hochladen jeden Clip kurz ansehen und gegen die Kampagnenregeln in `CAMPAIGN_RULES.md` prüfen.
+
+## Gemini
+    python -m team.gemini status
+    python -m team.gemini frage "Welcher Hook ist stärker: A oder B?"
+    python -m team.gemini pruefen output/<video> --regeln CAMPAIGN_RULES.md
+
+`pruefen` schickt eine verkleinerte Kopie jedes Clips mit Caption und Thumbnail an Gemini und schreibt `gemini_check.json`.
+Genutzt wird zuerst das Google-AI-Pro-Abo über die Antigravity CLI (`winget install Google.AntigravityCLI`, dann `agy login`),
+nur als Reserve die Gemini CLI mit API-Schlüssel.
 
 ## GitHub-Werkzeuge in `github/`
 Alle Projekte sind als Verweise (Git-Submodule) gespeichert, mit genau dem Stand, den ich getestet habe.

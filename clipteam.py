@@ -43,7 +43,7 @@ def ensure_ready():
             time.sleep(3)
 
 ensure_ready()
-from team import scout, listener, editor, cutter, checker, judge, watcher, thumbnail
+from team import scout, listener, editor, cutter, checker, gemini, judge, watcher, thumbnail
 
 def process(source, a):
     out = pathlib.Path(a.out)
@@ -59,11 +59,14 @@ def process(source, a):
     loud = listener.loudness(src)
 
     print("🧠 Editor: suche die besten Momente …")
-    pool = a.top * 3 if a.llm else a.top
+    pool = a.top * 3 if a.llm or a.gemini else a.top
     moments = [m for m in editor.find_moments(words, loud, a.min, a.max, pool) if m["score"] >= a.min_score]
     if a.llm and moments:
         print(f"⚖️  Judge: KI ({a.llm}) bewertet {len(moments)} Kandidaten …")
-        moments = judge.rerank(moments, a.llm, a.top)
+        moments = judge.rerank(moments, a.llm, len(moments) if a.gemini else a.top)
+    if a.gemini and moments:
+        print(f"✨ Gemini: zweite Meinung zu {len(moments)} Kandidaten …")
+        moments = judge.second_opinion(moments, a.top)
     moments = moments[:a.top]
     if not moments:
         print("Keine guten Momente gefunden."); return []
@@ -83,7 +86,7 @@ def process(source, a):
                                    variant=(i - 1 + int(time.time() // 86400)) % 5)
         res = checker.check(clip, m)
         report.append({"folder": str(work.resolve()), "clip": clip.name, "start": m["start"], "end": m["end"], "score": m["score"],
-                       "tags": m["tags"], "hook": m["hook"], "title": title, "llm": m.get("llm"),
+                       "tags": m["tags"], "hook": m["hook"], "title": title, "llm": m.get("llm"), "gemini": m.get("gemini"),
                        "thumbnail": thumb.name if thumb else None, **res})
         (work / f"clip_{i:02d}_caption.txt").write_text(res["caption"] + "\n")
     (work / "report.json").write_text(json.dumps(report, indent=2, ensure_ascii=False))
@@ -98,8 +101,9 @@ def summary(report, out):
         print("Keine guten Momente gefunden."); return
     for r in report:
         folder = (out / r["clip"]).parent
+        g = f"{r['gemini']['score']:g}/10" if r.get("gemini") else "nicht genutzt"
         print(f"{r['clip']} | {r['duration']}s | Score {r['score']} | {'OK' if r['ok'] else '; '.join(r['issues'])} | "
-              f"Titel: {r['title']} | Thumb: {r.get('thumbnail')}")
+              f"Titel: {r['title']} | Thumb: {r.get('thumbnail')} | Gemini: {g}")
     print("Ordner:", report[0].get("folder", ""))
 
 def main():
@@ -121,6 +125,7 @@ def main():
     ap.add_argument("--model", default="small", help="Whisper-Modell: tiny/base/small/medium/large-v3")
     ap.add_argument("--lang", default="en")
     ap.add_argument("--llm", default="auto", help="Ollama-Modell (z. B. qwen3:8b), 'auto' oder 'off'")
+    ap.add_argument("--gemini", choices=["auto", "off"], default="auto", help="Gemini als zweite Meinung")
     ap.add_argument("--transcript", help="vorhandenes Wort-Transkript (JSON) statt Whisper")
     ap.add_argument("--out", default="output")
     ap.add_argument("--min-score", type=float, default=10, help="schwache Momente überspringen")
@@ -137,7 +142,8 @@ def main():
             a.llm = pref[0] if pref else None
     elif a.llm == "off":
         a.llm = None
-    print(f"Einstellungen: Layout={a.layout}  KI-Judge={'aus (Ollama läuft nicht)' if not a.llm else a.llm}")
+    a.gemini = a.gemini == "auto" and gemini.available()
+    print(f"Einstellungen: Layout={a.layout}  KI-Judge={'aus (Ollama läuft nicht)' if not a.llm else a.llm}  Gemini={'an' if a.gemini else 'aus'}")
 
     sources = list(a.sources)
     if a.list:
