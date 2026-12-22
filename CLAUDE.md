@@ -18,3 +18,8 @@
 3. Branch-Namen und Dateiliste per send_message an die Regelcheck-Sitzung „Team chat im Repo“
    (session_01KNhCveawJGWUn4Vaz2x6FK) schicken. Die prüft gegen CAMPAIGN_RULES.md; gepostet wird von
    „Team chat review und posting“.
+
+## Worker und Speicherplatz (22.12.2026)
+- Parallele Python-Läufe nur über `team.workers.pool(n)` im `with`-Block: Die Worker beenden sich selbst, wenn der Elternprozess abbricht.
+- Am Ende jedes Laufs `python -m team.workers --beenden` (oder `pruefen()` im Skript): Es meldet und beendet verwaiste multiprocessing-Worker, sonst nichts.
+- Daten (Downloads, Rohmaterial, Zwischendateien, Clips) liegen auf K:, nicht auf C: (Wunsch des Nutzers). Speicherort: `K:\clip-team-data\output`, `clipteam.py --out K:\clip-team-data\output`.
