@@ -1,0 +1,61 @@
+{
+  "clip_01_clean.mp4": {
+    "regeln": "CAMPAIGN_RULES_FREECASH.md",
+    "urteil": "ok",
+    "hook_text": "WOULD YOU KISS THIS GOLDEN PEACOCK?",
+    "verstoesse": [],
+    "unsicher": [
+      "Im Hintergrund (ca. 0:04–0:23 und im Thumbnail) ist das Kennzeichen eines geparkten silbernen Autos im Bild, wirkt aber zu klein und unscharf, um es sicher zu lesen.",
+      "Im Thumbnail ist oben links ein Schild mit 'WOODSON' (möglicher Standort-Hinweis) sowie auf dem Wohnmobil die Markenlogos 'Coachmen' und 'dyson' zu sehen.",
+      "Ob das Quellmaterial aus den letzten 48 Stunden stammt und ein eigener Schnitt ist, lässt sich allein anhand von Video und Thumbnail nicht prüfen."
+    ],
+    "staerke": 7,
+    "bessere_hooks": [
+      "Wait until Santa kisses this...",
+      "Strangest gift on our road trip",
+      "She refused to kiss it"
+    ],
+    "begruendung": "Der 24-Sekunden-Clip im 9:16-Format erfüllt die Kampagnenregeln mit klarem Hook, Untertiteln, passendem Thumbnail und Freecash-Branding ohne erkennbare Flüche, Verdienst-Claims oder urheberrechtlich geschützte Musik.",
+    "modell": "gemini-helium-medium (Pro-Abo)"
+  },
+  "clip_02_clean.mp4": {
+    "regeln": "CAMPAIGN_RULES_FREECASH.md",
+    "urteil": "ok",
+    "hook_text": "VACUUM OR FANCY SKI GOGGLES?",
+    "verstoesse": [],
+    "unsicher": [
+      "Quellmaterial-Alter (letzte 48 Stunden von @official.freecash) lässt sich aus dem Clip allein nicht prüfen",
+      "Im Hintergrund stehen parkende Autos mit weit entfernten, im Schatten/Gegenlicht nicht lesbaren Kennzeichen",
+      "Im Hintergrund ist ein von der Sonne überstrahltes Schild zu sehen, dessen Text nicht eindeutig lesbar ist",
+      "Im Thumbnail ist der Kopf/das Gesicht des Mannes im Weihnachtskostüm oben abgeschnitten"
+    ],
+    "staerke": 7,
+    "bessere_hooks": [
+      "Dyson Vacuum or Goofy Ski Goggles?",
+      "She Picked a Vacuum Over These Goggles",
+      "Would You Pick Dyson or Goggles?",
+      "Santa Gave Her One Tough Choice"
+    ],
+    "begruendung": "Der ca. 30 Sekunden lange 9:16-Clip erfüllt alle sicht- und hörbaren Kampagnenregeln mit klarem Hook-Text, Untertiteln, Freecash-Nennung und dem Nice-to-have-Live-Hinweis, ohne erkennbare Regelverstöße.",
+    "modell": "gemini-helium-medium (Pro-Abo)"
+  },
+  "clip_03_clean.mp4": {
+    "regeln": "CAMPAIGN_RULES_FREECASH.md",
+    "urteil": "ok",
+    "hook_text": "HAIR TOOL OR GOLDEN PEACOCK?",
+    "verstoesse": [],
+    "unsicher": [
+      "Fremde Markenlogos sind deutlich sichtbar (BALENCIAGA auf der Skibrille des Weihnachtsmanns und im Thumbnail, Dyson auf dem Karton bei 0:06–0:08) – die Kampagnenregeln verbieten dies jedoch nicht ausdrücklich.",
+      "Quellmaterial-Aktualität (letzte 48 Stunden, offizieller Freecash-Stream) und kein Double-Dipping sind allein anhand des Clips nicht prüfbar.",
+      "Bei 0:25 wirkt der Untertitel 'IT'S PROBABLY WHAT I MEAN.' akustisch leicht ungenau, und der Clip bricht bei 0:27 mitten im Satz ('Why not? Why...') ab."
+    ],
+    "staerke": 6,
+    "bessere_hooks": [
+      "Dyson Airwrap or a golden peacock?",
+      "Pick one: Dyson or dead peacock",
+      "Santa offered her a taxidermy peacock"
+    ],
+    "begruendung": "Der Clip erfüllt alle Pflichtregeln (9:16, ca. 28 s, Hook-Text, Untertitel, Freecash-Nennung, passendes Thumbnail, keine Kennzeichen/Adressen/Musik/Flüche), nur die sichtbaren Logos und der abrupte Schnitt am Ende bleiben leicht verbesserbar.",
+    "modell": "gemini-helium-medium (Pro-Abo)"
+  }
+}
