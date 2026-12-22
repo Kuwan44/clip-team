@@ -1,0 +1,57 @@
+{
+  "clip_01_clean.mp4": {
+    "regeln": "CAMPAIGN_RULES_FREECASH.md",
+    "urteil": "ok",
+    "hook_text": "WHAT PERCENT BANANA ARE YOU?",
+    "verstoesse": [],
+    "unsicher": [
+      "Ob das Quell-VOD wirklich aus den letzten 48 Stunden stammt und nicht bei einer anderen Kampagne eingereicht wurde, ist aus dem Clip allein nicht prüfbar.",
+      "Auf dem Laptop-Deckel sind Aufkleber sichtbar (u. a. ein blauer Sticker spiegelverkehrt als 'Almedia' lesbar sowie kleinere unlesbare weiße Sticker)."
+    ],
+    "staerke": 6,
+    "bessere_hooks": [
+      "You share 60% DNA with a banana",
+      "What color are sunsets on Mars?",
+      "Can you guess both trivia questions?"
+    ],
+    "begruendung": "Das Video hält alle sicht- und hörbaren Kampagnenregeln ein, hat Hook-Text, Untertitel, Freecash-Nennung und passendes Thumbnail, könnte aber kürzer (15–30 s) und am Ende sauberer abgeschlossen sein.",
+    "modell": "gemini-helium-medium (Pro-Abo)"
+  },
+  "clip_02_clean.mp4": {
+    "regeln": "CAMPAIGN_RULES_FREECASH.md",
+    "urteil": "ok",
+    "hook_text": "WHICH US PRESIDENT WAS A WRESTLER?",
+    "verstoesse": [],
+    "unsicher": [
+      "Quellalter (letzte 48 Stunden) und fehlendes Double-Dipping lassen sich anhand von Clip und Thumbnail allein nicht prüfen.",
+      "Unten links am Laptop-Deckel sind zwei kleine gespiegelte Sticker sichtbar (ein blauer, vermutlich 'almedia', und ein weißer mit Monitor-Symbol), deren Zugehörigkeit nicht eindeutig lesbar ist."
+    ],
+    "staerke": 6,
+    "bessere_hooks": [
+      "Which president won 299 wrestling matches?",
+      "Guess the US president wrestler!",
+      "Did a US president really wrestle?"
+    ],
+    "begruendung": "Alle sichtbaren und hörbaren Kampagnenregeln sind erfüllt, der Clip hat einen klaren Hook sowie Untertitel, endet aber bei 0:42 abrupt mitten im Satz.",
+    "modell": "gemini-helium-medium (Pro-Abo)"
+  },
+  "clip_03_clean.mp4": {
+    "regeln": "CAMPAIGN_RULES_FREECASH.md",
+    "urteil": "ok",
+    "hook_text": "WHICH STATE HAS ONLY TWO ESCALATORS?",
+    "verstoesse": [],
+    "unsicher": [
+      "Aktualität des Quellmaterials (letzte 48 Stunden) ist anhand des Clips nicht direkt prüfbar",
+      "Mögliches Double-Dipping oder fremder Edit ist nicht anhand der Dateien prüfbar",
+      "Im Hintergrund ist nur Fahrgeräusch/Motorgeräusch hörbar, ob sehr leise urheberrechtlich geschützte Musik läuft, lässt sich nicht zu 100 % ausschließen"
+    ],
+    "staerke": 6,
+    "bessere_hooks": [
+      "This US state only has two escalators",
+      "Guess the state with two escalators",
+      "Only TWO escalators in this entire state?"
+    ],
+    "begruendung": "Der 9:16-Clip erfüllt alle sicht- und hörbaren Kampagnenregeln inklusive Hook-Text, Untertiteln, Freecash-Nennung und passendem Thumbnail, fällt aber durch das dunkle Nachtbild und das flache Ende etwas ab.",
+    "modell": "gemini-helium-medium (Pro-Abo)"
+  }
+}
