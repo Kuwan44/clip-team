@@ -1,0 +1,68 @@
+{
+ "clip_01_clean.mp4": {
+  "regeln": "CAMPAIGN_RULES_FREECASH.md",
+  "urteil": "ok",
+  "hook_text": "WOULD YOU SAY THESE ELVIS VOWS?",
+  "verstoesse": [],
+  "unsicher": [
+   "Quellmaterial-Alter (letzte 48 Stunden) sowie Originalität/Double-Dipping sind allein anhand des Clips nicht prüfbar.",
+   "USA-Anteil der späteren Views lässt sich vorab nicht prüfen.",
+   "Der Clip endet bei 0:28 abrupt mitten in der Phrase ('your hunka hunka burnin''), was aber kein Regelverstoß ist."
+  ],
+  "staerke": 7,
+  "bessere_hooks": [
+   "Elvis just married Santa in Vegas",
+   "Santa really said these Elvis vows",
+   "Wait for these crazy Vegas vows"
+  ],
+  "begruendung": "Alle sichtbaren und hörbaren Kampagnenregeln inklusive Hook-Text, Untertiteln, 'LIVE 24/7 on YouTube: @official.freecash'-Hinweis und passendem Thumbnail sind erfüllt, ohne Flüche, Musik, Kennzeichen, Adressen, fremde Logos oder Verdienst-Claims.",
+  "modell": "gemini-helium-medium (Pro-Abo)"
+ },
+ "clip_02_clean.mp4": {
+  "regeln": "CAMPAIGN_RULES_FREECASH.md",
+  "urteil": "ok",
+  "hook_text": "WOULD YOU MARRY SANTA IN VEGAS?",
+  "verstoesse": [],
+  "unsicher": [
+   "Es lässt sich nicht allein anhand des Clips prüfen, ob das Quellmaterial aus den letzten 48 Stunden von @official.freecash bzw. dem offiziellen Kampagnen-Ordner stammt.",
+   "Double-Dipping, fremder Clipper-Edit, Einreichungsfrist (30 Minuten nach Posten) und US-Zielgruppe sind nicht anhand von Video, Thumbnail und Caption überprüfbar.",
+   "Das Video bricht bei etwa 0:19–0:20 abrupt mitten im Satz ab (nach \"united in love, one...\"), was kein Regelverstoß ist, aber die Wirkung schwächt."
+  ],
+  "staerke": 6,
+  "bessere_hooks": [
+   "He forgot the ring at his wedding",
+   "Vegas Elvis marries Santa with no ring",
+   "No ring, just a Vegas Elvis wedding"
+  ],
+  "begruendung": "Alle sicht- und hörbaren Kampagnenregeln (9:16, ca. 20 s, Hook-Text, Untertitel, @official.freecash-Hinweis, passendes Thumbnail, keine Verstöße) sind erfüllt, lediglich der abrupte Schnitt am Ende mindert die Stärke etwas.",
+  "modell": "gemini-helium-medium (Pro-Abo)"
+ },
+ "clip_03_clean.mp4": {
+  "regeln": "CAMPAIGN_RULES_FREECASH.md",
+  "urteil": "unsicher",
+  "hook_text": "WHAT DOES ELVIS GIVE NEWLYWEDS?",
+  "verstoesse": [
+   {
+    "zeit": "0:24",
+    "regel": "Ungepiepte Flüche",
+    "beobachtung": "Der Sprecher sagt 'laughing my ass off'; der Untertitel zensiert es als 'A**', im Ton ist das Wort aber ungepiept."
+   }
+  ],
+  "unsicher": [
+   "Ob der Quell-VOD aus den letzten 48 Stunden stammt, ist anhand des Clips und der Caption nicht prüfbar.",
+   "Unklar, ob der leichte Fluch ('ass') für die Kampagne toleriert wird oder gepiept werden muss."
+  ],
+  "staerke": 6,
+  "bessere_hooks": [
+   "Elvis surprised them with THIS gift",
+   "He married her in a Santa hat",
+   "Wait until you see the wedding gift"
+  ],
+  "begruendung": "Format, Länge, Hook-Text, Untertitel, Freecash-Nennung und Thumbnail passen gut zu den Regeln, nur das ungepiepte 'ass' am Ende sowie das Alter des Quell-VODs sind unsicher.",
+  "modell": "gemini-helium-medium (Pro-Abo)"
+ },
+ "eigene_pruefung": {
+  "clip_03_clean.mp4": "Geminis Hinweis 'ass ungepiept' geprüft: In clip_03_clean.mp4 liegt bei 24,3–24,65 s ein 1-kHz-Piepton über dem Wort, Untertitel zeigt A**. Kein Verstoß.",
+  "clip_02_clean.mp4": "Musik nach dem Kuss: Ende auf 'united in love' (20,1 s) gekürzt, danach von Gemini als ok bewertet."
+ }
+}
