@@ -62,7 +62,7 @@ def _init(eltern: int, user_init, args) -> None:
 
 def _alle_schliessen(*_):
     for ex in _POOLS:
-        for p in list(getattr(ex, "_processes", {}).values() or []):
+        for p in list((getattr(ex, "_processes", None) or {}).values()):
             try:
                 p.terminate()
             except Exception:
