@@ -1,0 +1,123 @@
+{
+  "clip_01_clean.mp4": {
+    "regeln": "RULES_SPEED.md",
+    "urteil": "ok",
+    "hook_text": "WHAT WOULD YOU DO IF YOU MET RONALDO?",
+    "verstoesse": [],
+    "unsicher": [
+      "Payoff (Ronaldo steigt aus und Speed trifft ihn) beginnt bereits ab 0:28, die Umarmung und Verabschiedung ziehen sich aber bis in die letzten 15 s (0:48–1:03).",
+      "Untertitel haben Transkriptionsfehler (z. B. 0:04–0:07 'SPEEDING?', 0:39–0:43 'SUE/SUING/RENATO' statt 'SIU'/'RONALDO').",
+      "Die Verpixelung greift bei 0:19–0:20 und 0:29 kurz auf Personen/Kleidung über, verdeckt aber alle erkennbaren Autokennzeichen.",
+      "Bei 0:13–0:15 ist ein Fluch deutlich gepiept und zensiert; im Gedränge danach sind einzelne Wortfetzen akustisch überlagert, klare ungepiepte Flüche wurden nicht gehört."
+    ],
+    "staerke": 8,
+    "bessere_hooks": [
+      "WAIT FOR RONALDO TO STEP OUT",
+      "SPEED FINALLY MET HIS IDOL",
+      "HIS REACTION TO RONALDO IS INSANE"
+    ],
+    "begruendung": "Der Clip erfüllt alle Kampagnenregeln (63,4 s in 9:16, starker Hook ab Bild 1, Serientitel, Wasserzeichen, gepiepter Fluch, verpixelte Kennzeichen, passende Caption und scharfes Thumbnail), hat nur kleine Schwächen bei Untertitel-Transkription und leichtem Over-Blur.",
+    "modell": "gemini-helium-medium (Pro-Abo)"
+  },
+  "clip_02_clean.mp4": {
+    "regeln": "RULES_SPEED.md",
+    "urteil": "ok",
+    "hook_text": "WOULD YOU CRY IF YOU GOT THIS CAR?",
+    "verstoesse": [],
+    "unsicher": [
+      "Bei 0:05 ist über der Eingangstür kurz eine Hausnummer (16000) ohne Straßennamen erkennbar.",
+      "Bei 0:32–0:35 bleibt der Untertitel auf 'MY OWN RONALDO' hängen, während im Ton ein weiteres Mal 'what the [piep]' fällt.",
+      "Einzelne Untertitel-Wörter sind leicht falsch transkribiert (z. B. 'RONALDO CORE' statt 'car', 'THE GOAL' statt 'GOAT').",
+      "Im Autohaus könnte sehr leise Hintergrundmusik laufen, ist aber unter den Stimmen nicht eindeutig als urheberrechtlich geschützt erkennbar."
+    ],
+    "staerke": 8,
+    "bessere_hooks": [
+      "Would you pass out seeing this car?",
+      "Is this the ultimate Ronaldo dream car?",
+      "Guess what car Speed just got"
+    ],
+    "begruendung": "Der 9:16-Clip (66,6 s) erfüllt alle Kernregeln mit starkem Hook-Text ab Bild 1, Serientitel, Wasserzeichen, gepiepten/zensierten Flüchen, passendem scharfem Thumbnail und regelkonformer Caption.",
+    "modell": "gemini-helium-medium (Pro-Abo)"
+  },
+  "clip_03_clean.mp4": {
+    "regeln": "RULES_SPEED.md",
+    "urteil": "ok",
+    "hook_text": "WHO GETS TWO LAMBORGHINIS IN ONE DAY?",
+    "verstoesse": [],
+    "unsicher": [
+      "Bei 0:32 ist \"God damn it\" unzensiert hörbar und als \"DAMNIT\" im Untertitel (bei 0:21 zudem \"pissed\"); die explizit genannten Flüche \"ass\" (0:09) und \"fucking\" (0:51) sind jedoch zensiert.",
+      "Das Thumbnail (Standbild aus ca. 0:55) ist scharf und thematisch passend, aber IShowSpeeds Gesicht ist durch das starke rote Gegenlicht sehr dunkel und schwer zu erkennen.",
+      "Kleinere Transkriptionsfehler in den Untertiteln (z. B. \"HURRICANE\" statt \"Huracán\", \"MESSY\" statt \"Messi\", \"RENAULT\" statt \"Ronaldo\", \"TO KNOWING\" statt \"too known\").",
+      "Die eigentliche Enthüllung (\"Another Lamborghini\") beginnt bereits bei ca. 0:40 (~22 s vor Ende), zieht sich aber als Payoff bis zum Schluss."
+    ],
+    "staerke": 8,
+    "bessere_hooks": [
+      "He really bought him another Lamborghini?!",
+      "Two Lamborghinis in the same day?!",
+      "Speed thought the surprise was over..."
+    ],
+    "begruendung": "Der 62,8 Sekunden lange Clip erfüllt alle Kampagnenregeln sauber, lediglich das sehr dunkle Thumbnail-Standbild, kleinere Untertitel-Tippfehler und ein unzensiertes \"damn it\" sollten kurz beachtet werden.",
+    "modell": "gemini-helium-medium (Pro-Abo)"
+  },
+  "clip_04_clean.mp4": {
+    "regeln": "RULES_SPEED.md",
+    "urteil": "unsicher",
+    "hook_text": "CAN SPEED BEAT USAIN BOLT'S WORST TIME?",
+    "verstoesse": [],
+    "unsicher": [
+      "0:40: Der Ausdruck 'I'M PISSED.' ist im Untertitel nicht zensiert und sollte im Zweifel geprüft werden, ob er unter die Fluch-Regel fällt.",
+      "0:00-0:03: Der Einstieg zeigt beide nur beim Weggehen von hinten mitten im Satz ('a 10.3. Listen, you did pretty good...') statt des stärksten Action-Moments; zudem greift der Schluss ab 0:59 eine sehr ähnliche Geh-Szene wieder auf.",
+      "0:41-0:52: Der Payoff (10.35 und Bolts Reaktion) beginnt schon rund 21 Sekunden vor dem Ende und geht in den letzten ~9 Sekunden in einen lockeren Walk-off über.",
+      "Im gesamten Clip und im Thumbnail sind Sponsoren-/Markenlogos der Quelle deutlich sichtbar (DICK'S auf Shirt, Banden und Scoreboard; Puma auf Bolts Trikot).",
+      "Hintergrundmusik und einzelne schwer verständliche Audiostellen konnten nicht abschließend zu 100 % auf urheberrechtlich geschützte Musik oder leise Flüche ausgeschlossen werden.",
+      "Thumbnail-Text 'SPEED VS USAIN BOLT' wirkt leicht zugespitzt, da Speed nicht direkt gegen Bolt rennt, sondern gegen dessen schlechteste 100-m-Zeit (10.09)."
+    ],
+    "staerke": 8,
+    "bessere_hooks": [
+      "Can Speed beat Bolt's 10.09?",
+      "Speed chases Usain Bolt's worst time",
+      "Bolt challenged Speed to beat 10.09"
+    ],
+    "begruendung": "Länge (62 s), Format, Hook-Text, Untertitel, Serientitel, Wasserzeichen, Caption und Thumbnail erfüllen die Regeln weitgehend, aber das ungepiepte 'pissed', der etwas schwache visuelle Einstieg und die sichtbaren Markenlogos sollten kurz gegengecheckt werden.",
+    "modell": "gemini-helium-medium (Pro-Abo)"
+  },
+  "clip_05_clean.mp4": {
+    "regeln": "RULES_SPEED.md",
+    "urteil": "ok",
+    "hook_text": "DID SPEED JUST HURT RANDY ORTON?",
+    "verstoesse": [],
+    "unsicher": [
+      "Bei 0:01 ('damn it') und 0:32 ('hell') sind milde Ausdrücke ungepiept und unzensiert – unklar, ob die Kampagne diese bereits zu den Flüchen zählt.",
+      "Ab ca. 0:54 bis zum Ende ist leise Hintergrundmusik bzw. ein instrumentales Bett hörbar; es ist unklar, ob diese urheberrechtlich geschützt ist.",
+      "Die Auflösung ('See, that's called selling') beginnt bereits bei 0:41 (ca. 24 s vor Schluss) statt erst in den letzten 15 s, auch wenn die Erklärung bis zum Ende läuft."
+    ],
+    "staerke": 8,
+    "bessere_hooks": [
+      "DID SPEED ACTUALLY INJURE RANDY?",
+      "RANDY ORTON TRICKED SPEED SO HARD",
+      "SPEED REALLY THOUGHT HE HURT HIM"
+    ],
+    "begruendung": "Der rund 65-sekündige 9:16-Clip erfüllt alle zentralen Kampagnenregeln mit Hook-Text ab dem ersten Bild, korrektem Branding, passendem Thumbnail und regelkonformer Caption; lediglich milde Ausdrücke, leise Musik am Ende und das frühe Payoff-Timing sind leicht unsicher.",
+    "modell": "gemini-helium-medium (Pro-Abo)"
+  },
+  "clip_06_clean.mp4": {
+    "regeln": "RULES_SPEED.md",
+    "urteil": "ok",
+    "hook_text": "WHAT'S THE HARDEST HIT SPEED EVER TOOK?",
+    "verstoesse": [],
+    "unsicher": [
+      "0:17: Untertitel-Fehler „LEIGH?“ statt „LAY IT?“ (kleiner Transkriptionsfehler).",
+      "0:32–0:34: Name „Sheamus“ im Untertitel als „SEAMUS“ geschrieben.",
+      "0:34: Mildes „hell“ („What the hell, Seamus?“) ungepiept und unzensiert – in der Regel nicht als starker Fluch gezählt, aber ggf. kurz prüfen.",
+      "Thumbnail: leichte natürliche Bewegungsunschärfe an Sheamus’ Schlagarm (authentisches Action-Standbild)."
+    ],
+    "staerke": 8,
+    "bessere_hooks": [
+      "CAN SPEED SURVIVE A WWE CHOP?",
+      "HOW HARD DID SHEAMUS CHOP SPEED?",
+      "SHEAMUS HIT SPEED FOR REAL?"
+    ],
+    "begruendung": "Der 63,5 Sekunden lange 9:16-Clip erfüllt alle Kampagnenregeln mit starkem Einstieg, sichtbarem Frage-Hook ab Sekunde 0, sauberem Payoff am Ende, passendem Thumbnail und regelkonformer Caption ohne Flüche oder Musik.",
+    "modell": "gemini-helium-medium (Pro-Abo)"
+  }
+}
