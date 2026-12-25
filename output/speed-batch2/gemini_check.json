@@ -1,0 +1,132 @@
+{
+  "clip_07_clean.mp4": {
+    "regeln": "RULES_SPEED.md",
+    "urteil": "ok",
+    "hook_text": "HOW FAST IS SPEED'S FIRST EVER 100M?",
+    "verstoesse": [],
+    "unsicher": [
+      "0:00 verrät Audio und Stoppuhr bereits die Endzeit 10.72, was die Spannung der Frage-Hook leicht nimmt",
+      "0:03 wirkt der Schnitt mitten in den Satz ('KNOW, THIS IS...') etwas abrupt",
+      "0:31–0:47 sind im Stadion-Hintergrund fremde Werbebanner ('DICK'S', 'Miramar Sports', 'Mondo Super X 720') sowie Sportmarken auf der Kleidung sichtbar, aber keine eingeblendeten Sponsor-Overlays",
+      "0:37–0:40 kurze Passage ohne Sprache (nur Laufgeräusche/Atmung)",
+      "0:49–1:04 liefert zwar Coach-Einordnung und Speeds Reaktion als Payoff, der eigentliche Zeiten-Vergleich (10.72 vs. 10.09) liegt aber schon bei 0:41–0:48",
+      "1:03 bricht der Untertitel knapp bei 'THAT'S WHY I'M' am Clip-Ende ab"
+    ],
+    "staerke": 7,
+    "bessere_hooks": [
+      "Can Speed beat 10.09 first try?",
+      "Wait until you see his 100M!",
+      "Is Speed actually Olympic fast?"
+    ],
+    "begruendung": "Der 64-Sekunden-Clip im 9:16-Format erfüllt alle Kampagnenregeln inklusive Hook ab Bild 1, Serientitel, Wasserzeichen, sauberer Audio-Spur, passendem Thumbnail und regelkonformer Caption.",
+    "modell": "gemini-helium-medium (Pro-Abo)"
+  },
+  "clip_08_clean.mp4": {
+    "regeln": "RULES_SPEED.md",
+    "urteil": "ok",
+    "hook_text": "WOULD YOU LET RANDY ORTON HIT YOU WITH A CHAIR?",
+    "verstoesse": [],
+    "unsicher": [
+      "Untertitel bei 0:23 zeigt 'FIGO'S, BRO.' statt 'Speed Goes Pro' (kleiner Transkriptionsfehler, kein Regelverstoß).",
+      "Der eigentliche Stuhlschlag passiert bei ca. 0:46–0:48 (knapp vor den letzten 15 s), die Reaktion und der verbogene Stuhl als Payoff laufen jedoch bis 1:05."
+    ],
+    "staerke": 8,
+    "bessere_hooks": [
+      "Would you take a Randy Orton chair?",
+      "Could you survive this chair shot?",
+      "Randy Orton literally bent this chair"
+    ],
+    "begruendung": "Der 65-Sekunden-Clip im 9:16-Format erfüllt alle Kampagnenregeln mit passendem Frage-Hook ab Sekunde 0, sauberem Ton ohne Flüche oder Musik, korrektem Wasserzeichen/Serientitel sowie scharfem Thumbnail und regelkonformer Caption.",
+    "modell": "gemini-helium-medium (Pro-Abo)"
+  },
+  "clip_09_clean.mp4": {
+    "regeln": "RULES_SPEED.md",
+    "urteil": "ok",
+    "hook_text": "CAN SPEED LAND A MOONSAULT OFF THE TOP ROPE?",
+    "verstoesse": [],
+    "unsicher": [
+      "Bei 0:35–0:55 läuft dramatische Hintergrundmusik aus dem Quellvideo; ob sie urheberrechtlich geschützt ist, lässt sich nicht sicher bestimmen.",
+      "Die WWE-Logos auf den T-Shirts, den Ringecken und den eingeblendeten RAW-Ausschnitten (0:04–0:07) gehören zum Quellmaterial, sind aber fremde Markenlogos."
+    ],
+    "staerke": 8,
+    "bessere_hooks": [
+      "Can Speed actually land this?",
+      "Watch Speed jump off the top rope",
+      "Speed's craziest move off the rope?"
+    ],
+    "begruendung": "Der Clip erfüllt alle Kernregeln (9:16, 68,6 s, starke Hook ab Sekunde 0, saubere Untertitel, Wasserzeichen, passendes Thumbnail und regelkonforme Caption), weist aber neben unsicherer Hintergrundmusik und WWE-Quelllogos nur kleine Fehler wie den Untertitel-Tippfehler „HOT FLYING“ (0:08) und eine kurze Textüberlagerung bei 0:11 auf.",
+    "modell": "gemini-helium-medium (Pro-Abo)"
+  },
+  "clip_10_clean.mp4": {
+    "regeln": "RULES_SPEED.md",
+    "urteil": "ok",
+    "hook_text": "CAN SPEED RUN A 4.4 FORTY AT THE NFL COMBINE?",
+    "verstoesse": [
+      {
+        "zeit": "0:02",
+        "regel": "Spannungsbogen / wiederholte Sätze",
+        "beobachtung": "Der Hook-Teaser (0:00–0:04) wiederholt den Payoff (0:56–1:01) inklusive dem Ergebnis „4.49!“ wortgleich und nimmt damit die Spannung der Frage-Hook vorweg."
+      },
+      {
+        "zeit": "1:09",
+        "regel": "Länge (Ziel ca. 61–66 s)",
+        "beobachtung": "Der Clip ist mit ca. 69 s etwas länger als der Zielbereich 61–66 s (aber über dem 60-s-Minimum)."
+      }
+    ],
+    "unsicher": [
+      "Bei 1:06 ist „P***ED OFF“ im Untertitel zensiert; im Audio ist nicht zweifelsfrei hörbar, ob das Wort tatsächlich gepiept wurde.",
+      "Fremde Marken-/Ortslogos im Originalbild (u. a. NOBULL, DICK'S, FORDHAM/RAMS, Nike) sind sichtbar, aber kein Freecash-Banner.",
+      "Sowohl Hook-Text als auch Thumbnail schreiben „NFL COMBINE“, obwohl der Lauf offenbar ein privater Challenge-Lauf auf einem Uni-Feld (Fordham) ist."
+    ],
+    "staerke": 8,
+    "bessere_hooks": [
+      "Can Speed beat 4.5 for Tom Brady?",
+      "Will Speed run under 4.5 seconds?",
+      "Speed had one last shot at 4.4"
+    ],
+    "begruendung": "Alle Pflichtregeln (9:16, >60 s, Hook ab Frame 0, Untertitel, Serientitel, Wasserzeichen, Thumbnail, Caption) sind erfüllt, lediglich der frühe 4.49-Spoiler im Intro-Teaser und die Audio-Zensur bei 1:06 sollten kurz geprüft werden.",
+    "modell": "gemini-helium-medium (Pro-Abo)"
+  },
+  "clip_11_clean.mp4": {
+    "regeln": "RULES_SPEED.md",
+    "urteil": "ok",
+    "hook_text": "DID SPEED JUST BREAK AN NBA COMBINE RECORD?",
+    "verstoesse": [],
+    "unsicher": [
+      "Rund 0:37–0:41 (ca. 4 s) keine Sprache/Untertitel während der Startvorbereitung – unklar, ob das als Pause über 1 s zählt.",
+      "Leichte Ausdrücke 'damn' (0:23) und 'hell' (0:03, 0:29, 0:49) sind weder gepiept noch zensiert.",
+      "Die Eröffnungsszene (0:00–0:04, 'I did it! That's the world record! Hell yeah!') wiederholt sich als Payoff bei 0:46–0:50 (übliche Teaser-Struktur).",
+      "Natürliche Nike-Logos im Bild (Kleidung und Wandaufschrift 'JUST DO IT'), keine fremden Overlay-Banner.",
+      "Im Thumbnail ist die Quellgrafik '2.805 SECONDS' links/rechts und Speeds linker Bildrand leicht angeschnitten.",
+      "Schwer zu beurteilen, ob die gedämpfte Hintergrundakustik frei von leiser lizenzierter Musik ist (es war keine eindeutig identifizierbare Musik zu hören)."
+    ],
+    "staerke": 8,
+    "bessere_hooks": [
+      "Can Speed beat an NBA record?",
+      "Did Speed shock Kevin Durant?",
+      "Fastest streamer at the NBA Combine?"
+    ],
+    "begruendung": "Der 61-Sekunden-Clip erfüllt die formalen Kampagnenregeln mit sichtbarem Frage-Hook ab Sekunde 0, Serientitel, Wasserzeichen, passendem Thumbnail und regelkonformer Caption; nur die stille Startphase bei 0:37–0:41 und leichte Wörter wie 'damn'/'hell' sind prüfenswert.",
+    "modell": "gemini-helium-medium (Pro-Abo)"
+  },
+  "clip_12_clean.mp4": {
+    "regeln": "RULES_SPEED.md",
+    "urteil": "ok",
+    "hook_text": "CAN SPEED JUMP 40 INCHES IN FRONT OF TOM BRADY?",
+    "verstoesse": [],
+    "unsicher": [
+      "0:14: 'ass' ist im Untertitel als 'A**' zensiert; im Ton ist das Wort ausgeblendet/zensiert, ob es exakt ein Piepton oder Stummschaltung ist, sollte gegengeprüft werden.",
+      "Im Hintergrund ist stellenweise leise Musik/Audio aus der Quelle hörbar; der Urheberrechtsstatus lässt sich nicht sicher bestimmen.",
+      "Der eigentliche 40-Inch-Sprung erfolgt bei ca. 0:43 (knapp 19 s vor Ende), die Score-Einblendung '40 INCHES' und Reaktion liegen bei 0:48–1:01 in den letzten 15 s.",
+      "Im Originalmaterial sind Markenlogos sichtbar (Fanatics auf dem Helikopter bei 0:01, NOBULL auf Tom Bradys Shirt, Reebok auf Speeds Shirt, Ridgewood Savings Bank Banner im Hintergrund)."
+    ],
+    "staerke": 8,
+    "bessere_hooks": [
+      "Can Speed impress Tom Brady?",
+      "40-inch jump in front of Brady?",
+      "Did Speed actually hit 40 inches?"
+    ],
+    "begruendung": "Der 61,8 s lange 9:16-Clip erfüllt alle Kampagnenregeln mit sichtbarer Frage-Hook ab Sekunde 0, Serientitel, Wasserzeichen, passendem Thumbnail und regelkonformer Caption; offen bleibt nur die genaue Prüfung der Zensur bei 0:14 und des Urheberrechtsstatus der Hintergrundmusik.",
+    "modell": "gemini-helium-medium (Pro-Abo)"
+  }
+}
