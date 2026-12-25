@@ -1,0 +1,175 @@
+{
+  "clip_13_clean.mp4": {
+    "regeln": "RULES_SPEED.md",
+    "urteil": "ok",
+    "hook_text": "CAN SPEED LEARN A GIANT ON THE HIGH BAR IN ONE DAY?",
+    "verstoesse": [],
+    "unsicher": [
+      "Zwischen ca. 0:11 und 0:15 gibt es eine etwa 4 Sekunden lange Reaktionssequenz ohne Sprache/Untertitel (Speed hält sich nach dem Fehlschlag vor Schmerz das Knie) – unklar, ob das als Pause über 1 s gewertet wird.",
+      "Die leise Hintergrundmusik bzw. der dramatische Score im Clip kann nicht sicher auf Urheberrechtsfreiheit geprüft werden."
+    ],
+    "staerke": 8,
+    "bessere_hooks": [
+      "Can Speed actually land a giant?",
+      "One knee injury won't stop Speed?",
+      "Will Speed survive the high bar?"
+    ],
+    "begruendung": "Der 63,6 s lange 9:16-Clip erfüllt alle sichtbaren und hörbaren Kampagnenregeln inklusive starkem Hook-Text ab Sekunde 0, Serientitel, Wasserzeichen, sauberer Tonspur, passendem Thumbnail und regelkonformer Caption.",
+    "modell": "gemini-helium-medium (Pro-Abo)"
+  },
+  "clip_14_clean.mp4": {
+    "regeln": "RULES_SPEED.md",
+    "urteil": "ok",
+    "hook_text": "DID SPEED REALLY FART IN FRONT OF SUNI LEE?",
+    "verstoesse": [],
+    "unsicher": [
+      "Bei 0:18 ist nach \"Oh my\" das nächste Wort durch den Furz/Schnitt unklar (Untertitel zeigt nur \"OH MY .\"); ein klarer harter Fluch ist aber nicht sicher hörbar.",
+      "Fremdes Logo: Ein großes grünes \"DICK'S\"-Banner (plus kleinere \"TURN\"-, \"GYMNOVA\"- und \"AAI\"-Logos) ist im Hintergrund des Videos und im Thumbnail deutlich sichtbar.",
+      "Im Thumbnail ist leichte Bewegungsunschärfe an Speed und Suni Lee (Standbild aus dem Jubel-Moment um 0:54); der Text \"HE DID IT IN FRONT OF SUNI\" passt zum Payoff, weicht aber leicht vom Furz-Hook bei 0:00 ab.",
+      "Kleine Schnitt-/Untertitel-Unsauberkeiten: Erzähler bei 0:12–0:14 bricht mitten im Satz ab, bei 0:39 steht kurz das Fragment \"ver.\" im Untertitel.",
+      "Gesamtlänge liegt bei ca. 67 s (leicht über dem Zielbereich 61–66 s, aber deutlich über dem Minimum von 60 s)."
+    ],
+    "staerke": 8,
+    "bessere_hooks": [
+      "He Really Farted During Suni's Lesson?",
+      "Did Speed Survive This Embarrassing Moment?",
+      "How Did Speed Recover After That?"
+    ],
+    "begruendung": "Der Clip erfüllt alle zentralen Kampagnenregeln (9:16, über 60 s, starker Hook ab 0:00, Serientitel, Wasserzeichen, korrekte Caption, kein Freecash-Banner, keine erkennbare Musik oder Flüche) und hat nur kleinere Schnitt- sowie Schärfe-Schönheitsfehler.",
+    "modell": "gemini-helium-medium (Pro-Abo)"
+  },
+  "clip_15_clean.mp4": {
+    "regeln": "RULES_SPEED.md",
+    "urteil": "ok",
+    "hook_text": "WHAT WOULD YOU DO IF YOU MET NEYMAR?",
+    "verstoesse": [
+      {
+        "zeit": "0:02",
+        "regel": "Große Wort-für-Wort-Untertitel",
+        "beobachtung": "Fehlerhafte Transkription im Untertitel: \"QUEEN OF OUR\" statt des tatsächlich Gesprochenen."
+      },
+      {
+        "zeit": "0:11",
+        "regel": "Große Wort-für-Wort-Untertitel",
+        "beobachtung": "Untertitel zeigt wiederholt \"DRINK\" statt \"dream\" (ca. 0:11–0:13)."
+      },
+      {
+        "zeit": "0:57",
+        "regel": "Große Wort-für-Wort-Untertitel",
+        "beobachtung": "Schwer verständliche Passage ist als \"THE WINDOW\" untertitelt."
+      },
+      {
+        "zeit": "0:00",
+        "regel": "Thumbnail",
+        "beobachtung": "Echtes Standbild mit passendem Moment und flacher Schrift, allerdings ist Speed leicht bewegungsunscharf und blickt nach unten."
+      }
+    ],
+    "unsicher": [
+      "Ob bei 0:13–0:15 im Hintergrund ein kurzer Soundeffekt oder Musikstück läuft",
+      "Ob im schnellen, überlappenden Gespräch bei 0:00–0:05 oder 0:50–0:59 vereinzelte Kraftausdrücke fallen"
+    ],
+    "staerke": 8,
+    "bessere_hooks": [
+      "What happens when Speed meets Neymar?",
+      "Did Neymar really laugh at Speed?",
+      "How did Neymar react to Speed?"
+    ],
+    "begruendung": "Der 9:16-Clip erfüllt mit 63,7 s, Hook ab Sekunde 0, Serientitel, Wasserzeichen, sauberer Caption und passendem Thumbnail alle Kernregeln und weist nur kleinere Untertitel-Tippfehler sowie leichte Bewegungsunschärfe bei Speed im Thumbnail auf.",
+    "modell": "gemini-helium-medium (Pro-Abo)"
+  },
+  "clip_16_clean.mp4": {
+    "regeln": "RULES_SPEED.md",
+    "urteil": "ok",
+    "hook_text": "DID SPEED REALLY LOSE 10-0 TO ADIN ROSS?",
+    "verstoesse": [],
+    "unsicher": [
+      "Thumbnail zeigt deutliche Bewegungsunschärfe an Speed, Adin und dem Korbpfosten (Grenzwert bei 'scharfes Standbild').",
+      "Untertitel enthalten leichte Transkriptionsfehler ('AIDEN' statt 'Adin' bei 0:18/0:22 und '10.0' statt '10-0' ab 0:56).",
+      "0:46 'DAMN.' ist ungepiept und unzensiert (leichter Ausdruck)."
+    ],
+    "staerke": 8,
+    "bessere_hooks": [
+      "Can Adin Ross 10-0 IShowSpeed?!",
+      "Speed swore he wouldn't lose this...",
+      "Wait until Speed loses 10-0!"
+    ],
+    "begruendung": "Der Clip erfüllt alle Kernregeln (65 s, starker Frage-Hook ab Bild 1, gepiepte und zensierte Flüche, keine Musik, korrekte Einblendungen und passende Caption); lediglich die Bewegungsunschärfe im Thumbnail ist grenzwertig.",
+    "modell": "gemini-helium-medium (Pro-Abo)"
+  },
+  "clip_17_clean.mp4": {
+    "regeln": "RULES_SPEED.md",
+    "urteil": "ok",
+    "hook_text": "WOULD YOU CRY IF YOU SAW YOURSELF ON A BILLBOARD?",
+    "verstoesse": [],
+    "unsicher": [
+      "Bei 0:56–0:57 ist eine kurze Zensur/Auslassung im Ton und Untertitel („GOSH AT NOT“ → „ACTUALLY HITS“), ohne dass ein zensiertes Wort wie „S***“ eingeblendet wird.",
+      "Das Thumbnail ist ein echtes Standbild der Billboard-Szene bei Nacht, wirkt aber durch die Überbelichtung des Bildschirms leicht unscharf/grell.",
+      "Auf Speeds Trikot sind ab 0:51 fremde Sponsorenlogos (u. a. DREAM11, Adidas) zu sehen, im Hotel bei 0:09–0:11 der Name/Prospekt „Taj“."
+    ],
+    "staerke": 8,
+    "bessere_hooks": [
+      "Would you freak out seeing this?",
+      "He spotted himself in Mumbai traffic",
+      "Wait till he sees that billboard"
+    ],
+    "begruendung": "Länge (ca. 64 s), 9:16-Format, Hook ab Sekunde 0, Payoff am Ende, Serientitel, Wasserzeichen, Zensur der Flüche, Caption und passendes Thumbnail erfüllen die Kampagnenregeln.",
+    "modell": "gemini-helium-medium (Pro-Abo)"
+  },
+  "clip_18_clean.mp4": {
+    "regeln": "RULES_SPEED.md",
+    "urteil": "ok",
+    "hook_text": "WHO SCORES A HEADER IN HOCKEY?",
+    "verstoesse": [],
+    "unsicher": [
+      "Bei 0:11 und 0:53 sind Flüche im Untertitel zensiert bzw. ausgeblendet; bitte Audio-Piepton gegenhören, ob nichts durchklingt.",
+      "Der eigentliche Kopfball-Kontakt fehlt im Schnitt um 0:58 (harter Sprung von Anlauf zu Jubel); 0:00–0:02 wiederholt zudem dieselbe Jubelszene vom Ende als Hook-Teaser.",
+      "Kleiner Untertitel-Transkriptionsfehler bei 0:56 ('NOW DON'T GIVES' statt 'RONALDO GIVES').",
+      "Im Hintergrund sind normale Banden- und Hallenwerbungen (u. a. Nike, USA Hockey, Bauer, AirForce.com, TDV) sichtbar."
+    ],
+    "staerke": 7,
+    "bessere_hooks": [
+      "Can he score a hockey header?",
+      "Wait for this illegal hockey goal",
+      "Did Speed just break hockey?"
+    ],
+    "begruendung": "Länge (63 s), 9:16-Format, Hook-Text ab Sekunde 0, Serientitel, Wasserzeichen, Caption und Thumbnail erfüllen alle Kampagnenregeln; nur der Kopfball selbst ist knapp weggeschnitten und ein Untertitel bei 0:56 ist fehlerhaft.",
+    "modell": "gemini-helium-medium (Pro-Abo)"
+  },
+  "clip_19_clean.mp4": {
+    "regeln": "RULES_SPEED.md",
+    "urteil": "ok",
+    "hook_text": "WOULD YOU CHASE CHEESE DOWN THIS HILL?",
+    "verstoesse": [],
+    "unsicher": [
+      "Das Thumbnail ist durch Zoom und schnelle Bewegung leicht unscharf/pixelig, Speed und die Rennsituation sind aber klar erkennbar.",
+      "Der Clip schneidet bei 1:04 mitten im Satz im Sanitätszelt ab, die letzte Sekunde wirkt etwas abrupt."
+    ],
+    "staerke": 8,
+    "bessere_hooks": [
+      "Would you survive this hill?",
+      "Speed risked broken bones for cheese?",
+      "Fastest way to break every bone?"
+    ],
+    "begruendung": "Länge (64,1 s), 9:16-Format, Hook-Text ab Bild 1, Serientitel, Wasserzeichen, zensierte Flüche, Caption, Hashtags und Thumbnail erfüllen die Kampagnenregeln ohne klaren Verstoß.",
+    "modell": "gemini-helium-medium (Pro-Abo)"
+  },
+  "clip_20_clean.mp4": {
+    "regeln": "RULES_SPEED.md",
+    "urteil": "ok",
+    "hook_text": "WHAT IF YOU SLEPT IN RONALDO'S BED?",
+    "verstoesse": [],
+    "unsicher": [
+      "Kennzeichen der weißen Vans/Lkw vor dem Flughafen Madeira (0:09–0:23) sind im Bild sehr klein und teils unscharf, in Originalauflösung nicht sicher auszuschließen ob einzelne Zeichen lesbar sind.",
+      "Leichte Auto-Untertitel-Fehler (z. B. 'SEE OUR SETTING/SEVEN' statt 'CR7' bei 0:34–0:38 und 'HOW WE BRING THE IRON' bei 0:44) sowie ein leichter Schnitt mitten im Satz am Ende bei 1:06 ('Wait, did he and Georgiana—').",
+      "Der Teaser-Ausschnitt bei 0:00–0:02 wiederholt sich wörtlich als Payoff bei 0:59–1:02 (entspricht aber dem geforderten Hook-plus-Payoff-Aufbau)."
+    ],
+    "staerke": 8,
+    "bessere_hooks": [
+      "Is this really Ronaldo's own bed?",
+      "Speed actually slept in Ronaldo's bed?",
+      "What did Speed find in CR7's room?"
+    ],
+    "begruendung": "Der 66,5-sekündige 9:16-Clip erfüllt alle Kampagnenregeln inklusive Frage-Hook ab Bild 1, Serientitel, Wasserzeichen, gepieptem Fluch bei 0:08, passendem Thumbnail und regelkonformer Caption.",
+    "modell": "gemini-helium-medium (Pro-Abo)"
+  }
+}

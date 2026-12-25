@@ -128,5 +128,23 @@
     ],
     "begruendung": "Der 61,8 s lange 9:16-Clip erfüllt alle Kampagnenregeln mit sichtbarer Frage-Hook ab Sekunde 0, Serientitel, Wasserzeichen, passendem Thumbnail und regelkonformer Caption; offen bleibt nur die genaue Prüfung der Zensur bei 0:14 und des Urheberrechtsstatus der Hintergrundmusik.",
     "modell": "gemini-helium-medium (Pro-Abo)"
+  },
+  "clip_08b_clean.mp4": {
+    "regeln": "RULES_SPEED.md",
+    "urteil": "ok",
+    "hook_text": "WHAT DID TOM BRADY WRITE ON SPEED'S JERSEY?",
+    "verstoesse": [],
+    "unsicher": [
+      "Im Hintergrund des Intros (0:04–0:20) läuft eine dezente dramatische Musikspur; ob sie urheberrechtlich geschützt oder lizenzfrei ist, lässt sich rein nach Gehör nicht sicher sagen.",
+      "Das Video schneidet bei 1:03 mitten in Speeds Satz ('I'm going to show...') relativ abrupt ab."
+    ],
+    "staerke": 8,
+    "bessere_hooks": [
+      "Why did Brady sign Eli's jersey?",
+      "Speed handed Brady his rival's jersey?",
+      "Did Tom Brady really sign this?"
+    ],
+    "begruendung": "Starker, sauber geschnittener 63-Sekunden-Clip im 9:16-Format mit Frage-Hook ab Sekunde 0, Serientitel, Wasserzeichen, passendem Thumbnail und regelkonformer Caption ohne erkennbare Regelverstöße.",
+    "modell": "gemini-helium-medium (Pro-Abo)"
   }
 }
