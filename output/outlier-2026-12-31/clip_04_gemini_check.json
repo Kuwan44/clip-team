@@ -1,0 +1,22 @@
+{
+ "clip_04_clean.mp4": {
+  "regeln": "RULES_OUTLIER.md",
+  "urteil": "ok",
+  "hook_text": "HOW IS THIS SMARTWATCH ONLY $8?",
+  "verstoesse": [],
+  "unsicher": [
+   "Im Hintergrund ist leise Instrumentalmusik unter der Stimme hörbar; ob diese lizenzfrei ist, lässt sich allein anhand des Clips nicht sicher prüfen.",
+   "Es wurde kein Thumbnail mitgeliefert, daher konnte die Thumbnail-Regel nicht geprüft werden.",
+   "Bei 0:54 wirkt der Übergang nach 'public boards.' zu 'to a shell...' leicht abrupt geschnitten.",
+   "Ab 0:23 wechselt der Clip von bildfüllendem 9:16 zu 16:9-Ausschnitten mit unscharfen Balken oben und unten (Ausgabeformat bleibt 9:16)."
+  ],
+  "staerke": 8,
+  "bessere_hooks": [
+   "How Does an $8 Smartwatch Exist?",
+   "China's Secret Behind $8 Smartwatches",
+   "Why This $8 Watch Actually Works"
+  ],
+  "begruendung": "Der Clip erfüllt die sicht- und hörbaren Kampagnenregeln mit rund 64 Sekunden Länge, klarem Hook ab Bild 1, korrekten Overlays, sauberem Satzende und passender Caption; nur Musiklizenz und fehlendes Thumbnail bleiben unsicher.",
+  "modell": "gemini-helium-medium (Pro-Abo)"
+ }
+}

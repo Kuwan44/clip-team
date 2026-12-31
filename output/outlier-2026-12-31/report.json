@@ -211,6 +211,64 @@
    "thumbnail_frame_t": 1041.117,
    "thumbnail_note": "Frame 1041,12 s = Clip-Sekunde 4,9 (Cold Open) und erneut ca. 0:50. Handschlag-Frame verworfen: Pfeil/Label 'susan' lässt sich nicht wegschneiden, ohne Susans Gesicht zu kappen. Leicht bewegungsunscharf.",
    "gemini": "ok"
+  },
+  {
+   "clip": "04",
+   "series": "RAW PEAK #4",
+   "hook_style": "frage",
+   "duration": 64.3,
+   "hook": "How is THIS smartwatch only $8?",
+   "caption": "This $8 smartwatch has a metal body, a working crown and even a flashlight… here's how China makes it this cheap 🤯 (via Mrwhosetheboss on YouTube) #mrwhosetheboss #tech #temu #smartwatch #gadgets",
+   "swearing": [],
+   "source": "https://www.youtube.com/watch?v=teAo0VKibww",
+   "segments": [
+    [
+     "mw",
+     13.6,
+     14.9
+    ],
+    [
+     "mw",
+     7.5,
+     13.6
+    ],
+    [
+     "mw",
+     15.8,
+     30.9
+    ],
+    [
+     "mw",
+     140.0,
+     151.2
+    ],
+    [
+     "mw",
+     369.6,
+     390.4
+    ],
+    [
+     "mw",
+     391.9,
+     401.5
+    ]
+   ],
+   "text": "This was eight dollars. It's got a metal body, a working crown, dozens of watch faces, it's surprisingly smooth, and it even has a flashlight. Somehow, that eight dollars includes the parts and the chip inside, the research and development, the certification costs and the middlemen involved and after -sales support, the factory that assembled it, the plane that flew it, the import duty, even the car that delivered it to my door. How is that possible? I tore apart one of these too and this Bluetrum AB5682B chip inside to run an entire smartwatch is only about 30 to 50 cents. But in Shenzhen, the companies who sell the chips also design the completely working boards around them. The fully finished brains, ready to pop right into a smartwatch or a speaker so that they just work. And then they give those designs away for free because they make their small cut from when you buy the parts from them. They call these public boards. a shell, which is, you know, the product exterior, and those are shared too. They're public molds that any factory can order without paying to design or tool their own.",
+   "tiktok_title": "This $8 smartwatch shouldn't exist 🤯",
+   "hook_alternatives": [
+    "How is THIS smartwatch only $8?",
+    "Would you wear an $8 smartwatch?",
+    "Guess how much the chip inside costs?"
+   ],
+   "source_channel": "Mrwhosetheboss",
+   "source_title": "The Secret Behind China's Impossibly Cheap Tech",
+   "source_views": "4.4M in 15 h",
+   "source_outlier_x": 69.6,
+   "clean_cover": "clip_04_clean_cover.mp4",
+   "thumbnail": "clip_04_thumbnail.jpg (Variante 2, Uhr-Nahaufnahme, WHAT'S INSIDE?, Gemini-Wahl)",
+   "thumbnail_frame_t": 12.95,
+   "thumbnail_note": "Frame 12,95 s = Clip-Sekunde ca. 6,7 (Feature-Teil). Kein Gesicht: Die Gesichts-Varianten waren unscharf bzw. Augen gesenkt beim Sprechen; Abweichung von Regel 3.",
+   "gemini": "ok"
   }
  ]
 }
