@@ -269,6 +269,94 @@
    "thumbnail_frame_t": 9.883,
    "thumbnail_note": "Frame 9,88 s = Clip-Sekunde ca. 3,7 (Feature-Teil, Uhr im Bild ab Sekunde 1,4).",
    "gemini": "ok"
+  },
+  {
+   "clip": "05",
+   "series": "RAW PEAK #5",
+   "hook_style": "frage",
+   "duration": 65.2,
+   "hook": "Can a $34 robot dog really SWIM?",
+   "caption": "He bought a $34 robot dog from Temu… then found the swim button 😭 (via Mrwhosetheboss on YouTube) #mrwhosetheboss #robotdog #temu #tech #gadgets",
+   "swearing": [],
+   "source": "https://www.youtube.com/watch?v=teAo0VKibww",
+   "segments": [
+    [
+     "mw",
+     1514.5,
+     1517.0
+    ],
+    [
+     "mw",
+     1428.0,
+     1437.1
+    ],
+    [
+     "mw",
+     1438.7,
+     1441.0
+    ],
+    [
+     "mw",
+     1444.9,
+     1454.5
+    ],
+    [
+     "mw",
+     1465.8,
+     1467.6
+    ],
+    [
+     "mw",
+     1470.0,
+     1474.7
+    ],
+    [
+     "mw",
+     1474.9,
+     1480.7
+    ],
+    [
+     "mw",
+     1488.1,
+     1492.3
+    ],
+    [
+     "mw",
+     1494.8,
+     1503.0
+    ],
+    [
+     "mw",
+     1508.2,
+     1512.8
+    ],
+    [
+     "mw",
+     1512.9,
+     1516.6
+    ],
+    [
+     "mw",
+     1518.5,
+     1527.3
+    ]
+   ],
+   "text": "Don't tell me it's actually waterproof. The And then I found a robot dog. Boston Dynamics sells a version of this that will set you back $100 ,000 plus. Timu's dog was $34. I mean, it is a little smaller than I was expecting, which you have to download by scanning for an APK file. It's just not the slightest bit sus. God, there is so much here. Jeez Louise. Okay, well, what if you do a handstand? That's not bad at all. That's actually like very, very equivalent to the thousands of dollars worth of robot dog that we bought from Xiaomi. Apparently it's got voice control. Sit down. That's like insanely responsive. Dance for me. you've got a physical remote too. God, I'm getting like a headache just looking at this thing. Wait, it has a swim button. Don't tell me it's actually waterproof. The hell? This was not on my bingo card. it died mid breaststroke. That's just really sad now, isn't it?",
+   "tiktok_title": "He found the SWIM button on a $34 robot dog 😭",
+   "hook_alternatives": [
+    "Can a $34 robot dog really SWIM?",
+    "Would you trust a $34 robot dog in water?",
+    "What happens when you press the swim button?"
+   ],
+   "source_channel": "Mrwhosetheboss",
+   "source_title": "The Secret Behind China's Impossibly Cheap Tech",
+   "source_views": "4.4M in 15 h",
+   "source_outlier_x": 69.6,
+   "clean_cover": "clip_05_clean_cover.mp4",
+   "thumbnail": "clip_05_thumbnail.jpg (Hund schwimmt frontal, WATERPROOF?, Gemini-Wahl)",
+   "thumbnail_frame_t": 1522.3,
+   "thumbnail_note": "Frame 1522,3 s = Clip ca. 0:59 (Schwimm-Szene); der Einstieg (0:00-0:02) zeigt dieselbe Schwimm-Szene, Hook teasert sie.",
+   "gemini": "ok"
   }
  ]
 }

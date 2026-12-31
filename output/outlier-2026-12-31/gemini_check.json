@@ -74,5 +74,25 @@
     ],
     "begruendung": "Der Clip erfüllt die sicht- und hörbaren Kampagnenregeln mit rund 64 Sekunden Länge, klarem Hook ab Bild 1, korrekten Overlays, sauberem Satzende und passender Caption; nur Musiklizenz und fehlendes Thumbnail bleiben unsicher.",
     "modell": "gemini-helium-medium (Pro-Abo)"
+  },
+  "clip_05_clean.mp4": {
+    "regeln": "RULES_OUTLIER.md",
+    "urteil": "ok",
+    "hook_text": "CAN A $34 ROBOT DOG REALLY SWIM?",
+    "verstoesse": [],
+    "unsicher": [
+      "Kein Thumbnail angehängt, daher nicht prüfbar.",
+      "Kurze Musik-/Tonsequenzen bei 0:44–0:47 (Tanzmodus des Roboterhunds) und 0:56–0:57 – unklar, ob urheberrechtlich geschützt oder integrierter Spielzeug-/lizenzfreier Sound.",
+      "Kleiner Untertitel-Tippfehler bei 0:09 (\"TIMU'S\" statt \"TEMU'S\") und kurzzeitiges Ausblenden des Hook-Texts über dem Gesicht bei 0:03.",
+      "Aussage \"What the hell?\" bei 0:58–0:59 ist ungepiept (leichter Ausdruck, nicht auf der strengen Fluchliste)."
+    ],
+    "staerke": 8,
+    "bessere_hooks": [
+      "Why does a $34 robot dog swim?",
+      "I pressed swim on a Temu dog",
+      "Can this $34 robot dog survive water?"
+    ],
+    "begruendung": "Der Clip erfüllt Format, Länge (65,3 s), Hook ab Bild 1, Schnitt-Taktung, Payoff, Branding, Satzende und Caption-Regeln sauber, nur das Thumbnail fehlt und kurze Spielzeug-/Hintergrundtöne sind urheberrechtlich unklar.",
+    "modell": "gemini-helium-medium (Pro-Abo)"
   }
 }
