@@ -353,10 +353,11 @@
    "source_views": "4.4M in 15 h",
    "source_outlier_x": 69.6,
    "clean_cover": "clip_05_clean_cover.mp4",
-   "thumbnail": "clip_05_thumbnail.jpg (Hund schwimmt frontal, WATERPROOF?, Gemini-Wahl)",
+   "thumbnail": "clip_05_thumbnail.jpg (Hund frontal, '$34 vs $100K', $34 gelb; nach Regelcheck-Vorgabe)",
    "thumbnail_frame_t": 1522.3,
    "thumbnail_note": "Frame 1522,3 s = Clip ca. 0:59 (Schwimm-Szene); der Einstieg (0:00-0:02) zeigt dieselbe Schwimm-Szene, Hook teasert sie.",
-   "gemini": "ok"
+   "gemini": "ok",
+   "subtitle_fix": "TIMU'S -> TEMU'S (Wortliste FX['mw'])"
   }
  ]
 }
