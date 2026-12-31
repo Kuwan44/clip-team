@@ -59,6 +59,95 @@
    "source_views": 467000,
    "source_age_h": 14,
    "outlier_x": 1038.1
+  },
+  {
+   "clip": "02",
+   "series": "Raw Peak #2",
+   "hook_style": "zahl",
+   "duration": 63.1,
+   "hook": "Dave Chappelle did 6.5 HOURS of stand-up… then THIS happened",
+   "caption": "Nate Jackson gave Dave Chappelle his cigarettes during a 6.5-hour set… and Dave never forgot 😂 (via Club Shay Shay on YouTube) #davechappelle #natejackson #clubshayshay #comedy #standup",
+   "swearing": [
+    "ass",
+    "ass",
+    "shit",
+    "nigga"
+   ],
+   "source": "https://www.youtube.com/watch?v=LHmbxI076oY&t=5640",
+   "segments": [
+    [
+     "shay",
+     144.8,
+     152.9
+    ],
+    [
+     "shay",
+     53.2,
+     57.3
+    ],
+    [
+     "shay",
+     60.2,
+     67.1
+    ],
+    [
+     "shay",
+     109.2,
+     116.4
+    ],
+    [
+     "shay",
+     118.0,
+     118.8
+    ],
+    [
+     "shay",
+     126.3,
+     129.7
+    ],
+    [
+     "shay",
+     131.5,
+     135.5
+    ],
+    [
+     "shay",
+     135.5,
+     136.9
+    ],
+    [
+     "shay",
+     163.5,
+     172.2
+    ],
+    [
+     "shay",
+     199.4,
+     210.5
+    ],
+    [
+     "shay",
+     211.6,
+     212.6
+    ],
+    [
+     "shay",
+     213.2,
+     219.7
+    ]
+   ],
+   "text": "this pinched off the entire front row of my seat i will never forget it it was the most disrespectful amount of cigarettes right after he finished the 10th minute he said Jamie I'm going for it and everybody there is like, going for what? Going for the world record. He did six and a half hours of stand -up comedy, he get the pat in his pockets universal language he out does anybody have american spirit menthol lights what course nobody has them but you in my pocket i'm i run down the stairs as fast as my fatty ass feet can take me and i'm like dave here he then he smoked mine and finished out the thing i went upstairs and lit one security was on my ass absolutely not put it out they're like he's smoking you ain't him it's he comes out and I'm like, Mr. Chappelle, Dave, Mr. Chappelle. He's like, yeah. I'm like, man, how did you have six and a half hours of shit to say? He said, I've been in Africa. I said, okay. He said, well, I want to introduce myself. He said, I already know who you are. I was like, you do? He's like, yeah, you're a cigarette nigga.",
+   "hook_alternatives": [
+    "Dave Chappelle did 6.5 HOURS of stand-up… then THIS happened",
+    "He gave Dave Chappelle 1 cigarette… Dave took the whole row",
+    "6.5 hours on stage and Chappelle only needed ONE thing"
+   ],
+   "tiktok_title": "Dave Chappelle took ALL his cigarettes 😂",
+   "source_channel": "Club Shay Shay",
+   "source_views": 265000,
+   "source_age_h": 20,
+   "outlier_x": 24.7,
+   "thumbnail": "Variante 2 'CHAPPELLE OWES HIM' (Gemini-Wahl)"
   }
  ]
 }
