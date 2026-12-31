@@ -9,6 +9,8 @@
 - Captions mit Nischen-Tags: #TJR #tjrtrades #daytrading #futurestrading #tradingtips (kein #fyp/#reels/#shorts).
 - Flüche im Ton piepen und im Untertitel zensieren (TikTok sperrt sonst den Für-dich-Feed).
 - Thumbnails: echtes, scharfes Standbild aus der Quelle (ohne eingebrannte Untertitel), ohne Freistellen und ohne Gesichts-KI, mit flachem Text.
+- Hook-Test: vor jedem Paket `python -m team.hooklab plan <n>` und `data/hook_learnings.md` lesen,
+  24 h nach jedem Post Zahlen eintragen (siehe `.claude/skills/hooktest/SKILL.md`).
 - Schritte 1–3 unten ohne Rückfrage ausführen (Generalfreigabe des Nutzers, 13.12.2026).
 
 ## Ablauf nach jedem Video (vom Nutzer festgelegt, 13.12.2026)
