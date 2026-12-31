@@ -218,7 +218,7 @@
    "hook_style": "frage",
    "duration": 64.3,
    "hook": "How is THIS smartwatch only $8?",
-   "caption": "This $8 smartwatch has a metal body, a working crown and even a flashlight… here's how China makes it this cheap 🤯 (via Mrwhosetheboss on YouTube) #mrwhosetheboss #tech #temu #smartwatch #gadgets",
+   "caption": "This $8 smartwatch has a metal body, a working crown and even a flashlight… here's how China makes it this cheap 🤯 (via Mrwhosetheboss on YouTube) #mrwhosetheboss #tech #techtok #smartwatch #gadgets",
    "swearing": [],
    "source": "https://www.youtube.com/watch?v=teAo0VKibww",
    "segments": [
@@ -265,9 +265,9 @@
    "source_views": "4.4M in 15 h",
    "source_outlier_x": 69.6,
    "clean_cover": "clip_04_clean_cover.mp4",
-   "thumbnail": "clip_04_thumbnail.jpg (Variante 2, Uhr-Nahaufnahme, WHAT'S INSIDE?, Gemini-Wahl)",
-   "thumbnail_frame_t": 12.95,
-   "thumbnail_note": "Frame 12,95 s = Clip-Sekunde ca. 6,7 (Feature-Teil). Kein Gesicht: Die Gesichts-Varianten waren unscharf bzw. Augen gesenkt beim Sprechen; Abweichung von Regel 3.",
+   "thumbnail": "clip_04_thumbnail.jpg (Zifferblatt MON 05, ONLY $8?, Gemini-Wahl; ersetzt abgelehntes WHAT'S INSIDE?)",
+   "thumbnail_frame_t": 9.883,
+   "thumbnail_note": "Frame 9,88 s = Clip-Sekunde ca. 3,7 (Feature-Teil, Uhr im Bild ab Sekunde 1,4).",
    "gemini": "ok"
   }
  ]
