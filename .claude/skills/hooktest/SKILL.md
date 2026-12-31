@@ -1,6 +1,6 @@
 ---
 name: hooktest
-description: Hook-Test-Schleife fürs Clip-Team. Nutzen vor jedem neuen Clip-Paket (Hook-Stile verteilen), beim Einplanen (Buffer-Tag setzen) und 24 h nach jedem Post (Zahlen eintragen, Gewinner bestimmen).
+description: Research + Hook-Test-Schleife fürs Clip-Team. Nutzen täglich für die Quellsuche (YouTube-Ausreißer der letzten 72 h), vor jedem neuen Clip-Paket (Hook-Stile verteilen), beim Einplanen (Buffer-Tag setzen) und 24 h nach jedem Post (Zahlen eintragen, Gewinner bestimmen).
 ---
 
 # Hook-Test-Schleife
@@ -8,11 +8,13 @@ description: Hook-Test-Schleife fürs Clip-Team. Nutzen vor jedem neuen Clip-Pak
 Werkzeug: `python -m team.hooklab <befehl>` (nur Standardbibliothek). Daten: `data/hook_results.json`,
 Ergebnis für die Erstellung: `data/hook_learnings.md`.
 
-## 1. Research (Erstellung, vor jedem Paket)
-Quellvideos nach Ausreißern wählen statt nach Gefühl: Liste `{id, title, views}` des Kanals
-(z. B. `yt-dlp --flat-playlist -J <kanal>/videos`, lokal am PC) als JSON speichern, dann
-`python -m team.hooklab ausreisser kanal.json` → Videos mit dem höchsten Vielfachen des Kanal-Medians,
-schon verwendete Quellen (aus `output/*/report.json`) sind ausgeblendet.
+## 1. Research (täglich, Erstellung)
+Nicht nur Speed: täglich frisch über alle Kanäle in `data/research_channels.txt` (Liste darf wachsen):
+`python -m team.hooklab research --json research.json` → Top 10 Uploads der letzten 72 h, die schneller
+laufen als für ihren Kanal üblich (Wert = Aufrufe / (Kanal-Median × Alter/168 h), ab 3x, max. 2 pro Kanal).
+Schon genutzte Quellen, Shorts, Musikvideos, Trailer und ganze Spiele sind ausgeblendet.
+Optionen: `--max-alter 24` (nur letzte 24 h), `--min-x 5`, `--top 20`, `--max-alter 0` (alle, Dauerbrenner).
+Läuft auch in der Cloud (nur Videoliste, kein Download). Der Download zum Schneiden bleibt am PC.
 
 ## 2. Skript (Erstellung)
 - `data/hook_learnings.md` lesen.

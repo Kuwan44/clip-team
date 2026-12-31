@@ -1,7 +1,9 @@
 """Hook-Labor: testet Hook-Stile und spielt den Gewinner in die nächsten Clips zurück.
 
 Idee nach dem Workflow von @chase_ai_ (TikTok, Dez 2026), angepasst an unser Konto:
-  Research  -> `ausreisser`: Quellvideos mit weit mehr Aufrufen als üblich (Aufrufe / Kanal-Median)
+  Research  -> `research`: täglich über viele YouTube-Kanäle (data/research_channels.txt) die Uploads
+               der letzten 72 h, die schneller laufen als für ihren Kanal üblich. Nicht nur Speed.
+               (`ausreisser` = dasselbe für eine fertige JSON-Liste.)
   Skript    -> `plan`: jeder neue Clip bekommt einen Hook-Stil, 3 Hook-Vorschläge je Clip schreibt Claude
   Test      -> jeder Clip läuft mit seinem Stil; in Buffer bekommt der Post den Tag `hook-<stil>`
   Analyse   -> `eintragen` + `auswertung` nach 24 h: welcher Stil hält die Leute am längsten
@@ -154,6 +156,71 @@ def outliers(videos, covered=(), top=10):
     return res[:top]
 
 
+CHANNELS = DATA / "research_channels.txt"
+
+
+def scan_channel(handle, last=30):
+    """Letzte `last` Videos eines YouTube-Kanals per yt-dlp (nur Liste, kein Download)."""
+    import subprocess
+    url = handle if handle.startswith("http") else f"https://www.youtube.com/{handle.lstrip('/')}/videos"
+    res = subprocess.run([sys.executable, "-m", "yt_dlp", "--flat-playlist", "-J", "--playlist-end", str(last),
+                          "--extractor-args", "youtubetab:approximate_date", url],
+                         capture_output=True, text=True, timeout=180)
+    if res.returncode != 0:
+        raise RuntimeError(res.stderr[-300:])
+    d = json.loads(res.stdout)
+    return [{"id": e["id"], "title": e.get("title", ""), "views": e["view_count"], "channel": d.get("channel") or handle,
+             "duration": e.get("duration"), "timestamp": e.get("timestamp")}
+            for e in d.get("entries", []) if e.get("view_count")]
+
+
+SKIP_TITLES = ("official music video", "trailer", "full game", "full film", "livestream")
+
+
+def research(channels, last=30, min_x=3.0, top=10, min_duration=180, min_views=50_000, max_age_h=72):
+    """Research-Agent: findet Videos, die GERADE besser laufen als üblich für ihren Kanal.
+
+    Pro Kanal: Median der Aufrufe der letzten `last` Videos = „normales Video“.
+    Mit `max_age_h` (Standard 72 h) zählen nur frische Uploads. Erwartung für ein frisches Video:
+    Median * Alter/168 h (ein normales Video holt seinen Median grob in der ersten Woche).
+    Wert = Aufrufe / Erwartung, also Tempo im Vergleich zum Kanal. Ohne `max_age_h`: Aufrufe / Median.
+    Ausgeblendet: schon genutzte Quellen, Shorts unter `min_duration` s, unter `min_views` Aufrufen,
+    Musikvideos/Trailer/ganze Spiele."""
+    import time
+    now = time.time()
+    cov, hits, errors = _covered_sources(), [], []
+    for ch in channels:
+        try:
+            vids = scan_channel(ch, last)
+        except Exception as e:
+            errors.append((ch, str(e)[-120:])); continue
+        if len(vids) < 5:
+            continue
+        med = statistics.median(v["views"] for v in vids) or 1
+        for v in vids:
+            if (v["id"] in cov or (v["duration"] or 0) < min_duration or v["views"] < min_views
+                    or any(t in v["title"].lower() for t in SKIP_TITLES)):
+                continue
+            age_h = (now - v["timestamp"]) / 3600 if v.get("timestamp") else None
+            if max_age_h:
+                if age_h is None or age_h > max_age_h:
+                    continue
+                expected = med * min(1.0, max(age_h, 6) / 168)
+            else:
+                expected = med
+            x = v["views"] / expected
+            if x >= min_x:
+                hits.append({**v, "x_median": x, "channel_median": med,
+                             "age_h": round(age_h) if age_h is not None else None,
+                             "views_per_h": round(v["views"] / max(age_h, 1)) if age_h else None})
+    hits.sort(key=lambda v: v["x_median"], reverse=True)
+    per, out = {}, []                       # höchstens 2 Videos pro Kanal, damit die Mischung breit bleibt
+    for v in hits:
+        if per.get(v["channel"], 0) < 2:
+            out.append(v); per[v["channel"]] = per.get(v["channel"], 0) + 1
+    return out[:top], errors
+
+
 def _covered_sources():
     """Quell-IDs aus allen output/*/report.json (Feld "source")."""
     ids = set()
@@ -177,6 +244,10 @@ def main(argv=None):
     sub.add_parser("auswertung", help="Rangliste + data/hook_learnings.md schreiben")
     p = sub.add_parser("ausreisser", help="Quellvideos mit ungewöhnlich vielen Aufrufen")
     p.add_argument("datei", help="JSON-Liste {id,title,views}"); p.add_argument("--top", type=int, default=10)
+    p = sub.add_parser("research", help="Ausreißer über alle Kanäle in data/research_channels.txt")
+    p.add_argument("--last", type=int, default=30); p.add_argument("--min-x", type=float, default=3.0)
+    p.add_argument("--max-alter", type=float, default=72, help="nur Uploads der letzten N Stunden (0 = alle)")
+    p.add_argument("--top", type=int, default=10); p.add_argument("--json", help="Ergebnis zusätzlich als JSON speichern")
     a = ap.parse_args(argv)
 
     if a.cmd == "stile":
@@ -200,6 +271,16 @@ def main(argv=None):
         vids = json.loads(pathlib.Path(a.datei).read_text(encoding="utf-8"))
         for v in outliers(vids, _covered_sources(), a.top):
             print(f"{v['x_median']:5.1f}x  {v['views']:>12,}  {v['id']}  {v['title']}")
+    elif a.cmd == "research":
+        chans = [l.split("#")[0].strip() for l in CHANNELS.read_text(encoding="utf-8").splitlines()]
+        hits, errors = research([c for c in chans if c], a.last, a.min_x, a.top, max_age_h=a.max_alter or None)
+        for v in hits:
+            age = f"{v['age_h']}h" if v.get("age_h") is not None else "?"
+            print(f"{v['x_median']:5.1f}x  {v['views']:>12,}  {age:>5}  {v['channel'][:22]:22}  https://youtu.be/{v['id']}  {v['title'][:60]}")
+        for ch, e in errors:
+            print(f"Fehler bei {ch}: {e}", file=sys.stderr)
+        if a.json:
+            pathlib.Path(a.json).write_text(json.dumps(hits, indent=1, ensure_ascii=False), encoding="utf-8")
     return 0
 
 
