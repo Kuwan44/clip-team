@@ -2,19 +2,21 @@
  "clip_06_clean.mp4": {
   "regeln": "RULES_OUTLIER.md",
   "urteil": "ok",
-  "hook_text": "WOULD YOU PAY $1,000 FOR NAPOLEON'S SKULL?",
+  "hook_text": "WOULD YOU COLLECT AN AWARD YOU LOST?",
   "verstoesse": [],
   "unsicher": [
-   "Im Thumbnail wirkt CaseOhs Gesicht im unteren Bildteil leicht unscharf (Bewegungs-/Kompressionsunschärfe), obwohl es ein echtes Standbild aus der Quelle ist.",
-   "Es war keine auffällige urheberrechtlich geschützte Musik hörbar; ein mögliches sehr leises Hintergrundgeräusch aus dem Spiel lässt sich nicht zu 100 % ausschließen."
+   "Kein Thumbnail angehängt, daher nicht prüfbar.",
+   "Bei 0:51–0:53 im überlappenden Geschrei/Gelächter ist ein Ausruf nicht sicher verständlich (könnte ein ungepiepter Fluch sein, aber unklar).",
+   "Leise Spannungs-/Hintergrundmusik bei 0:46–0:51 (vermutlich Schnittmusik aus dem Originalvideo, Lizenzstatus nicht sicher prüfbar).",
+   "Der eingeblendete Original-Balken 'WINNER: LOUIS SPENDING THE PRIZE FUND' überlappt bei 0:00–0:02 und 0:52–0:58 leicht die Untertitel."
   ],
   "staerke": 8,
   "bessere_hooks": [
-   "IS THIS REALLY NAPOLEON'S SKULL?",
-   "SHE TRIED SELLING A FAKE SKULL",
-   "$1,000 FOR A FAKE SKULL?"
+   "He Lost Then Collected The Trophy",
+   "Forced To Collect His Rival's Award",
+   "Would You Accept A Rival's Trophy?"
   ],
-  "begruendung": "Alle Kampagnenregeln (9:16, 61,5 s, Frage-Hook ab Sekunde 0, RAW PEAK #6, @rawpeakclipz, kein Freecash-Banner, keine Flüche oder Musik, erlaubte Wiederholung des Einstiegs als Payoff, sauberes Satzende und regelkonforme Caption) sind erfüllt.",
+  "begruendung": "Der 62,5-Sekunden-Clip erfüllt alle sicht- und hörbaren Kampagnen- und Quellenregeln mit starkem Einstieg, sauberem Payoff und korrekter Caption, lediglich Thumbnail und ein kurzer überlappender Ausruf bleiben offen.",
   "modell": "gemini-helium-medium (Pro-Abo)"
  }
 }
