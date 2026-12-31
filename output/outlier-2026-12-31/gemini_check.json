@@ -1,0 +1,20 @@
+{
+  "clip_01_clean.mp4": {
+    "regeln": "RULES_OUTLIER.md",
+    "urteil": "ok",
+    "hook_text": "WOULD YOU SAY YES AFTER THIS CHRISTMAS SURPRISE?",
+    "verstoesse": [],
+    "unsicher": [
+      "Bei 0:17 ist im Untertitel eine Zensurmarkierung/ein Piepton beim Fluch der Frau gesetzt; bitte kurz prüfen, ob der Ursprungslaut zu 100 % überdeckt ist.",
+      "Im Laden (0:28–0:35) sind Getränke im Kühlschrank und bei 0:04 das BMW-Emblem zu sehen – normale Alltagsmarken im Bild, aber keine fremden Creator-Logos."
+    ],
+    "staerke": 8,
+    "bessere_hooks": [
+      "SHE THOUGHT IT WAS JUST A CAR",
+      "WAIT FOR WHAT HE PULLED OUT",
+      "DREAM CAR... THEN THIS HAPPENED"
+    ],
+    "begruendung": "Der 61-Sekunden-Clip erfüllt alle Kampagnenregeln mit starker Hook ab Sekunde 0, eng geschnittener Vorgeschichte, emotionalem Payoff, passendem Thumbnail, sauberer Caption und ohne sichtbare Regelverstöße.",
+    "modell": "gemini-helium-medium (Pro-Abo)"
+  }
+}
