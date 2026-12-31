@@ -207,9 +207,9 @@
    "source_views": "4.0M in 15 h",
    "source_outlier_x": 85.7,
    "clean_cover": "clip_03_clean_cover.mp4",
-   "thumbnail": "clip_03_thumbnail.jpg (Variante 3, $100 FINE?, Gemini-Wahl)",
-   "thumbnail_frame_t": 1036.467,
-   "thumbnail_note": "Frame 1036,47 s liegt in Sekunde 0,3 des Clips (Regel 13). Mund leicht offen (er spricht durchgehend), Augen offen; kein schärferer Frame ohne Sprechen im Moment.",
+   "thumbnail": "clip_03_thumbnail.jpg (Variante 3, Lockenkopf schreit 'Eric hired you!', ohne Text, Gemini-Wahl; ersetzt abgelehntes $100 FINE?)",
+   "thumbnail_frame_t": 1041.117,
+   "thumbnail_note": "Frame 1041,12 s = Clip-Sekunde 4,9 (Cold Open) und erneut ca. 0:50. Handschlag-Frame verworfen: Pfeil/Label 'susan' lässt sich nicht wegschneiden, ohne Susans Gesicht zu kappen. Leicht bewegungsunscharf.",
    "gemini": "ok"
   }
  ]
