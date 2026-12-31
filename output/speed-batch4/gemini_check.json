@@ -1,0 +1,158 @@
+{
+  "clip_21_clean.mp4": {
+    "regeln": "RULES_SPEED.md",
+    "urteil": "ok",
+    "hook_text": "CAN SPEED RETURN ONE SERVE FROM SERENA WILLIAMS?",
+    "verstoesse": [],
+    "unsicher": [
+      "Thumbnail (Standbild): Schläger und rechte Hand sind leicht bewegungsunscharf; Serena ist nicht im Bild, nur Speed beim Jubel vor der grünen Wand, und links unten ist ein abgeschnittener Kopf neben der Grafik 'SERVE RETURN | SPEED | 1' sichtbar.",
+      "Flüche bei ca. 0:06–0:07 und 0:10: Ton und Untertitel sind an diesen Stellen kurz gekappt/ausgeblendet (kein ungepiepter Fluch hörbar), das ursprüngliche Wort lässt sich aber nicht sicher überprüfen.",
+      "Fremde Logos/Sponsoren aus dem Originalmaterial sind sichtbar (DICK'S auf Shirt und Banden, BALLEN ISLES COUNTRY CLUB auf der Wand, SPEED GOES PRO auf dem Shirt), jedoch kein Freecash-Banner.",
+      "Bei ca. 0:45–0:47 entsteht vor dem Aufschlag/Return eine kurze sprachfreie Passage mit Umgebungsgeräuschen."
+    ],
+    "staerke": 8,
+    "bessere_hooks": [
+      "Can Speed survive Serena's serve?",
+      "Speed vs Serena: just ONE return",
+      "Watch Speed return Serena's serve"
+    ],
+    "begruendung": "Der Clip erfüllt Format, Länge (61,7 s), Hook ab 0:00, Serientitel, Wasserzeichen, Untertitel, Zensur, Musikfreiheit und Caption vollständig; lediglich beim Thumbnail gibt es leichte Schwächen bei Schärfe, Bildausschnitt und sichtbarer Gegenspielerin.",
+    "modell": "gemini-helium-medium (Pro-Abo)"
+  },
+  "clip_22_clean.mp4": {
+    "regeln": "RULES_SPEED.md",
+    "urteil": "ok",
+    "hook_text": "WHY DID SERENA DO THAT RIGHT AFTER HIS SERVE?",
+    "verstoesse": [],
+    "unsicher": [
+      "Payoff-Timing: Serenas 108-mph-Aufschlag wird schon bei ca. 0:39–0:40 gezeigt und die direkte Reaktion bei 0:41–0:45; die letzten 15 Sekunden (ab 0:47) enthalten nur noch Speeds Interview-Reaktion.",
+      "Wiederholung: Die kurze Szene von 0:00–0:04 (Hook-Teaser) wiederholt sich inhaltlich identisch bei 0:41–0:45; im allerersten Bild (0:00–0:01) ist die Geschwindigkeitsanzeige rechts abgeschnitten (nur '10' lesbar).",
+      "Fremde Logos aus der Quelle: 'DICK'S' ist deutlich auf Bannern, Speeds Shirt und dem Einblender bei 0:04 zu sehen (kein Freecash-Banner), ebenso 'SPEED GOES PRO'."
+    ],
+    "staerke": 8,
+    "bessere_hooks": [
+      "Speed bragged… then Serena served 108",
+      "He hit 76 mph. Serena didn't warm up.",
+      "Watch Speed's confidence vanish in seconds"
+    ],
+    "begruendung": "Länge (61,9 s), Format, Hook-Text ab Frame 0, Untertitel, Serientitel, Wasserzeichen, Caption und Thumbnail erfüllen alle harten Regeln; es gibt weder Flüche noch Hintergrundmusik, nur der eigentliche Aufschlag-Payoff liegt etwas vor den letzten 15 Sekunden.",
+    "modell": "gemini-helium-medium (Pro-Abo)"
+  },
+  "clip_23_clean.mp4": {
+    "regeln": "RULES_SPEED.md",
+    "urteil": "ok",
+    "hook_text": "CAN SPEED HIT A HOME RUN IN FRONT OF DEREK JETER?",
+    "verstoesse": [],
+    "unsicher": [
+      "Auf dem Thumbnail ist Speed nur von hinten (Trikot #7 und Helm, Gesicht nicht sichtbar) und der Catcher links angeschnitten, die Home-Plate-Situation ist aber erkennbar",
+      "Normale Sponsoren- und Markenlogos im Bild (DICK'S auf Trikot/Bandenwerbung, Miami Hurricanes 'U', Easton, Nike) – kein Freecash-Banner",
+      "Kleiner Untertitel-Fehler bei ca. 0:22 ('I REALLY WANT TO HOME RUN' statt 'A HOME RUN')"
+    ],
+    "staerke": 8,
+    "bessere_hooks": [
+      "Can Speed Outrun Derek Jeter's Fielders?",
+      "Speed Tried an Inside-the-Park Homer?!",
+      "Will Speed Actually Beat the Tag?"
+    ],
+    "begruendung": "Der 62-sekündige 9:16-Clip erfüllt alle Kampagnenregeln mit starkem Einstiegs-Hook ab Bild 0, Serientitel, Wasserzeichen, sauberem Audio ohne Flüche oder Musik, passendem Thumbnail und regelkonformer Caption.",
+    "modell": "gemini-helium-medium (Pro-Abo)"
+  },
+  "clip_24_clean.mp4": {
+    "regeln": "RULES_SPEED.md",
+    "urteil": "ok",
+    "hook_text": "CAN SPEED BEAT JOEY CHESTNUT WITH A 2-MINUTE HEAD START?",
+    "verstoesse": [],
+    "unsicher": [
+      "0:56: Mildes Wort „damn“ ist ungepiept und unzensiert (kein schwerer Fluch wie fuck/shit/bitch/ass/n-word).",
+      "Durchgehend im Video und Thumbnail: Fremdes Sponsorlogo „DICK'S“ (Event-Sponsor „Presented by DICK'S“) sowie NFL-/Eagles-Logo auf Joey Chestnuts Trikot sichtbar.",
+      "Leise Hintergrundmusik/Spannungs-Score aus dem Originalclip; Urheberrechtsstatus lässt sich allein anhand des Videos nicht sicher prüfen.",
+      "0:59–1:00: Sehr knappe Laufzeit (60,3 s, Ziel 61–66 s, Mindestlänge 60 s erfüllt) und leicht abrupter Schnitt mitten in Joeys Satz („I know you—“)."
+    ],
+    "staerke": 8,
+    "bessere_hooks": [
+      "Can Speed beat the hot dog GOAT?",
+      "2-minute head start vs Joey Chestnut",
+      "Even with 2 minutes, can Speed win?"
+    ],
+    "begruendung": "Der 60,3 s lange 9:16-Clip erfüllt alle Kampagnenregeln mit klarer Frage-Hook ab 0:00, Serientitel, Wasserzeichen, sauberem Payoff in den letzten 15 s sowie passendem Thumbnail und korrekter Caption.",
+    "modell": "gemini-helium-medium (Pro-Abo)"
+  },
+  "clip_25_clean.mp4": {
+    "regeln": "RULES_SPEED.md",
+    "urteil": "ok",
+    "hook_text": "DID SPEED REALLY LOSE TO A ROBOT IN FOOTBALL?",
+    "verstoesse": [],
+    "unsicher": [
+      "Der Teaser am Anfang (0:00–0:05) wiederholt rund 5 Sekunden des Payoffs (0:53–0:59) wörtlich statt nur 0–1 s anzureißen.",
+      "Original-Logos im Bild sichtbar (Shirt „balun“, Roboter „BOOSTER“ / „加速进化“, Bandenlogo „F:L“), aber keine hinzugefügten Werbebanner oder Verdienst-Claims."
+    ],
+    "staerke": 8,
+    "bessere_hooks": [
+      "Can Speed beat a robot at penalties?",
+      "Speed vs robot: who scores three first?",
+      "How did Speed lose to a robot?"
+    ],
+    "begruendung": "Der Clip (64,2 s, 9:16) erfüllt alle Kampagnenregeln mit sofort sichtbarem Hook-Text, sauberem Serientitel, Wasserzeichen, passendem Thumbnail und regelkonformer Caption ohne Flüche oder Musik.",
+    "modell": "gemini-helium-medium (Pro-Abo)"
+  },
+  "clip_26_clean.mp4": {
+    "regeln": "RULES_SPEED.md",
+    "urteil": "ok",
+    "hook_text": "CAN SPEED BEAT THE FASTEST ROBOT IN THE WORLD?",
+    "verstoesse": [],
+    "unsicher": [
+      "Fremde Markenlogos aus der Originalquelle sichtbar (u. a. „bailun“ auf Speeds Shirt, „FOTON“ am Truck und Arena-Sponsorenlogos wie „URKL“ bei 0:24), jedoch kein Freecash- oder Werbebanner.",
+      "Bei ca. 0:23 und 0:32 sind kurze Schwarzblenden sowie bei 0:11–0:17 und 0:26–0:31 sprechfreie Action-Passagen zu sehen; die exakte Pausenlänge ist im 1-FPS-Durchlauf nicht millisekundengenau prüfbar.",
+      "Das Clip-Ende bei 1:02–1:03 wirkt nach dem Untertitel „THAT'S WHAT ALL MATTERS,“ leicht abrupt abgeschnitten.",
+      "Die Hintergrundgeräusche enthalten Action-/Effekt-Sounds, aber keine erkennbar urheberrechtlich geschützte Musik."
+    ],
+    "staerke": 8,
+    "bessere_hooks": [
+      "Can Speed outrun China's fastest robot?",
+      "Human vs fastest robot: who wins?",
+      "Speed raced the fastest robot alive"
+    ],
+    "begruendung": "Der 63,2 s lange 9:16-Clip erfüllt alle Kampagnenregeln mit starkem Race-Hook ab Bild 1, sauberem Aufbau über drei Roboter, Payoff in den letzten 15 Sekunden, passendem Thumbnail und regelkonformer Caption ohne Flüche oder Musik.",
+    "modell": "gemini-helium-medium (Pro-Abo)"
+  },
+  "clip_27_clean.mp4": {
+    "regeln": "RULES_SPEED.md",
+    "urteil": "ok",
+    "hook_text": "SERENA GAVE HIM 6 POINTS... COULD HE WIN ONE?",
+    "verstoesse": [],
+    "unsicher": [
+      "Im Thumbnail ist Speed auf dem Tennisplatz erkennbar, Serena Williams selbst ist jedoch nicht im Bild (nur im Text genannt).",
+      "Im Quellmaterial sind reale Sponsoren-/Ortslogos sichtbar (u. a. DICK'S, BallenIsles Country Club, zenniz, Nike), aber kein Freecash-Banner oder fremdes Overlay.",
+      "Untertitel enthalten kleinere Erkennungsfehler bei 0:25 ('THAT WAS IT?' statt 'IN?') und 0:50 ('GANG, SET,' statt 'GAME, SET,').",
+      "Sekunde 0:00 zeigt Speed sitzend auf dem Platz statt des dynamischsten Ballwechsel-Moments."
+    ],
+    "staerke": 8,
+    "bessere_hooks": [
+      "6-0 vs Serena… can Speed score once?",
+      "Up 6-0 on Serena. Still lost?",
+      "Serena gave him 6 points. Watch."
+    ],
+    "begruendung": "Alle Kampagnenregeln werden eingehalten: 62,7 s in 9:16, Hook-Text ab 0:00, Serientitel, Wasserzeichen, saubere Caption mit 6 Hashtags und passendes Thumbnail ohne Regelverstöße.",
+    "modell": "gemini-helium-medium (Pro-Abo)"
+  },
+  "clip_28_clean.mp4": {
+    "regeln": "RULES_SPEED.md",
+    "urteil": "ok",
+    "hook_text": "DID DEREK JETER'S CATCHER REALLY TAG HIM OUT?",
+    "verstoesse": [],
+    "unsicher": [
+      "Im Hintergrund ist durchgehend eine dramatische/spannende Begleitmusik aus dem Quellvideo zu hören (besonders ab 0:05 und 0:39); ob diese vollständig lizenzfrei ist, lässt sich allein aus dem Audio nicht sicher bestätigen.",
+      "Der Hook-Text nennt den Spieler an der zweiten Base 'Derek Jeter's catcher', tatsächlich taggt hier ein Infielder (nach dem Wurf) Speed aus.",
+      "Der Einstiegs-Teaser (0:00–0:04) wiederholt nicht nur den Moment aus Sekunde 0–1, sondern rund 4 Sekunden Dialog wortgleich aus dem Payoff (0:51–0:57).",
+      "Kleinere Tippfehler in den Untertiteln: bei 0:32/0:33 'SAVE' statt 'SAFE' und bei 0:34 'DERRICK' statt 'DEREK'."
+    ],
+    "staerke": 8,
+    "bessere_hooks": [
+      "Did he really get tagged out?",
+      "3.88 speed vs. a catcher's throw?",
+      "Was Speed actually safe at second?"
+    ],
+    "begruendung": "Länge (ca. 63,9 s), 9:16-Format, Serientitel, Wasserzeichen, Caption mit Credit und 6 Hashtags sowie das scharfe Thumbnail passen zu allen Regeln; lediglich die Lizenz der Hintergrundmusik und die genaue Bezeichnung im Hook sind leicht unsicher.",
+    "modell": "gemini-helium-medium (Pro-Abo)"
+  }
+}
