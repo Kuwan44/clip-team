@@ -358,6 +358,102 @@
    "thumbnail_note": "Frame 1522,3 s = Clip ca. 0:59 (Schwimm-Szene); der Einstieg (0:00-0:02) zeigt dieselbe Schwimm-Szene, Hook teasert sie.",
    "gemini": "ok",
    "subtitle_fix": "TIMU'S -> TEMU'S (Wortliste FX['mw'])"
+  },
+  {
+   "clip": "06",
+   "series": "RAW PEAK #6",
+   "hook_style": "frage",
+   "duration": 61.4,
+   "hook": "Would you pay $1,000 for NAPOLEON'S skull?",
+   "caption": "She tried to sell him Napoleon's skull… with a seam down the side 💀 (via CaseOh on YouTube) #caseoh #caseohgames #pawnshop #gaming #funny",
+   "swearing": [],
+   "source": "https://www.youtube.com/watch?v=Dtv7eBPUbIY&t=6140",
+   "segments": [
+    [
+     "co",
+     89.6,
+     95.9
+    ],
+    [
+     "co",
+     12.8,
+     14.2
+    ],
+    [
+     "co",
+     16.3,
+     18.7
+    ],
+    [
+     "co",
+     20.2,
+     21.6
+    ],
+    [
+     "co",
+     22.5,
+     25.2
+    ],
+    [
+     "co",
+     27.7,
+     35.4
+    ],
+    [
+     "co",
+     39.1,
+     42.3
+    ],
+    [
+     "co",
+     45.3,
+     48.8
+    ],
+    [
+     "co",
+     56.1,
+     65.1
+    ],
+    [
+     "co",
+     68.4,
+     74.2
+    ],
+    [
+     "co",
+     76.0,
+     80.8
+    ],
+    [
+     "co",
+     81.8,
+     88.4
+    ],
+    [
+     "co",
+     89.5,
+     96.2
+    ]
+   ],
+   "text": "i didn't think so you can leave a review you're a scammer what do you mean she's literally a scammer How you doing? Finally, I've been here forever. Is there a manager? You're looking at him. Fine, you'll do. I have something very rare. Napoleon Bonaparte's skull Is that the don't wash in three days guy? Wait a minute, I'll take a thousand Hold on, I'll give you a thousand dollars Oh, he built the pyramids. Napoleon didn't build the pyramids Excuse me, I've seen the pyramid in Paris It's glass He died at the Waterloo, the battle There's a song, ma'am, I'm keeping a stack. with you I don't know anything about anything But I can tell you those timelines don't add up There's a seam down the side It's fake they took his brain out of there for science $345 and that's me being generous ma'am, how about how about three dollars no i didn't think so you can leave a review you're a scammer what do you mean she's literally a scammer",
+   "tiktok_title": "She tried to sell him NAPOLEON'S skull 💀",
+   "hook_alternatives": [
+    "Would you pay $1,000 for NAPOLEON'S skull?",
+    "Would you buy this fake skull?",
+    "She tried selling Napoleon's skull?"
+   ],
+   "source_channel": "CaseOh",
+   "source_title": "I Got A Job At A Pawn Shop…",
+   "source_url": "https://www.youtube.com/watch?v=Dtv7eBPUbIY",
+   "source_views": "1.3M in 17 h",
+   "source_outlier_x": 14.2,
+   "source_time": "1:42:20-1:43:56",
+   "layout": "Spiel oben, Facecam unten (gestapelt)",
+   "clean_cover": "clip_06_clean_cover.mp4",
+   "thumbnail": "clip_06_thumbnail.jpg (Spiel + Facecam-Reaktion, IT'S FAKE, FAKE gelb; Gemini-Wahl)",
+   "thumbnail_frame_t": "Quelle 1:42:21,7 (82 s ab 6140)",
+   "thumbnail_note": "Regel 13: Reaktionsbild stammt aus 0:50 im Clip (nach 'It's fake'); der Einstieg zeigt das Ende der Szene ('you're a scammer'), der Hook teasert den Schädel.",
+   "gemini": "ok"
   }
  ]
 }

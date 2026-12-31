@@ -1,0 +1,20 @@
+{
+ "clip_06_clean.mp4": {
+  "regeln": "RULES_OUTLIER.md",
+  "urteil": "ok",
+  "hook_text": "WOULD YOU PAY $1,000 FOR NAPOLEON'S SKULL?",
+  "verstoesse": [],
+  "unsicher": [
+   "Im Thumbnail wirkt CaseOhs Gesicht im unteren Bildteil leicht unscharf (Bewegungs-/Kompressionsunschärfe), obwohl es ein echtes Standbild aus der Quelle ist.",
+   "Es war keine auffällige urheberrechtlich geschützte Musik hörbar; ein mögliches sehr leises Hintergrundgeräusch aus dem Spiel lässt sich nicht zu 100 % ausschließen."
+  ],
+  "staerke": 8,
+  "bessere_hooks": [
+   "IS THIS REALLY NAPOLEON'S SKULL?",
+   "SHE TRIED SELLING A FAKE SKULL",
+   "$1,000 FOR A FAKE SKULL?"
+  ],
+  "begruendung": "Alle Kampagnenregeln (9:16, 61,5 s, Frage-Hook ab Sekunde 0, RAW PEAK #6, @rawpeakclipz, kein Freecash-Banner, keine Flüche oder Musik, erlaubte Wiederholung des Einstiegs als Payoff, sauberes Satzende und regelkonforme Caption) sind erfüllt.",
+  "modell": "gemini-helium-medium (Pro-Abo)"
+ }
+}
