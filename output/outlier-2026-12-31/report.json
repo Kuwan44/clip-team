@@ -458,7 +458,8 @@
    "thumbnail": "clip_06_thumbnail.jpg (schockierte Reaktion bei der Verkündung, '£90K GONE', £90K gelb; Gemini-Wahl)",
    "thumbnail_frame_t": "Quelle 34:50,3",
    "thumbnail_note": "Regel 13: Reaktionsbild = Clip ca. 0:50 (Moment der Verkündung 'the winner is Louis'); der Einstieg zeigt das Abholen, der Hook teasert den verlorenen Award.",
-   "gemini": "ok"
+   "gemini": "ok",
+   "fix": "Einstieg ohne Quell-Balken (enger Crop), Hook über dem Kopf im Vorhang, Untertitel über dem WINNER-Balken (cap_mv 780)"
   }
  ]
 }
