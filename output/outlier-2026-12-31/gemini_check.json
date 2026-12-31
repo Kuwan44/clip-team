@@ -35,5 +35,24 @@
     ],
     "begruendung": "Der 63-Sekunden-Clip erfüllt alle Kampagnenregeln sauber mit gutem Tempo, starker Schlusspointe, passendem Thumbnail und regelkonformer Caption.",
     "modell": "gemini-helium-medium (Pro-Abo)"
+  },
+  "clip_03_clean.mp4": {
+    "regeln": "RULES_OUTLIER.md",
+    "urteil": "ok",
+    "hook_text": "WOULD YOU FALL FOR A FAKE STORE MANAGER?",
+    "verstoesse": [],
+    "unsicher": [
+      "Im Hintergrund ist durchgehend dramatische Musik aus dem Quellvideo hörbar; deren Urheberrechts-/Lizenzstatus lässt sich nicht sicher prüfen.",
+      "Im Supermarkt sind fremde Markenlogos (z. B. Guinness, Michelob Ultra, Cutwater bei ca. 0:07–0:11) sowie bei 0:56 ein kurzer Meme-Einspieler aus dem Originalschnitt sichtbar.",
+      "Der Thumbnail-Text \"$100 FINE?\" passt inhaltlich zur Szene bei 0:42, das Standbild selbst stammt jedoch aus der Einstiegsszene bei 0:00."
+    ],
+    "staerke": 8,
+    "bessere_hooks": [
+      "Can a fake manager fool him?",
+      "Fined $100 by a fake manager?",
+      "Did he buy the fake manager?"
+    ],
+    "begruendung": "Alle Kampagnenregeln zu Länge (ca. 66 s), Format, Hook-Text ab Sekunde 0, Untertiteln, Branding, Caption und vollständigem Satzende sind erfüllt; offen bleibt nur der Lizenzstatus der Hintergrundmusik.",
+    "modell": "gemini-helium-medium (Pro-Abo)"
   }
 }

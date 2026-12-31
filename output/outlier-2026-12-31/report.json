@@ -148,6 +148,69 @@
    "source_age_h": 20,
    "outlier_x": 24.7,
    "thumbnail": "Variante 2 'CHAPPELLE OWES HIM' (Gemini-Wahl)"
+  },
+  {
+   "clip": "03",
+   "series": "RAW PEAK #3",
+   "hook_style": "frage",
+   "duration": 66.1,
+   "hook": "Would you fall for a FAKE store manager?",
+   "caption": "He hired an actor to play a store manager and kick his friends out… it almost worked 😭 (via @Airrack on YouTube) #airrack #prank #grocerystore #challenge #funny",
+   "swearing": [],
+   "source": "https://www.youtube.com/watch?v=AmxXwcLoykM",
+   "segments": [
+    [
+     "air",
+     1036.2,
+     1043.0
+    ],
+    [
+     "air",
+     755.4,
+     768.3
+    ],
+    [
+     "air",
+     830.7,
+     837.3
+    ],
+    [
+     "air",
+     839.0,
+     843.0
+    ],
+    [
+     "air",
+     952.4,
+     965.7
+    ],
+    [
+     "air",
+     1035.3,
+     1050.7
+    ],
+    [
+     "air",
+     1053.2,
+     1060.3
+    ]
+   ],
+   "text": "did she work here? Or did Eric hire her? No, no, no, no, no Eric hired you, Eric hired Susan is an actor that I hired and gave an exact replica of the employee uniform so that she could pretend to be a store manager, and her only job was to gaslight Tyler and Ben into leaving the store and self -eliminating, because in their minds after stealing where I wanted them and I'm in Susan's ear so I can give her lines while she busts them okay Susan just say excuse me you need to open the store right now she's busting them she's of this. Can I pay and stay? You can pay and then leave. That's what we're gonna do. I feel like paying and staying is pretty fair. Come on. For shoplifting. Well, no, I was gonna pay. I was always gonna pay. Force him to pay. I just had a little sushi thing, but I'll pay for - It'd be a hundred dollars. A hundred bucks? Yes. Hey, did she work here? Or did Eric hire her? No, no, no, no, no Eric hired you, Eric hired you Eric hired you Eric hired you You said you were Eric, I don't know what you're talking about Wait, wait, wait, wait, wait Who's on the call in your earbuds? I just hung up, I just hung up, I just hung up, I just hung up, I just hung up I can't tell if that went good or bad to be honest with you guys I don't know what just happened",
+   "tiktok_title": "He hired a FAKE manager to kick out his friends 😭",
+   "hook_alternatives": [
+    "Wait till he realizes the manager is FAKE",
+    "Watch his face when he realizes the manager is FAKE",
+    "Would you fall for a FAKE store manager?"
+   ],
+   "source_channel": "Airrack",
+   "source_title": "I Secretly Lived In A Grocery Store",
+   "source_views": "4.0M in 15 h",
+   "source_outlier_x": 85.7,
+   "clean_cover": "clip_03_clean_cover.mp4",
+   "thumbnail": "clip_03_thumbnail.jpg (Variante 3, $100 FINE?, Gemini-Wahl)",
+   "thumbnail_frame_t": 1036.467,
+   "thumbnail_note": "Frame 1036,47 s liegt in Sekunde 0,3 des Clips (Regel 13). Mund leicht offen (er spricht durchgehend), Augen offen; kein schärferer Frame ohne Sprechen im Moment.",
+   "gemini": "ok"
   }
  ]
 }
