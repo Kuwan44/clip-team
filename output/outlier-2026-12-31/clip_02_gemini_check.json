@@ -1,0 +1,21 @@
+{
+ "clip_02_clean.mp4": {
+  "regeln": "RULES_OUTLIER.md",
+  "urteil": "ok",
+  "hook_text": "DAVE CHAPPELLE DID 6.5 HOURS OF STAND-UP... THEN THIS HAPPENED",
+  "verstoesse": [],
+  "unsicher": [
+   "Hook-Text ist als Aussage/Cliffhanger statt als echte Frage formuliert und verdeckt in den ersten 3 Sekunden teilweise das Gesicht.",
+   "Bei 0:01 und 0:32 sind mutmaßliche Schimpfwörter im Audio stummgeschaltet/gecuttet und in den Untertiteln weggelassen statt durch Sternchen ersetzt; bei 0:40, 0:54 und 1:02 sind sie zensiert.",
+   "NY-Yankees-Cap, gemustertes Hemd (LV-Stil) und 'EASY'-Schlagzeuglogo sind Teil von Kleidung und Studio-Set, kein fremdes Overlay-Logo."
+  ],
+  "staerke": 8,
+  "bessere_hooks": [
+   "Why did Dave Chappelle remember this guy?",
+   "What happened after Chappelle's 6.5-hour set?",
+   "How did cigarettes earn Chappelle's respect?"
+  ],
+  "begruendung": "Der 63-Sekunden-Clip erfüllt alle Kampagnenregeln sauber mit gutem Tempo, starker Schlusspointe, passendem Thumbnail und regelkonformer Caption.",
+  "modell": "gemini-helium-medium (Pro-Abo)"
+ }
+}
