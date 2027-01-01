@@ -1,0 +1,19 @@
+{
+ "regeln": "RULES_OUTLIER.md",
+ "urteil": "ok",
+ "hook_text": "COULD YOU SURVIVE DA BOMB?",
+ "verstoesse": [],
+ "unsicher": [
+  "Kleines angeschnittenes First-We-Feast-Logo unten rechts (0:00–0:06) und Hot-Ones-Logo auf der Kleidung (0:31–0:34) stammen vom gecrediteten Quellkanal.",
+  "Bei 0:34 wird der Satz nach „transcends“ hart abgeschnitten (im nächsten Schnitt anderer Sprecher).",
+  "Schwarzer Studiohintergrund (typisches Hot-Ones-Set), die Gesichter sind aber hell und klar ausgeleuchtet."
+ ],
+ "staerke": 8,
+ "bessere_hooks": [
+  "Which star broke fastest on Da Bomb?",
+  "Can anyone actually survive Da Bomb?",
+  "How hot is Da Bomb really?"
+ ],
+ "begruendung": "Der Clip erfüllt alle Kampagnenregeln (64 s, 9:16, starker Einstieg mit Frage-Hook ab Bild 1, Payoff am Ende an einem Satzende, passendes scharfes Thumbnail, saubere Caption mit Credit und 5 Hashtags, keine Flüche oder geschützte Musik).",
+ "modell": "gemini-helium-medium (Pro-Abo)"
+}
