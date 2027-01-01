@@ -4,18 +4,16 @@
  "hook_text": "WOULD YOU THROW A $12,000 CARD OFF A ROOF?",
  "verstoesse": [],
  "unsicher": [
-  "Kein separates Thumbnail mitgeliefert, daher konnte die Thumbnail-Regel nicht geprüft werden.",
-  "0:12–0:13: Gelbes japanisches Kennzeichen am Honda N-Box sichtbar, aber durch Größe und Kompression nicht sicher lesbar.",
-  "1:04: Im letzten sichtbaren Frame steht der Untertitel bei 'COMPLETELY', sodass unklar ist, ob das letzte Wort 'destroyed' vor dem Schnitt sauber zu Ende gesprochen wird.",
-  "0:00–0:02 und 0:48–0:52: Hintergrundbanner mit 'TANKFEST'-Schriftzug in der Werkstatt sowie 'PSA'/'SNKRDUNK' auf der Kartenhülle (0:06) sind Teil der Originalaufnahme, kein eingefügter Sponsor.",
-  "Der Ausreißer-Status des Quellvideos auf YouTube lässt sich allein anhand des Clips nicht überprüfen."
+  "Ob das Quellvideo auf dem Kanal WhistlinDiesel tatsächlich überdurchschnittlich läuft (Ausreißer-Regel), lässt sich aus Clip und Thumbnail allein nicht prüfen.",
+  "Die Einstiegsszene (0:00–0:04) wiederholt sich am Ende (0:59–1:04) wörtlich, was laut Regel als Höhepunkt in den letzten 15 s erlaubt ist; der eigentliche Wurf vom Dach kommt aber erst bei ca. 0:24.",
+  "Zwischen 0:46 (gebogene Karte) und 0:47 (stark beschädigte/verkohlte Karte) fehlt der genaue Zwischenschritt, wie sie vollständig zerstört wurde."
  ],
  "staerke": 8,
  "bessere_hooks": [
-  "He threw $12,000 off a roof",
-  "Would you drop $12K from here?",
-  "$12,000 card vs six-story drop"
+  "Can a $12K card survive 6 floors?",
+  "He threw $12,000 off this roof!",
+  "Would you drop a $12K Pikachu?"
  ],
- "begruendung": "Der 65 Sekunden lange 9:16-Clip erfüllt alle prüfbaren Regeln mit starkem Hook ab Bild 1, sichtbarem Serientitel RAW PEAK #7, Wasserzeichen @rawpeakclipz, ohne Flüche oder auffällige Musik und mit regelkonformer Caption.",
+ "begruendung": "Der 64,7 Sekunden lange 9:16-Clip erfüllt alle sicht- und hörbaren Kampagnenregeln mit klarem Hook-Text ab Sekunde 0, Serientitel, Wasserzeichen, sauberer Audio-Spur ohne Flüche oder urheberrechtliche Musik, passendem Thumbnail und vollständiger Caption.",
  "modell": "gemini-helium-medium (Pro-Abo)"
 }
