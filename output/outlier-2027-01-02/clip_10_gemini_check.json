@@ -1,0 +1,21 @@
+{
+ "regeln": "RULES_OUTLIER.md",
+ "urteil": "ok",
+ "hook_text": "IS THIS THE WORLD'S #1 CUISINE?",
+ "verstoesse": [],
+ "unsicher": [
+  "Im Hintergrund läuft leise Musik aus dem Quellvideo; ob sie urheberrechtsfrei ist, lässt sich nicht sicher prüfen.",
+  "Der Gast trägt durchgehend ein T-Shirt mit dem Aufdruck 'DAVID'S BEEN HERE' (fremdes Creator-Logo).",
+  "Bei 0:04–0:09 ist im Hintergrund kurz ein 'JOE & THE JUICE'-Schriftzug sichtbar (keine Adressen oder Kennzeichen lesbar).",
+  "Die Dateigröße (Grenze 45 MB) konnte ohne Befehle nicht geprüft werden.",
+  "Ob das Quellvideo tatsächlich ein deutlicher Kanal-Ausreißer ist, ist anhand von Clip und Thumbnail allein nicht prüfbar."
+ ],
+ "staerke": 8,
+ "bessere_hooks": [
+  "IS PERUVIAN FOOD REALLY #1?",
+  "BEST BITE HE EVER HAD?",
+  "PERUVIAN FOOD: WORTH THE HYPE?"
+ ],
+ "begruendung": "Der 63,8-Sekunden-Clip erfüllt alle sicht- und hörbaren Kampagnenregeln mit klarer Frage-Hook ab Bild 1, engem Schnitt, passendem Payoff und stimmigem Thumbnail; offen bleiben nur Musikrechte und Dateigröße.",
+ "modell": "gemini-helium-medium (Pro-Abo)"
+}

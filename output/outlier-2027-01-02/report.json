@@ -85,6 +85,87 @@
     "YouTube Shorts"
    ],
    "thumbnail_text_pct": "63.5-71.9"
+  },
+  {
+   "clip": "10",
+   "series": "RAW PEAK #10",
+   "hook_style": "frage",
+   "duration": 63.8,
+   "hook": "Is THIS the world's #1 cuisine?",
+   "caption": "Guga tried Peruvian food for the first time… and one bite he says he'll never forget 🤯 (via Guga on YouTube) #guga #peruvianfood #ceviche #foodreview #foodie",
+   "swearing": [],
+   "source": "https://www.youtube.com/watch?v=4wqOdJkLluU",
+   "segments": [
+    [
+     "gu",
+     713.5,
+     717.9
+    ],
+    [
+     "gu",
+     0.0,
+     11.3
+    ],
+    [
+     "gu",
+     439.2,
+     441.4
+    ],
+    [
+     "gu",
+     441.4,
+     448.9
+    ],
+    [
+     "gu",
+     468.7,
+     478.5
+    ],
+    [
+     "gu",
+     537.3,
+     546.5
+    ],
+    [
+     "gu",
+     569.4,
+     573.9
+    ],
+    [
+     "gu",
+     752.6,
+     756.6
+    ],
+    [
+     "gu",
+     756.6,
+     767.5
+    ]
+   ],
+   "text": "That's a big bite. Oh, that's amazing, bro. That's so good. That should be illegal. It's always hard to argue which cuisine is the number one in the world, but every time you do, Peruvian food is always at the top. I don't have a lot of experience with Peruvian food, but that changes today. I cannot wait to taste. Here we go. Wow. Dude, this is amazing. This is a feast. I can't believe it. The chef told me that this is his number one dish because he reminds him of his childhood. Wow so the rice is creamy you know I thought it was going to be like a pancake and a little bit dry and crusty not at all. It's creamy you also have a little bit of like you know the chicken as well. Wow fresh in the acidity of the lime you know I'm biased because I love ceviche what I love is that it's a little spicy I love that crunch on top super fresh fish the best part let's be real the short rib. The short rib is phenomenal everybody. David, we came, we tried. Thank you for introducing me to Peruvian food, but we must pick a winner. What's your number one dish? It might be the fried rice, guys. For me, honestly, everything was incredible. This dish right here is a bite I will never forget.",
+   "hook_alternatives": [
+    "Is THIS the world's #1 cuisine?",
+    "Is Peruvian food really #1?",
+    "Would you fly to Peru for this?"
+   ],
+   "source_channel": "Guga",
+   "source_title": "They Call This the World's #1 Cuisine… So I Tried It!",
+   "source_url": "https://www.youtube.com/watch?v=4wqOdJkLluU",
+   "source_views": "255K in 15 h",
+   "source_outlier_x": 27.2,
+   "source_time": "0:00-0:11, 7:19-12:47 (Auszüge)",
+   "clean_cover": "clip_10_clean_cover.mp4",
+   "thumbnail": "clip_10_thumbnail.jpg",
+   "thumbnail_frame_t": 439.883,
+   "thumbnail_text_pct": "40.0-56.9",
+   "thumbnail_note": "Regel 13: Cover = Guga hält den Teller vor dem Probieren ('I cannot wait to taste', Clip ca. 0:16); der Hook teasert die #1-Frage. Musik per Demucs entfernt, Quell-Untertitel und Subscribe-Einblendung weggecroppt.",
+   "thumbnailOffset_ms": 63921,
+   "gemini": "ok",
+   "thumbnail_gemini": "V2 von 3 (WORTH THE HYPE?)",
+   "platforms": [
+    "Instagram Reels",
+    "YouTube Shorts"
+   ]
   }
  ]
 }
