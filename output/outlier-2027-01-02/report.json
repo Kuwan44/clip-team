@@ -75,7 +75,7 @@
    "source_time": "27:40-28:59",
    "clean_cover": "clip_09_clean_cover.mp4",
    "thumbnail": "clip_09_thumbnail.jpg",
-   "thumbnail_frame_t": 1680.3,
+   "thumbnail_frame_t": 1680.225,
    "thumbnail_note": "Regel 13: Cover = er hält die unbeschriftete Tube (Holzleim) und schaut sie fragend an, vor dem Probieren (Clip ca. 0:48); der Hook teasert genau das Probieren. Kein Mund-Kontakt auf dem Cover.",
    "thumbnailOffset_ms": 65621,
    "gemini": "ok",
@@ -83,7 +83,8 @@
    "platforms": [
     "Instagram Reels",
     "YouTube Shorts"
-   ]
+   ],
+   "thumbnail_text_pct": "63.5-71.9"
   }
  ]
 }
