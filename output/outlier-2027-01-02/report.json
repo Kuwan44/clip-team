@@ -1,0 +1,89 @@
+{
+ "clips": [
+  {
+   "clip": "09",
+   "series": "RAW PEAK #9",
+   "hook_style": "frage",
+   "duration": 65.5,
+   "hook": "Would you eat snacks you CAN'T read?",
+   "caption": "He ate Japanese snacks without reading the labels… one was a laxative, one was WOODWORKING GLUE 💀 (via WhistlinDiesel on YouTube) #whistlindiesel #japan #japanesesnacks #tastetest #funny",
+   "swearing": [],
+   "source": "https://www.youtube.com/watch?v=6YrB1xsvjcg",
+   "segments": [
+    [
+     "wd",
+     1694.8,
+     1697.2
+    ],
+    [
+     "wd",
+     1697.3,
+     1700.0
+    ],
+    [
+     "wd",
+     1660.4,
+     1669.0
+    ],
+    [
+     "wd",
+     1672.0,
+     1679.3
+    ],
+    [
+     "wd",
+     1707.8,
+     1713.5
+    ],
+    [
+     "wd",
+     1718.2,
+     1723.2
+    ],
+    [
+     "wd",
+     1723.5,
+     1738.9
+    ],
+    [
+     "wd",
+     1679.3,
+     1692.9
+    ],
+    [
+     "wd",
+     1694.4,
+     1697.2
+    ],
+    [
+     "wd",
+     1697.3,
+     1699.3
+    ]
+   ],
+   "text": "what is it it's woodworking glue! as an american I have zero clue what these are it just says big I'm gonna be trying these items and then after I try them he's gonna translate what they were that was amazing what was that that was a laxative concentrate well it was really next these look really good I'm guessing this is some sort of beef these little chip things that's weird extremely overwhelmingly steak flavored for a cracker we have this this looks aggressive I think this was alcoholic six percent yeah it is six percent also oh they didn't card me so they ask your age on the screen and you just tell the truth they trust that you're telling the truth in America people lie in Japan they don't except for me cheers! we have this looks like some sort of sauce genuinely no writing on it it's a ketchup mustard one we should probably make sure it's like bitter translate what that is what is what is it it's woodworking glue!",
+   "hook_alternatives": [
+    "Would you eat snacks you CAN'T read?",
+    "What if the 'mustard' was GLUE?",
+    "Would you taste-test a label you can't read?"
+   ],
+   "source_channel": "WhistlinDiesel",
+   "source_title": "Durability Testing the Worlds Cutest Car",
+   "source_url": "https://www.youtube.com/watch?v=6YrB1xsvjcg",
+   "source_views": "3.4M in 32 h",
+   "source_outlier_x": 105.2,
+   "source_time": "27:40-28:59",
+   "clean_cover": "clip_09_clean_cover.mp4",
+   "thumbnail": "clip_09_thumbnail.jpg",
+   "thumbnail_frame_t": 1686.68,
+   "thumbnail_note": "Regel 13: Cover = er leckt an der unbeschrifteten Tube (Clip ca. 0:54); der Einstieg zeigt die Auflösung 'woodworking glue' als Cold Open, der Hook teasert das Probieren. Untere Quell-Untertitel weggecroppt.",
+   "thumbnailOffset_ms": 65621,
+   "gemini": "ok",
+   "thumbnail_gemini": "V1 von 3",
+   "platforms": [
+    "Instagram Reels",
+    "YouTube Shorts"
+   ]
+  }
+ ]
+}

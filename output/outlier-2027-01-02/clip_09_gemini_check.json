@@ -1,0 +1,19 @@
+{
+ "regeln": "RULES_OUTLIER.md",
+ "urteil": "ok",
+ "hook_text": "WOULD YOU EAT SNACKS YOU CAN'T READ?",
+ "verstoesse": [],
+ "unsicher": [
+  "Fremde Markenlogos sind sichtbar (Honda/HRC-Cap, Heinz-Senfflasche als Einblendung bei 0:50, Killdozer-Shirt, japanische Produktverpackungen), aber laut Regeln nicht ausdrücklich verboten.",
+  "Bei 0:46–0:47 deutet der Sprecher indirekt an, beim Alkoholkauf (6 %-Dose) gelogen zu haben ('except for me'), und bei 0:54 leckt er Holzleim ab (mögliche Plattform-Richtlinie zu riskantem Verhalten).",
+  "Das Ende bei 1:05 schneidet kurz nach 'Bro' mitten im Gelächter ab, wirkt aber nicht wie ein abgebrochener Satz."
+ ],
+ "staerke": 8,
+ "bessere_hooks": [
+  "He actually ate Japanese woodworking glue?",
+  "Never eat snacks you can't translate.",
+  "That wasn't Japanese mustard..."
+ ],
+ "begruendung": "Der Clip erfüllt alle genannten Kampagnenregeln (65,5 s, 9:16, klarer Frage-Hook ab Bild 1, Serientitel, Wasserzeichen, sauberer Schnitt mit Payoff am Ende, passendes scharfes Thumbnail und regelkonforme Caption).",
+ "modell": "gemini-helium-medium (Pro-Abo)"
+}
